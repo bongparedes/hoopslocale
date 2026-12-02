@@ -17,6 +17,9 @@ on:
     - cron: "0 12 * * *"   # 8 PM Manila
     - cron: "0 15 * * *"   # 11 PM Manila
   workflow_dispatch: {}
+  push:   # also run once whenever this job itself is changed
+    branches: [main]
+    paths: [".github/workflows/update-data.yml"]
 
 permissions:
   contents: write   # to publish to the gh-pages branch
@@ -34,6 +37,7 @@ jobs:
       PYTHONIOENCODING: utf-8
       PYTHONUNBUFFERED: "1"
       APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
+      HL_NBA_SOURCE: live   # stats.nba.com blocks GitHub's servers; NBA.com's live data works
 
     steps:
       - name: Get the project
@@ -66,12 +70,12 @@ jobs:
           sudo apt-get install -y -qq fonts-dejavu-core > /dev/null
           pip install --quiet -r requirements.txt
 
-      - name: Make last night's NBA cards
-        continue-on-error: true   # if NBA.com is unreachable, still update the scores
-        run: python make_cards.py --scheduled
-
       - name: Update scores, box scores and Pinoy Imports
         run: python fetch_scores.py
+
+      - name: Make last night's NBA cards (from the NBA box scores just saved)
+        continue-on-error: true   # if this fails, the scores above are still published
+        run: python make_cards.py --scheduled
 
       - name: Publish to GitHub Pages
         run: |

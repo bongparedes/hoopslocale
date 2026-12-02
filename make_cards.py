@@ -9,6 +9,7 @@ Hoopslocale stat cards: run this file to make last night's cards.
 
 import argparse
 import json
+import os
 import shutil
 import socket
 import sys
@@ -17,7 +18,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from card import make_card
-from fetch_stats import top_performances
+from fetch_stats import top_performances, top_performances_from_boxes
 
 OUTPUT = Path(__file__).parent / "output"
 # The website's Top Performances section reads these (see publish_to_website below).
@@ -49,7 +50,11 @@ def main():
     print(f"Getting NBA stats for games on {game_date:%A, %B %d, %Y} (US date)...")
 
     try:
-        performances, not_included = top_performances(game_date, args.top)
+        if os.environ.get("HL_NBA_SOURCE", "").lower() == "live":
+            # On GitHub's servers stats.nba.com is blocked: use the box scores fetch_scores.py saved
+            performances, not_included = top_performances_from_boxes(game_date, args.top)
+        else:
+            performances, not_included = top_performances(game_date, args.top)
     except RuntimeError as problem:
         print(f"\nProblem: {problem}")
         return 1

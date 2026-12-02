@@ -145,10 +145,66 @@ def nba_games(days):
                         "logo": f'https://cdn.nba.com/logos/nba/{t["teamId"]}/global/L/logo.svg',
                         "score": t["score"]}
 
-            games.append(make_game("nba", g["gameId"], tip, status, text, "",
-                                   team(g["homeTeam"]), team(g["awayTeam"]),
-                                   fetch=lambda gid=g["gameId"]: boxscores.nba_box(gid)))
+            game = make_game("nba", g["gameId"], tip, status, text, "",
+                             team(g["homeTeam"]), team(g["awayTeam"]),
+                             fetch=lambda gid=g["gameId"]: boxscores.nba_box(gid))
+            game["us_date"] = (g.get("gameEt") or "")[:10]
+            games.append(game)
     return games
+
+
+def _nba_team(t):
+    return {"name": f'{t["teamCity"]} {t["teamName"]}', "code": t["teamTricode"],
+            "logo": f'https://cdn.nba.com/logos/nba/{t["teamId"]}/global/L/logo.svg', "score": t.get("score")}
+
+
+def nba_games_live(days):
+    """
+    NBA games from NBA.com's LIVE data, for GitHub's servers (stats.nba.com blocks them).
+    The live scoreboard only shows the current NBA day, so games from earlier runs (kept in
+    scores.json) are carried over, and any that weren't final yet are refreshed from their box score.
+    """
+    from nba_api.live.nba.endpoints import scoreboard
+
+    try:
+        board = scoreboard.ScoreBoard(timeout=TIMEOUT_SECONDS).get_dict()["scoreboard"]["games"]
+    except Exception as error:
+        raise RuntimeError(f"Couldn't reach NBA.com's live scoreboard ({error})") from error
+
+    games = {}
+    for g in board:
+        tip = datetime.fromisoformat(g["gameTimeUTC"].replace("Z", "+00:00")).astimezone(MANILA)
+        status = {1: "upcoming", 2: "live", 3: "final"}.get(g["gameStatus"], "upcoming")
+        text = g["gameStatusText"].strip() if status != "upcoming" else clock(tip) + " PHT"
+        game = make_game("nba", g["gameId"], tip, status, text, "", _nba_team(g["homeTeam"]), _nba_team(g["awayTeam"]),
+                         fetch=lambda gid=g["gameId"]: boxscores.nba_box(gid))
+        game["us_date"] = (g.get("gameEt") or "")[:10]
+        games[game["id"]] = game
+
+    # Carry over earlier games that are no longer on the live scoreboard
+    try:
+        previous = json.loads(OUTPUT_FILE.read_text(encoding="utf-8"))
+        old = next((lg["games"] for lg in previous["leagues"] if lg["key"] == "nba"), [])
+    except (OSError, ValueError, KeyError):
+        old = []
+    for g in old:
+        if g["id"] in games:
+            continue
+        g = {k: v for k, v in g.items() if k != "box"}
+        g["_fetch"] = lambda gid=g["id"]: boxscores.nba_box(gid)
+        if g["status"] in ("live", "upcoming") and datetime.fromisoformat(g["tip"]) < datetime.now(MANILA):
+            # It has tipped off since the last run: check its box score for the latest score/status
+            try:
+                box = boxscores.nba_box(g["id"])
+                away, home = box["teams"]
+                g["away"]["score"], g["home"]["score"] = away["score"], home["score"]
+                g["status"] = "final" if box["final"] else "live"
+                g["status_text"] = box["status_text"]
+            except Exception:
+                pass  # not started yet, or NBA.com didn't answer: keep what we had
+        games[g["id"]] = g
+
+    return [g for g in games.values() if g["date"] in {d.isoformat() for d in days}]
 
 
 # ---- EuroLeague ----------------------------------------------------------
@@ -342,7 +398,9 @@ def main():
     for league in leagues:
         try:
             if league["source"] == "nba":
-                results[league["key"]] = nba_games(days)
+                # On GitHub's servers (HL_NBA_SOURCE=live) stats.nba.com is blocked, so use NBA.com's live data.
+                live = os.environ.get("HL_NBA_SOURCE", "").lower() == "live"
+                results[league["key"]] = nba_games_live(days) if live else nba_games(days)
             elif league["source"] == "euroleague":
                 results[league["key"]] = euroleague_games(league, days)
         except RuntimeError as problem:

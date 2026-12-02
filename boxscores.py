@@ -69,6 +69,8 @@ def nba_box(game_id):
                 "tpm": s.get("threePointersMade"), "tpa": s.get("threePointersAttempted"),
                 "ftm": s.get("freeThrowsMade"), "fta": s.get("freeThrowsAttempted"),
                 "pm": _int(s.get("plusMinusPoints")),
+                # also kept for the Game Score formula (NBA cards made from box scores)
+                "oreb": s.get("reboundsOffensive"), "dreb": s.get("reboundsDefensive"), "pf": s.get("foulsPersonal"),
             })
         return {
             "name": f'{t["teamCity"]} {t["teamName"]}', "code": t["teamTricode"],
@@ -82,6 +84,7 @@ def nba_box(game_id):
         "status_text": game["gameStatusText"].strip(), "final": game["gameStatus"] == 3,
         "source": "NBA.com", "stats": FULL_STATS,
         "periods": _period_labels(len(home["periods"])), "teams": [away, home],
+        "game_id": game_id, "us_date": (game.get("gameEt") or "")[:10],  # the NBA's own (US) game date
     }
 
 

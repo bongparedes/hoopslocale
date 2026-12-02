@@ -107,6 +107,79 @@ def game_score(row) -> float:
     )
 
 
+def top_performances_from_boxes(game_date: date, how_many: int = 3, site_data=None):
+    """
+    Same as top_performances(), but built from the NBA box scores that fetch_scores.py saved
+    (website/data/box/nba-*.json), using NBA.com's live data. This is what runs on GitHub's
+    servers, which stats.nba.com blocks. Run fetch_scores.py first so the box scores are fresh.
+    """
+    import json
+    from pathlib import Path
+
+    import boxscores
+
+    data = Path(site_data or Path(__file__).parent / "website" / "data")
+    try:
+        scores = json.loads((data / "scores.json").read_text(encoding="utf-8"))
+        nba = next(lg["games"] for lg in scores["leagues"] if lg["key"] == "nba")
+    except (OSError, ValueError, KeyError, StopIteration) as error:
+        raise RuntimeError(f"No NBA scores saved yet ({error}). Run fetch_scores.py first.") from error
+
+    night = [g for g in nba if g.get("us_date") == game_date.isoformat()]
+    unfinished = [f'{g["away"].get("code", "")} @ {g["home"].get("code", "")} ({g["status_text"]})'
+                  for g in night if g["status"] != "final"]
+
+    rows = []
+    for g in night:
+        if g["status"] != "final":
+            continue
+        path = data / "box" / f'nba-{g["id"]}.json'
+        try:
+            box = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            box = None
+        players_ok = box and all("oreb" in p for t in box["teams"] for p in t["players"] if not p["dnp"])
+        if not players_ok:  # older box score without the extra stats: get it again (free)
+            try:
+                box = boxscores.nba_box(g["id"])
+            except Exception:
+                unfinished.append(f'{g["away"].get("code", "")} @ {g["home"].get("code", "")} (box score not available)')
+                continue
+        for side, team in enumerate(box["teams"]):
+            opp = box["teams"][1 - side]
+            for p in team["players"]:
+                if p["dnp"]:
+                    continue
+                minutes = p.get("min") or "0:00"
+                row = {
+                    "PLAYER_NAME": p["name"], "TEAM_ABBREVIATION": team["code"], "TEAM_NAME": team["name"],
+                    "OPP": opp["code"], "HOME": side == 1, "TEAM_SCORE": team["score"], "OPP_SCORE": opp["score"],
+                    "MIN": int(minutes.split(":")[0] or 0),
+                    "PTS": p["pts"] or 0, "REB": p["reb"] or 0, "AST": p["ast"] or 0, "STL": p["stl"] or 0,
+                    "BLK": p["blk"] or 0, "TOV": p["tov"] or 0, "PF": p.get("pf") or 0,
+                    "OREB": p.get("oreb") or 0, "DREB": p.get("dreb") or 0,
+                    "FGM": p["fgm"] or 0, "FGA": p["fga"] or 0, "FG3M": p["tpm"] or 0, "FG3A": p["tpa"] or 0,
+                    "FTM": p["ftm"] or 0, "FTA": p["fta"] or 0,
+                }
+                row["GAME_SCORE"] = game_score(row)
+                rows.append(row)
+
+    rows.sort(key=lambda r: r["GAME_SCORE"], reverse=True)
+    performances = []
+    for rank, r in enumerate(rows[:how_many], start=1):
+        won = r["TEAM_SCORE"] > r["OPP_SCORE"]
+        performances.append({
+            "rank": rank, "player": r["PLAYER_NAME"], "team": r["TEAM_ABBREVIATION"], "team_name": r["TEAM_NAME"],
+            "opponent": r["OPP"],
+            "matchup": f'{r["TEAM_ABBREVIATION"]} vs. {r["OPP"]}' if r["HOME"] else f'{r["TEAM_ABBREVIATION"]} @ {r["OPP"]}',
+            "result": "W" if won else "L", "team_score": r["TEAM_SCORE"], "opponent_score": r["OPP_SCORE"],
+            "minutes": r["MIN"], "pts": r["PTS"], "reb": r["REB"], "ast": r["AST"], "stl": r["STL"], "blk": r["BLK"],
+            "tov": r["TOV"], "fgm": r["FGM"], "fga": r["FGA"], "fg3m": r["FG3M"], "fg3a": r["FG3A"],
+            "ftm": r["FTM"], "fta": r["FTA"], "game_score": round(float(r["GAME_SCORE"]), 1),
+        })
+    return performances, unfinished
+
+
 def top_performances(game_date: date, how_many: int = 3):
     """
     Returns (performances, unfinished_games).
