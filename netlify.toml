@@ -5,6 +5,9 @@
 [build]
   publish = "website"
   command = "pip install -r requirements-site.txt && python build_pages.py"
+  # Skip the build (and save 15 credits) when only drafts or newly uploaded photos changed.
+  # See netlify-ignore.sh for exactly when it skips.
+  ignore = "bash netlify-ignore.sh"
 
 [build.environment]
   PYTHON_VERSION = "3.13"

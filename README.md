@@ -28,6 +28,8 @@ and the cards are replaced with the updated top 3.
 - **Run the data job now:** GitHub → Actions → "Update scores and cards" → Run workflow.
 - **Netlify credits:** every change to `main` (a published post, or a code change) rebuilds the
   site and uses 15 of the 300 free monthly credits. The data job never touches Netlify.
+  Saving a post as a **draft** (and uploading new photos) skips the rebuild and costs nothing;
+  see `netlify-ignore.sh`.
 - On GitHub, stats.nba.com is blocked, so the job uses NBA.com's live data (`HL_NBA_SOURCE=live`):
   NBA cards are worked out from the saved box scores. On this PC the usual stats source is used.
 - The API-Sports key is a GitHub secret called `APISPORTS_KEY` (Settings → Secrets → Actions).
