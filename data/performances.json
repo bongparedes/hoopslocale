@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-01",
+ "date_label": "December 1, 2026",
+ "complete": false,
+ "cards": [
+  {
+   "rank": 1,
+   "player": "Pascal Siakam",
+   "team": "IND",
+   "team_name": "Indiana Pacers",
+   "line": "38 PTS · 2 REB · 4 AST",
+   "game": "W 124–107 @ CLE",
+   "game_score": 32.1,
+   "image": "assets/cards/2026-12-01/1_pascal-siakam.png"
+  },
+  {
+   "rank": 2,
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "team_name": "Philadelphia 76ers",
+   "line": "29 PTS · 2 REB · 4 AST",
+   "game": "W 103–97 vs MEM",
+   "game_score": 21.2,
+   "image": "assets/cards/2026-12-01/2_tyrese-maxey.png"
+  },
+  {
+   "rank": 3,
+   "player": "LeBron James",
+   "team": "PHI",
+   "team_name": "Philadelphia 76ers",
+   "line": "20 PTS · 7 REB · 7 AST",
+   "game": "W 103–97 vs MEM",
+   "game_score": 19.2,
+   "image": "assets/cards/2026-12-01/3_lebron-james.png"
+  }
+ ]
+}
