@@ -2,13 +2,13 @@
 title: Welcome to Hoopslocale Columns
 date: 2026-11-10T15:00:00+08:00
 author: Hoopslocale
-summary: A new home for longer takes on the NBA, PBA, Gilas and everything in between.
+summary: A new home for longer takes on the NBA, PBA, B.League, KBL, UAAP, Gilas and everything in between.
 cover:
   image: /assets/round-orange.png
   alt: The Hoopslocale logo
   credit: Hoopslocale
   license: My own photo
-  source_url: ""
+  source_url: ''
 tags:
   - Hoopslocale
 draft: false
