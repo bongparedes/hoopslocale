@@ -1,0 +1,156 @@
+# Hoopslocale Stat Cards
+
+Makes ready-to-post 1080×1350 cards for the best NBA performances from last night.
+
+## Everyday use
+
+Double-click **`run_cards.bat`**. It will:
+
+1. Get last night's NBA games from NBA.com (yesterday's date on your PC)
+2. Pick the top 3 individual performances by **Game Score**
+3. Save one card per player in `output\<date>\`, e.g. `output\2026-11-02\1_luka-doncic.png`
+4. Open the `output` folder for you
+
+**Timing (Philippines):** the last US games usually finish around 1–2 PM Manila time.
+If you run it earlier, unfinished games are listed as "not included". Just run it again later
+and the cards are replaced with the updated top 3.
+
+## Automatic daily run (2 PM, with retries at 4 PM and 8 PM)
+
+A Windows Task Scheduler task called **"Hoopslocale Stat Cards"** runs every day at
+**2:00 PM, 4:00 PM and 8:00 PM**. Each run makes last night's cards (and puts them on the
+website), then updates the website's scores. It runs in a hidden window (`run_hidden.vbs`
+starts `run_scheduled.bat`), so there's no black window to close by accident.
+
+- The 4 PM and 8 PM runs are back-ups. Once every game of a night was final, that night is
+  marked done (`output\<date>\.complete`) and later runs skip the cards in a few seconds.
+  If some games were still going, the next run makes the cards again with them included.
+- The `output` folder pops open only when new cards were made.
+- If the PC is off or asleep at run time, it runs as soon as you're back on, and waits up to
+  10 minutes for the internet to reconnect.
+- It only runs while you're signed in to Windows.
+- Everything it prints goes to `logs\run_log.txt` line by line, and each run ends with a
+  `---- finished ... ----` line. If a run has no "finished" line, it was cut off (PC shut down,
+  went to sleep, or took over 30 minutes) and the last line shows how far it got.
+- **To change the time, pause, or delete it:** open the Start menu, type *Task Scheduler*,
+  click *Task Scheduler Library*, and find "Hoopslocale Stat Cards". Right-click for
+  *Disable* / *Delete*, or double-click → *Triggers* to change the time.
+
+## Other options
+
+Open a terminal in this folder and run:
+
+```
+.venv\Scripts\python.exe make_cards.py --date 2026-11-02   # a specific night (US date)
+.venv\Scripts\python.exe make_cards.py --top 5             # 5 cards instead of 3
+```
+
+## Website scores and box scores (NBA, EuroLeague, PBA, B.Premier, KBL, FIBA)
+
+`fetch_scores.py` saves the last 3 days + tomorrow of games to `website\data\scores.json`, and one
+box score per live or finished game to `website\data\box\`. Clicking a game on the site opens its
+box score. It runs automatically after the 2 PM cards, or double-click **`run_scores.bat`** any time.
+
+- **NBA** comes from NBA.com and **EuroLeague** from EuroLeague's own feed. Both free, no key.
+- **PBA, B.Premier, KBL, FIBA** come from API-Sports (API-Basketball). Your key goes, alone on one
+  line, in **`apisports_key.txt`** in this folder. Never put it in `website\`.
+- API-Sports use per run: 3 requests for the games + 1 per new box score (finished box scores are
+  saved and never asked for twice; at most 30 per run). Free plan: 100 a day, 10 a minute, and
+  only yesterday/today/tomorrow. A run with many box scores takes a few minutes because of this.
+- API-Sports box scores have minutes, points, rebounds, assists and shooting only (no steals,
+  blocks or turnovers per player).
+- UAAP and B.League One aren't available from API-Sports (UAAP hidden in `leagues.json`).
+- To pin a league exactly, find its ID with `run_scores.bat --find KBL` and put it in
+  `"ids"` in **`leagues.json`**. Set `"show": false` there to hide a league.
+
+## Pinoy Imports (Filipino imports in the KBL and B.Premier)
+
+Every score run also checks the KBL and B.Premier box scores for the players listed in
+**`pinoy_imports.json`** and saves their game-by-game lines to `website\data\pinoys.json`
+(kept for the whole season). The website's Pinoy Imports section shows each player's per-game
+averages, latest game and last few games, and opens the full box score on a tap.
+
+- **Averages** (PPG, RPG, APG, MPG, FG%, 3P%, FT%) are worked out from the games Hoopslocale
+  has tracked, counted only when the player played, and the card says how many games and since
+  when. API-Sports' free plan doesn't give official season averages for the current season.
+- **Season numbers you type in:** for any player, fill in `season_so_far` in `pinoy_imports.json`
+  with their official numbers from the KBL or B.League site: `as_of` (the date they go up to),
+  `gp` (games played), per-game `min`, `pts`, `reb`, `ast`, and `fg_pct`, `tp_pct`, `ft_pct`.
+  The card then shows season averages, and games tracked after `as_of` are added on top.
+  Tolentino, Tamayo and Oczon already have empty ones ready; `gp: null` means switched off.
+- **Team:** `team` in `pinoy_imports.json` (as the feed writes it, e.g. "LG Sakers", "Seoul Knights",
+  "Mobis Phoebus") shows the team on the card before the player has a tracked game. The scores feed
+  only lists players who got on the court, so when a player isn't in his team's latest box scores,
+  the card says so ("Not in the box score of LG Sakers' last 3 games we tracked").
+
+- **Add or remove a player:** edit `pinoy_imports.json` (copy a line, change the name, league,
+  first and last name). Names are recognised however the feed writes them: "Kai Sotto",
+  "Sotto Kai" or "K. Sotto". Put nicknames or full first names in `other_first`
+  (e.g. SJ Belangel is "Samjosef", Ray Parks is "Bobby Ray").
+- After editing, double-click `run_scores.bat` (or run `pinoys.py`) to update the section.
+- Games are only caught while the PC runs the daily task: the free API-Sports plan can't look
+  back more than a day, so if the PC is off for two days or more, those games are missed.
+
+## Columns and Watch & Listen (written in the online editor)
+
+- Write at **/admin** on the website (the Sveltia CMS editor). For testing on this PC, open
+  http://localhost:8765/admin/ in Chrome or Edge, choose *Work with Local Repository* and pick this folder.
+  Then double-click **`run_pages.bat`** to turn your entries into pages.
+- **Columns** are saved in `website\columns\posts\`. Each cover photo has fields for its credit,
+  licence and source link, shown under the photo. A YouTube, TikTok, Spotify or Apple Podcasts
+  link on a line by itself inside a column becomes a player.
+- **Watch & Listen** entries (TikToks, YouTube videos/Shorts/playlists, Spotify or Apple Podcasts
+  episodes and shows, or an uploaded MP3/MP4) are saved in `website\media\posts\`. They appear on
+  the `/media/` page (with Videos / Shorts & TikToks / Podcasts filters) and the newest 4 on the
+  homepage (untick *Show on the homepage* to leave one off). If a link can't be played,
+  `run_pages.bat` says which entry and skips it.
+- Keep uploaded audio/video small (under 50 MB). For full podcast episodes, upload them to
+  Spotify, Apple Podcasts or YouTube and paste the link: big files slow the site down and use up
+  Netlify's free bandwidth.
+- Before going live: put your GitHub username and repository in `website\admin\config.yml` (`repo:`).
+  On Netlify, `netlify.toml` builds these pages automatically on every publish.
+
+## Sharing a preview link
+
+Double-click **`run_preview.bat`**. It uploads a draft copy of the `website` folder to Netlify
+(site `hoopslocale-preview-...`) and prints a link anyone can open. The link is also saved in
+`logs\preview_link.txt`. Drafts don't use Netlify's monthly credits.
+
+- Needs your Netlify personal access token in **`netlify_token.txt`** in this folder (one line).
+  Make or delete tokens at app.netlify.com/user/applications#personal-access-tokens.
+- It's a snapshot: run it again for a fresh link with the latest scores and cards.
+- The online editor at /admin doesn't work on preview links (it needs the GitHub setup).
+
+## What each file does
+
+| File | What it does |
+|---|---|
+| `make_cards.py` | The "start here" script; ties everything together |
+| `fetch_stats.py` | Gets stats from NBA.com and ranks them. **`game_score()` is where to change what counts as "interesting".** |
+| `card.py` | Draws the card. Colors, fonts and sizes are at the top. |
+| `run_cards.bat` | Double-click launcher for running it yourself |
+| `run_scheduled.bat` | Launcher the 2 PM daily task uses (writes to `logs\run_log.txt`) |
+| `fetch_scores.py` / `boxscores.py` | Scores and box scores for the website |
+| `build_pages.py` / `embeds.py` | Turn your columns and videos/podcasts into website pages and players |
+| `leagues.json` | Which leagues show on the site and where their scores come from |
+| `run_scores.bat` / `run_pages.bat` | Double-click to update scores / columns and Watch & Listen pages |
+| `website\` | The website itself (what goes on Netlify) |
+| `netlify.toml` | Netlify settings |
+| `pinoys.py` / `pinoy_imports.json` | Pinoy Imports section: the player list and their stat lines |
+| `deploy_preview.py` / `run_preview.bat` | Upload a draft preview to Netlify and print the link |
+| `.gitignore` | Keeps your keys, tokens and this PC's files off GitHub |
+| `brand\` | Your logos. The cards use `White.png`. |
+| `.venv\` | This project's private copy of Python and its add-ons. Don't edit. |
+
+## About Game Score
+
+A standard formula by John Hollinger that turns a box score into one number:
+points and efficient shooting, rebounds, assists, steals and blocks count up; missed shots,
+turnovers and fouls count down. About 10 is an average game; 40+ is a monster night.
+
+## Rebuilding the setup (only if `.venv` gets deleted)
+
+```
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+```

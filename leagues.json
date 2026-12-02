@@ -1,0 +1,12 @@
+{
+  "_help": "Which leagues appear on the website's Scores section. 'source' is where scores come from. For api-sports leagues, 'ids' are API-Sports league numbers (find more with:  run_scores.bat --find NAME ). If 'ids' is empty, leagues are matched by 'match' words + 'country' instead. Set 'show' to false to hide a league.",
+  "leagues": [
+    {"key": "nba", "name": "NBA", "source": "nba", "show": true},
+    {"key": "euroleague", "name": "EuroLeague", "source": "euroleague", "competition": "E", "show": true},
+    {"key": "pba", "name": "PBA", "source": "api-sports", "ids": [151, 153, 152], "_ids": "Philippine Cup, Commissioner's Cup, Governors' Cup", "show": true},
+    {"key": "uaap", "name": "UAAP", "source": "api-sports", "ids": [], "country": "Philippines", "match": ["UAAP"], "_note": "API-Sports does not carry UAAP (checked Nov 2026), so this is hidden.", "show": false},
+    {"key": "bleague", "name": "B.Premier", "source": "api-sports", "ids": [56], "_ids": "API-Sports calls it 'B League'; since 2026-27 it is the top division, B.Premier. B.One is not in API-Sports (checked Nov 2026).", "show": true},
+    {"key": "kbl", "name": "KBL", "source": "api-sports", "ids": [91], "show": true},
+    {"key": "fiba", "name": "FIBA", "source": "api-sports", "ids": [281, 301], "_ids": "World Cup (includes all regional World Cup qualifiers), Asia Cup (includes Asia Cup qualifiers)", "show": true}
+  ]
+}

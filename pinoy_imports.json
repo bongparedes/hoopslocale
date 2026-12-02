@@ -1,0 +1,27 @@
+{
+  "_help": "Filipino Asian-quota imports shown in the website's Pinoy Imports section. 'league' is the key from leagues.json (kbl or bleague). 'first'/'last' are how the name is usually written; 'other_first' and 'other_last' list other spellings the stats feed might use (nicknames, full names, e.g. Alvano is written Albano). The feed writes names like 'K. Sotto', 'Sotto Kai' or 'Kai Sotto' - all of those are recognised. 'team' (optional) is the team name as the scores feed writes it, e.g. 'LG Sakers', 'Seoul Knights' (SK Knights), 'Mobis Phoebus' - it lets the card show the team even before the player has a tracked game. To add a player, copy a line and change it. To remove one, delete the line.",
+  "_help_season_so_far": "Optional, for any player: their season numbers so far, typed in from an official site (e.g. the KBL or B.League player page). 'as_of' is the date those numbers go up to (YYYY-MM-DD); games Hoopslocale tracks AFTER that date are added on top automatically. 'gp' = games played; 'min', 'pts', 'reb', 'ast' = per game; 'fg_pct', 'tp_pct', 'ft_pct' = percentages like 45.5. Leave a number as null if you don't have it. Leave 'gp' as null to switch it off. After editing, double-click run_scores.bat.",
+  "players": [
+    {"name": "Justin Gutang",          "league": "kbl",     "first": "Justin",  "last": "Gutang"},
+    {"name": "Gerry Abadiano",         "league": "kbl",     "first": "Gerry",   "last": "Abadiano", "other_first": ["Gerald"]},
+    {"name": "Ethan Alvano",           "league": "kbl",     "first": "Ethan",   "last": "Alvano", "other_last": ["Albano"]},
+    {"name": "Rhenz Abando",           "league": "kbl",     "first": "Rhenz",   "last": "Abando"},
+    {"name": "Arvin Tolentino",        "league": "kbl",     "first": "Arvin",   "last": "Tolentino", "team": "Seoul Knights",
+      "season_so_far": {"as_of": "2026-11-17", "source": "KBL", "gp": null, "min": null, "pts": null, "reb": null, "ast": null, "fg_pct": null, "tp_pct": null, "ft_pct": null}},
+    {"name": "Carl Tamayo",            "league": "kbl",     "first": "Carl",    "last": "Tamayo", "team": "LG Sakers",
+      "season_so_far": {"as_of": "2026-11-17", "source": "KBL", "gp": null, "min": null, "pts": null, "reb": null, "ast": null, "fg_pct": null, "tp_pct": null, "ft_pct": null}},
+    {"name": "Kevin Quiambao",         "league": "kbl",     "first": "Kevin",   "last": "Quiambao"},
+    {"name": "Migs Oczon",             "league": "kbl",     "first": "Migs",    "last": "Oczon", "team": "Suwon KT", "other_first": ["Miguel", "Mig"],
+      "season_so_far": {"as_of": "2026-11-17", "source": "KBL", "gp": null, "min": null, "pts": null, "reb": null, "ast": null, "fg_pct": null, "tp_pct": null, "ft_pct": null}},
+    {"name": "SJ Belangel",            "league": "kbl",     "first": "SJ",      "last": "Belangel", "other_first": ["Samjosef", "Sam Josef", "Sam"]},
+
+    {"name": "AJ Edu",                 "league": "bleague", "first": "AJ",      "last": "Edu", "other_first": ["Arthur", "A.J."]},
+    {"name": "Kai Sotto",              "league": "bleague", "first": "Kai",     "last": "Sotto"},
+    {"name": "Quentin Millora-Brown",  "league": "bleague", "first": "Quentin", "last": "Millora-Brown"},
+    {"name": "Mike Phillips",          "league": "bleague", "first": "Mike",    "last": "Phillips", "other_first": ["Michael"]},
+    {"name": "Thirdy Ravena",          "league": "bleague", "first": "Thirdy",  "last": "Ravena", "other_first": ["Ferdinand"]},
+    {"name": "Kiefer Ravena",          "league": "bleague", "first": "Kiefer",  "last": "Ravena", "other_first": ["Keiffer"]},
+    {"name": "Ray Parks",              "league": "bleague", "first": "Ray",     "last": "Parks", "other_first": ["Bobby Ray", "Bobby"]},
+    {"name": "Dwight Ramos",           "league": "bleague", "first": "Dwight",  "last": "Ramos"}
+  ]
+}

@@ -1,0 +1,91 @@
+# Settings for the Hoopslocale online editor (Sveltia CMS), opened at /admin on the website.
+#
+# The GitHub repository the editor saves your posts to:
+# Login uses your GitHub account through Netlify (no extra setup on Netlify's side
+# beyond connecting the site to the GitHub repository).
+#
+# For testing on this PC: open http://localhost:8765/admin/ in Chrome or Edge and choose
+# "Work with Local Repository", then pick the hoopslocale-statcards folder.
+
+backend:
+  name: github
+  repo: bongparedes/hoopslocale
+  branch: main
+
+site_url: https://hoopslocale.com
+display_url: https://hoopslocale.com
+logo_url: /assets/round-orange.png
+
+# Photos you upload are saved here and shown on the site from /images/uploads
+media_folder: website/images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: columns
+    label: Columns
+    label_singular: Column
+    description: Your columns and blog posts. Publishing one updates the website in a minute or two.
+    folder: website/columns/posts
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{title}} ({{date}})"
+    sortable_fields: [date, title]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Publish date, widget: datetime, time_format: "h:mm A", date_format: "MMMM D, YYYY" }
+      - { name: author, label: Author, widget: string, default: "Hoopslocale" }
+      - { name: summary, label: Short summary (shown on the homepage), widget: text, required: false }
+      - name: cover
+        label: Cover photo
+        widget: object
+        required: false
+        collapsed: false
+        fields:
+          - { name: image, label: Photo, widget: image, required: false }
+          - { name: alt, label: Describe the photo (for screen readers), widget: string, required: false }
+          - { name: credit, label: "Photo credit (e.g. Photo by Juan Dela Cruz)", widget: string, required: false }
+          - name: license
+            label: Where the photo comes from
+            widget: select
+            required: false
+            options:
+              - My own photo
+              - Used with permission
+              - CC BY (credit required)
+              - CC BY-SA (credit required)
+              - Public domain / CC0
+              - Other
+          - { name: source_url, label: "Link to the original photo (e.g. its Wikimedia Commons page)", widget: string, required: false }
+      - { name: tags, label: Tags, widget: list, required: false, hint: "e.g. NBA, PBA, Gilas" }
+      - { name: draft, label: Draft (hide from the website), widget: boolean, default: false, required: false }
+      - name: body
+        label: Column
+        widget: markdown
+        hint: "To show a YouTube, TikTok, Spotify or Apple Podcasts player, paste its link on a line by itself."
+
+  - name: media
+    label: Watch & Listen
+    label_singular: Video or podcast
+    description: TikToks, YouTube videos and Shorts, and podcast episodes. Paste a link, or upload a file.
+    folder: website/media/posts
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{title}} ({{date}})"
+    sortable_fields: [date, title]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Publish date, widget: datetime, time_format: "h:mm A", date_format: "MMMM D, YYYY" }
+      - name: url
+        label: Link
+        widget: string
+        required: false
+        hint: "Paste the link from TikTok, YouTube (video, Short or playlist), Spotify or Apple Podcasts. Leave empty if you upload a file below."
+      - name: file
+        label: Or upload an audio or video file
+        widget: file
+        required: false
+        hint: "MP3/M4A for audio, MP4 for video. Keep files small (under 50 MB); for long podcasts, upload to Spotify or YouTube and paste the link instead."
+      - { name: description, label: Short description, widget: text, required: false }
+      - { name: credit, label: "Credit (e.g. Video by Hoopslocale, or the original creator)", widget: string, required: false }
+      - { name: homepage, label: Show on the homepage, widget: boolean, default: true, required: false }
+      - { name: draft, label: Draft (hide from the website), widget: boolean, default: false, required: false }

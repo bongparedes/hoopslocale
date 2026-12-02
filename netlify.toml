@@ -1,0 +1,16 @@
+# Netlify settings. Netlify reads this when the GitHub repository is connected.
+# Every time a column is published from /admin, Netlify runs the command below
+# to turn columns into pages, then publishes the "website" folder.
+
+[build]
+  publish = "website"
+  command = "pip install -r requirements-site.txt && python build_pages.py"
+
+[build.environment]
+  PYTHON_VERSION = "3.13"
+
+# The box score and scores files change often, so browsers should always re-check them.
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

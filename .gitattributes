@@ -1,0 +1,8 @@
+# Keep Windows launchers with Windows line endings; everything else normal
+* text=auto
+*.bat text eol=crlf
+*.vbs text eol=crlf
+*.yml text eol=lf
+*.ttf binary
+*.png binary
+*.jpg binary

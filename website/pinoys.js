@@ -1,0 +1,125 @@
+// Pinoy Imports section: Filipino Asian-quota imports in the KBL and B.Premier.
+// Reads data/pinoys.json, which fetch_scores.py (pinoys.py) updates after every score run.
+(async () => {
+  const section = document.getElementById('pinoys');
+  const tabs = document.getElementById('pinoy-tabs');
+  const grid = document.getElementById('pinoy-grid');
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const day = iso => new Date(iso + 'T00:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  const shot = (m, a) => a == null ? '' : `${m}-${a}`;
+
+  let data;
+  try {
+    const res = await fetch(HL.data('data/pinoys.json'), { cache: 'no-cache' });
+    if (!res.ok) throw new Error(res.status);
+    data = await res.json();
+  } catch {
+    section.hidden = true;
+    return;
+  }
+
+  const gameText = g => `${g.result ? g.result + ' ' : ''}${esc(g.score)} ${g.where} ${esc(g.opponent)}`;
+
+  const num = v => v == null ? '-' : Number(v).toFixed(1);
+
+  function avgBlock(a) {
+    if (!a) return '';
+    const games = `${a.gp} game${a.gp === 1 ? '' : 's'}`;
+    // Say where the numbers come from: typed-in season stats, tracked games, or both
+    const title = a.base
+      ? `Per game · ${games} this season`
+      : `Per game · ${games} since ${day(a.since)}`;
+    const note = a.base
+      ? `<p class="pinoy-avg-note">Includes ${a.base.gp} game${a.base.gp === 1 ? '' : 's'} to ${day(a.base.as_of)}${a.base.source ? ` (${esc(a.base.source)} stats)` : ''}${a.tracked_gp ? ` + ${a.tracked_gp} tracked since` : ''}</p>`
+      : '';
+    return `
+      <div class="pinoy-avg">
+        <p class="pinoy-avg-title">${title}</p>
+        <div class="pinoy-avg-main">
+          <div><b>${num(a.pts)}</b><span>PPG</span></div>
+          <div><b>${num(a.reb)}</b><span>RPG</span></div>
+          <div><b>${num(a.ast)}</b><span>APG</span></div>
+          <div><b>${num(a.min)}</b><span>MPG</span></div>
+        </div>
+        <div class="pinoy-avg-pct">
+          <span><b>${num(a.fg_pct)}</b> FG%</span>
+          <span><b>${num(a.tp_pct)}</b> 3P%</span>
+          <span><b>${num(a.ft_pct)}</b> FT%</span>
+        </div>
+        ${note}
+      </div>`;
+  }
+
+  // "Not in LG Sakers' last 3 box scores (Nov 11–15)": the feed only lists players who played
+  function missedNote(m) {
+    if (!m) return '';
+    const when = m.from === m.to ? day(m.to) : `${day(m.from)}–${day(m.to)}`;
+    const games = m.count === 1 ? 'latest game' : `last ${m.count} games`;
+    const owner = /s$/i.test(m.team) ? `${m.team}'` : `${m.team}'s`; // "Seoul Knights'" / "Kyoto's"
+    return `<p class="pinoy-missed">Not in the box score of ${esc(owner)} ${games} we tracked (${when}). Likely sat out or injured.</p>`;
+  }
+
+  function playerCard(p) {
+    const logo = p.team_logo ? `<img src="${esc(p.team_logo)}" alt="" loading="lazy" onerror="this.remove()">` : '<span class="team-dot"></span>';
+    const teamLine = p.team ? `${esc(p.team)} · ${esc(p.league_name)}` : esc(p.league_name);
+    if (!p.last) {
+      // No tracked games: show typed-in season averages if there are any
+      const wait = p.missed ? '' : `<p class="pinoy-wait">${p.averages ? 'No games tracked yet since then.' : 'No games tracked yet. Their next game shows up here.'}</p>`;
+      return `<article class="pinoy${p.averages ? '' : ' pinoy-none'}">
+        <header class="pinoy-head">${logo}<div><h3>${esc(p.name)}</h3><span>${teamLine}</span></div></header>
+        ${avgBlock(p.averages)}
+        ${missedNote(p.missed)}
+        ${wait}
+      </article>`;
+    }
+    const g = p.last;
+    const recent = data.games.filter(x => x.player === p.name).slice(1, 4);
+    const statBlock = g.dnp
+      ? '<p class="pinoy-wait">Did not play</p>'
+      : `<div class="pinoy-big">
+          <div><strong>${g.pts ?? '-'}</strong><span>PTS</span></div>
+          <div><strong>${g.reb ?? '-'}</strong><span>REB</span></div>
+          <div><strong>${g.ast ?? '-'}</strong><span>AST</span></div>
+        </div>
+        <div class="pinoy-small">
+          <span><b>${esc(g.min) || '-'}</b> MIN</span>
+          <span><b>${shot(g.fgm, g.fga) || '-'}</b> FG</span>
+          <span><b>${shot(g.tpm, g.tpa) || '-'}</b> 3PT</span>
+          <span><b>${shot(g.ftm, g.fta) || '-'}</b> FT</span>
+        </div>`;
+    const gameLine = g.box
+      ? `<button class="pinoy-game" data-box="${esc(g.box)}">${day(g.date)} · ${gameText(g)} <span>Box score &rarr;</span></button>`
+      : `<p class="pinoy-game">${day(g.date)} · ${gameText(g)}</p>`;
+    return `<article class="pinoy">
+      <header class="pinoy-head">${logo}<div><h3>${esc(p.name)}</h3><span>${teamLine}</span></div></header>
+      ${avgBlock(p.averages)}
+      ${missedNote(p.missed)}
+      <p class="pinoy-label">${p.missed ? 'Last game played' : 'Latest game'}</p>
+      ${gameLine}
+      ${statBlock}
+      ${recent.length ? `<ul class="pinoy-recent">${recent.map(r => `
+        <li>${r.box ? `<button data-box="${esc(r.box)}">` : '<span>'}
+          <span>${day(r.date)} ${r.where} ${esc(r.opponent)}</span>
+          <b>${r.dnp ? 'DNP' : `${r.pts ?? 0} PTS · ${r.reb ?? 0} REB · ${r.ast ?? 0} AST`}</b>
+        ${r.box ? '</button>' : '</span>'}</li>`).join('')}</ul>` : ''}
+    </article>`;
+  }
+
+  function show(league) {
+    tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.league === league));
+    const players = data.players.filter(p => p.league === league)
+      .sort((a, b) => (b.last?.date || '').localeCompare(a.last?.date || '') || a.name.localeCompare(b.name));
+    grid.innerHTML = players.map(playerCard).join('');
+  }
+
+  const leagues = [...new Map(data.players.map(p => [p.league, p.league_name])).entries()];
+  tabs.innerHTML = leagues.map(([key, name]) =>
+    `<button role="tab" data-league="${esc(key)}">${esc(name)}<span>${data.players.filter(p => p.league === key).length}</span></button>`).join('');
+  tabs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(b.dataset.league); });
+  grid.addEventListener('click', e => {
+    const b = e.target.closest('[data-box]');
+    if (b && window.openBoxScore) window.openBoxScore(b.dataset.box);
+  });
+  show(leagues[0][0]);
+  section.hidden = false;
+})();

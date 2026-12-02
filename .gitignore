@@ -1,0 +1,29 @@
+# ---- Private: never upload these to GitHub ----
+apisports_key.txt
+netlify_token.txt
+*.txt.txt
+.env
+
+# ---- This PC only ----
+.venv/
+__pycache__/
+logs/
+output/
+.claude/
+netlify_preview_site.json
+
+# ---- Made by the scheduled GitHub job and published to the gh-pages branch ----
+# (the live site reads these from https://bongparedes.github.io/hoopslocale/)
+website/data/scores.json
+website/data/pinoys.json
+website/data/performances.json
+website/data/box/
+website/assets/cards/
+
+# ---- Built by Netlify from your posts on every publish (build_pages.py) ----
+website/data/columns.json
+website/data/media.json
+website/columns/index.html
+website/columns/*/
+!website/columns/posts/
+website/media/index.html

@@ -1,0 +1,97 @@
+# Hoopslocale's daily data job, run on GitHub's servers (replaces the PC's 2 PM task).
+#
+# Makes last night's NBA cards, updates scores, box scores and Pinoy Imports, and publishes them
+# to the "gh-pages" branch, which GitHub Pages serves at https://bongparedes.github.io/hoopslocale/
+# The website (on Netlify) reads its live data from there, so these updates use no Netlify credits.
+#
+# Runs at 2 PM, 4 PM, 8 PM and 11 PM Manila time. To run it now: GitHub -> Actions ->
+# "Update scores and cards" -> Run workflow.
+# Needs the API-Sports key saved as a repository secret called APISPORTS_KEY.
+
+name: Update scores and cards
+
+on:
+  schedule:
+    - cron: "0 6 * * *"    # 2 PM Manila (times here are UTC)
+    - cron: "0 8 * * *"    # 4 PM Manila
+    - cron: "0 12 * * *"   # 8 PM Manila
+    - cron: "0 15 * * *"   # 11 PM Manila
+  workflow_dispatch: {}
+
+permissions:
+  contents: write   # to publish to the gh-pages branch
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: Asia/Manila
+      PYTHONIOENCODING: utf-8
+      PYTHONUNBUFFERED: "1"
+      APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
+
+    steps:
+      - name: Get the project
+        uses: actions/checkout@v4
+
+      - name: Get the data that's live now (gh-pages branch)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git ls-remote --exit-code --heads origin gh-pages > /dev/null; then
+            git clone --quiet --depth 1 --branch gh-pages \
+              "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" published
+          else
+            echo "No gh-pages branch yet: starting fresh."
+            mkdir published && git -C published init --quiet -b gh-pages
+          fi
+          mkdir -p website/data website/assets/cards
+          cp -r published/data/. website/data/ 2>/dev/null || true
+          cp -r published/assets/cards/. website/assets/cards/ 2>/dev/null || true
+          echo "Restored $(ls website/data/box 2>/dev/null | wc -l) box scores."
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install add-ons
+        run: |
+          sudo apt-get install -y -qq fonts-dejavu-core > /dev/null
+          pip install --quiet -r requirements.txt
+
+      - name: Make last night's NBA cards
+        continue-on-error: true   # if NBA.com is unreachable, still update the scores
+        run: python make_cards.py --scheduled
+
+      - name: Update scores, box scores and Pinoy Imports
+        run: python fetch_scores.py
+
+      - name: Publish to GitHub Pages
+        run: |
+          mkdir -p published/data published/assets
+          for f in scores.json pinoys.json performances.json; do
+            [ -f "website/data/$f" ] && cp "website/data/$f" published/data/
+          done
+          rm -rf published/data/box published/assets/cards
+          cp -r website/data/box published/data/box 2>/dev/null || true
+          cp -r website/assets/cards published/assets/cards 2>/dev/null || true
+          touch published/.nojekyll
+          echo '<!doctype html><meta charset="utf-8"><title>Hoopslocale data</title><p>Live data for <a href="https://hoopslocale.com">hoopslocale.com</a>.</p>' > published/index.html
+          cd published
+          git config user.name "Hoopslocale bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit --quiet -m "Data update $(date '+%Y-%m-%d %H:%M') PHT"
+            git push --quiet "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" HEAD:gh-pages
+            echo "Published."
+          fi

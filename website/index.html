@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hoopslocale</title>
+  <meta name="description" content="Hoopslocale — where we talk all things basketball. Nightly NBA top performances, takes and stat cards.">
+  <meta name="theme-color" content="#FF530D">
+  <link rel="icon" type="image/png" href="assets/round-orange.png">
+  <meta property="og:title" content="Hoopslocale">
+  <meta property="og:description" content="Where we talk all things basketball.">
+  <meta property="og:image" content="assets/round-orange.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Zilla+Slab:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="nav-logo" aria-label="Hoopslocale home">
+        <img src="assets/logo-white.png" alt="Hoopslocale">
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#scores">Scores</a>
+        <a href="#pinoys">Pinoy Imports</a>
+        <a href="columns/">Columns</a>
+        <a href="media/">Watch &amp; Listen</a>
+        <a href="#performances">Top Performances</a>
+        <a href="#follow" class="nav-cta">Follow</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-number" aria-hidden="true">1</div>
+      <div class="wrap hero-inner">
+        <span class="pill">Daily NBA recaps · Manila time</span>
+        <h1>
+          <span class="h1-small">Last night's</span>
+          <span class="h1-big">best games.</span>
+          <span class="h1-small">Every morning.</span>
+        </h1>
+        <p class="tagline">Where we talk all things basketball.</p>
+        <div class="hero-actions">
+          <a href="#performances" class="btn btn-white">See the top 3</a>
+          <a href="#follow" class="btn btn-ghost">Follow Hoopslocale</a>
+        </div>
+      </div>
+      <div class="hero-stats wrap">
+        <div><strong>3</strong><span>Cards a night</span></div>
+        <div><strong>2 PM</strong><span>Posted daily (PHT)</span></div>
+        <div><strong>30</strong><span>Teams covered</span></div>
+      </div>
+    </section>
+
+    <!-- SCORES (filled from data/scores.json, made by fetch_scores.py) -->
+    <section id="scores" class="section section-light scores">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Around the World</span>
+          <h2>Scores</h2>
+          <p class="lead">NBA, EuroLeague, PBA, B.Premier, KBL and FIBA. Tap a game for its box score. All times in Manila time.</p>
+        </div>
+        <div class="league-tabs" role="tablist" aria-label="Leagues"></div>
+        <div class="games" id="games" aria-live="polite"><p class="games-empty">Loading scores…</p></div>
+        <p class="scores-updated" id="scores-updated"></p>
+      </div>
+    </section>
+
+    <!-- PINOY IMPORTS (filled from data/pinoys.json by pinoys.js) -->
+    <section id="pinoys" class="section section-orange pinoys" hidden>
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow eyebrow-light">Filipinos Abroad</span>
+          <h2>Pinoy Imports</h2>
+          <p class="lead">Our Asian-quota imports in the KBL and B.Premier, game by game. Tap a game for the full box score.</p>
+        </div>
+        <div class="league-tabs pinoy-tabs" id="pinoy-tabs" role="tablist" aria-label="League"></div>
+        <div class="pinoy-grid" id="pinoy-grid"></div>
+      </div>
+    </section>
+
+    <!-- Box score window (opened by clicking a game) -->
+    <dialog class="boxscore" id="boxscore" aria-labelledby="bx-title">
+      <button class="bx-close" aria-label="Close box score">&times;</button>
+      <div class="bx-body" id="bx-body"></div>
+    </dialog>
+
+    <!-- COLUMNS (latest from data/columns.json, made by build_columns.py) -->
+    <section id="columns" class="section section-light columns-home" hidden>
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Columns</span>
+          <h2>Latest takes</h2>
+        </div>
+        <div class="col-grid" id="col-latest"></div>
+        <p class="center"><a href="columns/" class="btn btn-orange">All columns</a></p>
+      </div>
+    </section>
+
+    <!-- WATCH & LISTEN (latest from data/media.json, made by build_pages.py) -->
+    <section id="media" class="section section-light columns-home" hidden>
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Watch &amp; Listen</span>
+          <h2>Videos &amp; podcasts</h2>
+        </div>
+        <div class="media-grid" id="media-latest"></div>
+        <p class="center"><a href="media/" class="btn btn-orange">See all</a></p>
+      </div>
+    </section>
+
+    <!-- TOP PERFORMANCES -->
+    <section id="performances" class="section section-light">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Top Performances</span>
+          <h2 id="perf-date">Last night</h2>
+          <p class="lead">The three biggest individual NBA nights, ranked by Game Score.</p>
+        </div>
+
+        <!-- Filled from data/performances.json, which make_cards.py updates every day -->
+        <div class="cards" id="perf-cards"><p class="games-empty">Loading cards…</p></div>
+      </div>
+    </section>
+
+    <!-- WHAT WE DO -->
+    <section id="what-we-do" class="section section-orange">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow eyebrow-light">What We Do</span>
+          <h2>Basketball, made local.</h2>
+          <p class="lead">NBA games finish while the Philippines is at work. We do the box-score digging so you can catch up in one scroll.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <span class="feature-num">01</span>
+            <h3>Nightly stat cards</h3>
+            <p>The top three performances of every NBA night, as clean ready-to-share cards.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-num">02</span>
+            <h3>Hot takes &amp; breakdowns</h3>
+            <p>What the numbers mean — trades, streaks, and the storylines worth arguing about.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-num">03</span>
+            <h3>A home for hoopers</h3>
+            <p>A community of Filipino fans who live and breathe the game. Join the conversation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAME SCORE -->
+    <section id="game-score" class="section section-light">
+      <div class="wrap split">
+        <div>
+          <span class="eyebrow">How we rank</span>
+          <h2>Game Score</h2>
+          <p class="lead">A standard formula by John Hollinger that turns a whole box score into one number.</p>
+          <ul class="ticks">
+            <li><b>Counts up:</b> points, efficient shooting, rebounds, assists, steals, blocks</li>
+            <li><b>Counts down:</b> missed shots, turnovers, fouls</li>
+          </ul>
+        </div>
+        <div class="scale" role="img" aria-label="Game Score scale: about 10 is average, 20 is great, 30 is elite, 40 and up is a monster night">
+          <div class="scale-row"><span class="scale-val">10</span><span class="scale-bar" style="--w:25%"></span><span class="scale-lbl">Average game</span></div>
+          <div class="scale-row"><span class="scale-val">20</span><span class="scale-bar" style="--w:50%"></span><span class="scale-lbl">Great night</span></div>
+          <div class="scale-row"><span class="scale-val">30</span><span class="scale-bar" style="--w:75%"></span><span class="scale-lbl">Elite</span></div>
+          <div class="scale-row"><span class="scale-val">40+</span><span class="scale-bar" style="--w:100%"></span><span class="scale-lbl">Monster night</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOLLOW -->
+    <section id="follow" class="section section-orange follow">
+      <div class="wrap follow-inner">
+        <img src="assets/logo-white.png" alt="" class="follow-logo">
+        <h2>Never miss a big night.</h2>
+        <p class="lead">Fresh cards drop every afternoon. Follow along wherever you scroll.</p>
+        <div class="socials">
+          <a href="#" class="btn btn-white">Facebook</a>
+          <a href="#" class="btn btn-white">Instagram</a>
+          <a href="#" class="btn btn-white">TikTok</a>
+          <a href="#" class="btn btn-white">X</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <img src="assets/logo-orange.png" alt="Hoopslocale" class="footer-logo">
+      <p>&copy; <span id="year">2026</span> Hoopslocale. Stats via NBA.com. Not affiliated with the NBA.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+    document.querySelectorAll('.nav-links a').forEach(a =>
+      a.addEventListener('click', () => { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', false); }));
+    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 20), { passive: true });
+  </script>
+  <script src="config.js"></script>
+  <script src="scores.js"></script>
+  <script src="pinoys.js"></script>
+  <script>
+    // Latest videos and podcasts (the HTML is made by build_pages.py from your own entries)
+    fetch('data/media.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(items => {
+      if (!items.length) return;
+      document.getElementById('media-latest').innerHTML = items.map(i => i.html).join('');
+      document.getElementById('media').hidden = false;
+    }).catch(() => {});
+  </script>
+  <script>
+    // Top Performances: the latest night's stat cards
+    fetch(HL.data('data/performances.json'), { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject()).then(d => {
+      const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      document.getElementById('perf-date').textContent = d.date_label;
+      document.getElementById('perf-cards').innerHTML = d.cards.map(c => `
+        <figure class="card">
+          <span class="rank">#${c.rank}</span>
+          <img src="${esc(HL.data(c.image))}" alt="${esc(c.player)} stat card: ${esc(c.line)}, ${esc(c.game)}" loading="lazy">
+          <figcaption><strong>${esc(c.player)}</strong><span>${esc(c.team_name)} · ${esc(c.line)}</span><span>${esc(c.game)}</span></figcaption>
+        </figure>`).join('');
+    }).catch(() => {
+      document.getElementById('perf-cards').innerHTML = '<p class="games-empty">Cards are not available right now.</p>';
+    });
+  </script>
+  <script>
+    // Latest columns on the homepage
+    fetch('data/columns.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(posts => {
+      if (!posts.length) return;
+      const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      document.getElementById('col-latest').innerHTML = posts.map(p => `
+        <a class="col-card" href="${esc(p.url)}">
+          <div class="col-img">${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.alt)}" loading="lazy">` : '<span class="col-noimg"></span>'}</div>
+          <div class="col-text">
+            <span class="col-date">${esc(p.date)}</span>
+            <h3>${esc(p.title)}</h3>
+            ${p.summary ? `<p>${esc(p.summary)}</p>` : ''}
+            <span class="col-by">By ${esc(p.author)}</span>
+          </div>
+        </a>`).join('');
+      document.getElementById('columns').hidden = false;
+    }).catch(() => {});
+  </script>
+</body>
+</html>
