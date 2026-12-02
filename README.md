@@ -15,7 +15,27 @@ Double-click **`run_cards.bat`**. It will:
 If you run it earlier, unfinished games are listed as "not included". Just run it again later
 and the cards are replaced with the updated top 3.
 
-## Automatic daily run (2 PM, with retries at 4 PM and 8 PM)
+## The live site: https://hoopslocale.com
+
+| Part | Where it runs |
+|---|---|
+| The website | **Netlify** (project "hoopslocale"), built from the `main` branch of github.com/bongparedes/hoopslocale |
+| Scores, box scores, Pinoy Imports, NBA cards | **GitHub Actions** job "Update scores and cards" (`.github/workflows/update-data.yml`) at **2, 4, 8 and 11 PM** Manila time |
+| Where that data is published | The `gh-pages` branch → https://bongparedes.github.io/hoopslocale/ (the site reads it; see `website/config.js`) |
+| Columns and Watch & Listen | Written at https://hoopslocale.com/admin/ (sign in with GitHub) |
+| Domain | Porkbun: A record `@` → `75.2.60.5`, CNAME `www` → `hoopslocale.netlify.app` |
+
+- **Run the data job now:** GitHub → Actions → "Update scores and cards" → Run workflow.
+- **Netlify credits:** every change to `main` (a published post, or a code change) rebuilds the
+  site and uses 15 of the 300 free monthly credits. The data job never touches Netlify.
+- On GitHub, stats.nba.com is blocked, so the job uses NBA.com's live data (`HL_NBA_SOURCE=live`):
+  NBA cards are worked out from the saved box scores. On this PC the usual stats source is used.
+- The API-Sports key is a GitHub secret called `APISPORTS_KEY` (Settings → Secrets → Actions).
+
+## The old PC daily task (switched off since Dec 2, 2026)
+
+GitHub now does this job, so the Windows task below is **disabled**. It can be switched back on
+in Task Scheduler if ever needed (for example, while GitHub has an outage).
 
 A Windows Task Scheduler task called **"Hoopslocale Stat Cards"** runs every day at
 **2:00 PM, 4:00 PM and 8:00 PM**. Each run makes last night's cards (and puts them on the
