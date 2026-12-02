@@ -415,3 +415,10 @@ p.pinoy-game { cursor: default; }
   .nav.open .nav-links { max-height: 360px; padding-bottom: 16px; }
   .nav-links a { padding: 14px 0; }
 }
+
+/* Social posts (Instagram, X: official embeds; Facebook: Facebook's post plugin) */
+.embed-social { display: flex; justify-content: center; margin: 0 auto; max-width: 550px; }
+.embed-social blockquote { margin: 0 !important; width: 100%; background: var(--white); border-radius: 14px; padding: 16px; }
+.embed-social blockquote a { color: var(--orange); font-weight: 700; }
+.embed-facebook { height: 640px; max-width: 500px; margin: 0 auto; background: var(--white); border-radius: 12px; }
+.post-body .embed-social { margin: 1.6em auto; }

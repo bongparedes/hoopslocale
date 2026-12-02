@@ -10,12 +10,15 @@ Supported:
   TikTok    video links (tiktok.com/@name/video/123...), and short links (vm.tiktok.com/...)
   Spotify   podcast episodes and shows, tracks, playlists (open.spotify.com)
   Apple     podcast shows and episodes (podcasts.apple.com)
+  Instagram posts and reels (instagram.com/p/..., /reel/...)  - shown as the official Instagram post
+  Facebook  posts, photos and videos/reels from pages (facebook.com/..., fb.watch/...)
+  X         posts (x.com/name/status/123... or twitter.com/...)  - shown as the official X post
   Files     .mp3 .m4a .wav .ogg (audio) and .mp4 .webm .mov (video) uploaded in the editor
 """
 
 import html
 import re
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, quote, urlparse
 
 import requests
 
@@ -25,10 +28,12 @@ VIDEO_EXT = (".mp4", ".webm", ".mov", ".m4v")
 LABELS = {
     "youtube": "YouTube", "short": "YouTube Short", "tiktok": "TikTok", "spotify": "Spotify",
     "apple": "Apple Podcasts", "audio": "Audio", "video": "Video",
+    "instagram": "Instagram", "facebook": "Facebook", "facebook-video": "Facebook", "x": "X",
 }
 # Which filter each kind belongs to on the Watch & Listen page
 GROUPS = {"youtube": "videos", "video": "videos", "short": "shorts", "tiktok": "shorts",
-          "spotify": "podcasts", "apple": "podcasts", "audio": "podcasts"}
+          "spotify": "podcasts", "apple": "podcasts", "audio": "podcasts",
+          "instagram": "posts", "facebook": "posts", "facebook-video": "videos", "x": "posts"}
 
 
 def _resolve_short_link(url):
@@ -103,6 +108,35 @@ def embed_for(url):
                     "shape": "spotify-episode" if kind in ("episode", "track") else "spotify-show", "url": url}
         return None
 
+    # Instagram (official embed: the post stays on Instagram, credited to its account)
+    if host in ("instagram.com", "instagr.am"):
+        match = re.match(r"/(?:[\w.]+/)?(p|reel|reels|tv)/([\w-]+)", path)
+        if match:
+            kind = "reel" if match.group(1).startswith("reel") else match.group(1)
+            return {"kind": "instagram", "src": f"https://www.instagram.com/{kind}/{match.group(2)}/",
+                    "shape": "social", "url": url}
+        return None
+
+    # X / Twitter (official embed)
+    if host in ("x.com", "twitter.com", "mobile.twitter.com", "mobile.x.com"):
+        match = re.match(r"/([\w]+)/status(?:es)?/(\d+)", path)
+        if match:
+            return {"kind": "x", "src": f"https://twitter.com/{match.group(1)}/status/{match.group(2)}",
+                    "shape": "social", "url": url}
+        return None
+
+    # Facebook (Facebook's own embed plugin; works for public posts from pages)
+    if host in ("facebook.com", "web.facebook.com", "fb.watch", "fb.com"):
+        if host == "fb.watch" or re.search(r"/(videos|watch|reel|share/v|share/r)(/|$)", path):
+            return {"kind": "facebook-video",
+                    "src": "https://www.facebook.com/plugins/video.php?show_text=false&width=560&href=" + quote(url, safe=""),
+                    "shape": "wide", "url": url}
+        if path.strip("/"):
+            return {"kind": "facebook",
+                    "src": "https://www.facebook.com/plugins/post.php?show_text=true&width=500&href=" + quote(url, safe=""),
+                    "shape": "facebook", "url": url}
+        return None
+
     # Apple Podcasts
     if host == "podcasts.apple.com":
         episode = "i" in query
@@ -119,6 +153,14 @@ def player_html(embed, title=""):
     shape = embed["shape"]
     if embed["kind"] == "audio":
         return f'<div class="embed embed-audio"><audio controls preload="none" src="{src}" title="{t}"></audio></div>'
+    if embed["kind"] == "instagram":
+        # Instagram's official embed code; /embeds.js turns it into the post (with photo, caption and credit)
+        return (f'<div class="embed-social"><blockquote class="instagram-media" data-instgrm-captioned '
+                f'data-instgrm-permalink="{src}" data-instgrm-version="14">'
+                f'<a href="{src}" target="_blank" rel="noopener">View this post on Instagram</a></blockquote></div>')
+    if embed["kind"] == "x":
+        return (f'<div class="embed-social"><blockquote class="twitter-tweet" data-dnt="true" data-theme="light">'
+                f'<a href="{src}">View this post on X</a></blockquote></div>')
     if embed["kind"] == "video":
         return f'<div class="embed embed-wide"><video controls preload="metadata" src="{src}" title="{t}"></video></div>'
     allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"

@@ -61,12 +61,12 @@ collections:
       - name: body
         label: Column
         widget: markdown
-        hint: "To show a YouTube, TikTok, Spotify or Apple Podcasts player, paste its link on a line by itself."
+        hint: "To show a YouTube, TikTok, Spotify or Apple Podcasts player, or an official Instagram, Facebook or X post, paste its link on a line by itself."
 
   - name: media
     label: Watch & Listen
     label_singular: Video or podcast
-    description: TikToks, YouTube videos and Shorts, and podcast episodes. Paste a link, or upload a file.
+    description: TikToks, YouTube videos and Shorts, podcast episodes, and Instagram, Facebook or X posts. Paste a link, or upload a file.
     folder: website/media/posts
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
@@ -79,7 +79,7 @@ collections:
         label: Link
         widget: string
         required: false
-        hint: "Paste the link from TikTok, YouTube (video, Short or playlist), Spotify or Apple Podcasts. Leave empty if you upload a file below."
+        hint: "Paste the link from TikTok, YouTube (video, Short or playlist), Spotify, Apple Podcasts, or an Instagram, Facebook or X post. Leave empty if you upload a file below."
       - name: file
         label: Or upload an audio or video file
         widget: file

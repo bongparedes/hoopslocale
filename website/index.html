@@ -218,6 +218,7 @@
     window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 20), { passive: true });
   </script>
   <script src="config.js"></script>
+  <script src="embeds.js"></script>
   <script src="scores.js"></script>
   <script src="pinoys.js"></script>
   <script>
@@ -226,6 +227,7 @@
       if (!items.length) return;
       document.getElementById('media-latest').innerHTML = items.map(i => i.html).join('');
       document.getElementById('media').hidden = false;
+      HLEmbeds.load();
     }).catch(() => {});
   </script>
   <script>

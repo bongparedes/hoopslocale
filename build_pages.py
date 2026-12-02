@@ -101,6 +101,7 @@ def page(title, description, body, url, image=None):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Zilla+Slab:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
+  <script src="/embeds.js" defer></script>
 </head>
 <body class="subpage">
   <header class="nav">
@@ -226,7 +227,7 @@ def build_media(problems):
 
     filters = "".join(
         f'<button data-filter="{key}"{" aria-selected=\"true\"" if key == "all" else ""}>{label}</button>'
-        for key, label in [("all", "All"), ("videos", "Videos"), ("shorts", "Shorts &amp; TikToks"), ("podcasts", "Podcasts")])
+        for key, label in [("all", "All"), ("videos", "Videos"), ("shorts", "Shorts &amp; TikToks"), ("podcasts", "Podcasts"), ("posts", "Social posts")])
     listing = "".join(media_item_html(i) for i in items) or '<p class="games-empty">Nothing here yet. Check back soon.</p>'
     (MEDIA_OUT / "index.html").write_text(page("Watch & Listen | Hoopslocale", "Videos, Shorts, TikToks and podcasts from Hoopslocale.", f"""
     <section class="section section-light subpage-top">
@@ -234,7 +235,7 @@ def build_media(problems):
         <div class="section-head">
           <span class="eyebrow">Hoopslocale</span>
           <h1 class="page-title">Watch &amp; Listen</h1>
-          <p class="lead">Videos, Shorts, TikToks and podcast episodes.</p>
+          <p class="lead">Videos, Shorts, TikToks, podcasts and social posts.</p>
         </div>
         <div class="league-tabs media-filters" role="tablist" aria-label="Filter">{filters}</div>
         <div class="media-grid">{listing}
