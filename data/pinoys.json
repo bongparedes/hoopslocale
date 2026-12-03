@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:14+08:00",
+ "updated": "2026-12-04T01:02+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -183,7 +183,7 @@
     "ftm": 4,
     "fta": 4,
     "game": "kbl-512113.json",
-    "box": "data/box/kbl-512113.json",
+    "box": null,
     "feed_name": "Abando Rhenz"
    },
    "games": 3,
@@ -879,7 +879,7 @@
    "ftm": 4,
    "fta": 4,
    "game": "kbl-512113.json",
-   "box": "data/box/kbl-512113.json",
+   "box": null,
    "feed_name": "Abando Rhenz"
   },
   {

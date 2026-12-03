@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T22:14+08:00",
+ "updated": "2026-12-04T01:02+08:00",
  "days": [
-  "2026-11-30",
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "leagues": [
   {
@@ -467,6 +467,75 @@
      },
      "us_date": "2026-12-02",
      "box": "data/box/nba-0022600335.json"
+    },
+    {
+     "id": "0022600337",
+     "league": "nba",
+     "date": "2026-12-04",
+     "time": "8:30 AM",
+     "tip": "2026-12-04T08:30+08:00",
+     "status": "upcoming",
+     "status_text": "8:30 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Miami Heat",
+      "code": "MIA",
+      "logo": "https://cdn.nba.com/logos/nba/1610612748/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Washington Wizards",
+      "code": "WAS",
+      "logo": "https://cdn.nba.com/logos/nba/1610612764/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-03"
+    },
+    {
+     "id": "0022600338",
+     "league": "nba",
+     "date": "2026-12-04",
+     "time": "9:00 AM",
+     "tip": "2026-12-04T09:00+08:00",
+     "status": "upcoming",
+     "status_text": "9:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Chicago Bulls",
+      "code": "CHI",
+      "logo": "https://cdn.nba.com/logos/nba/1610612741/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Cleveland Cavaliers",
+      "code": "CLE",
+      "logo": "https://cdn.nba.com/logos/nba/1610612739/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-03"
+    },
+    {
+     "id": "0022600340",
+     "league": "nba",
+     "date": "2026-12-04",
+     "time": "11:00 AM",
+     "tip": "2026-12-04T11:00+08:00",
+     "status": "upcoming",
+     "status_text": "11:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Portland Trail Blazers",
+      "code": "POR",
+      "logo": "https://cdn.nba.com/logos/nba/1610612757/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Utah Jazz",
+      "code": "UTA",
+      "logo": "https://cdn.nba.com/logos/nba/1610612762/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-03"
     }
    ]
   },
@@ -627,268 +696,89 @@
       "logo": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png",
       "score": null
      }
+    },
+    {
+     "id": "E2026_146",
+     "league": "euroleague",
+     "date": "2026-12-05",
+     "time": "1:00 AM",
+     "tip": "2026-12-05T01:00+08:00",
+     "status": "upcoming",
+     "status_text": "1:00 AM PHT",
+     "round": "Round 15",
+     "home": {
+      "name": "Besiktas",
+      "code": "BJK",
+      "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png",
+      "score": null
+     },
+     "away": {
+      "name": "Panathinaikos",
+      "code": "PAO",
+      "logo": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png",
+      "score": null
+     }
+    },
+    {
+     "id": "E2026_147",
+     "league": "euroleague",
+     "date": "2026-12-05",
+     "time": "2:00 AM",
+     "tip": "2026-12-05T02:00+08:00",
+     "status": "upcoming",
+     "status_text": "2:00 AM PHT",
+     "round": "Round 15",
+     "home": {
+      "name": "Zalgiris",
+      "code": "ZAL",
+      "logo": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png",
+      "score": null
+     },
+     "away": {
+      "name": "Dubai",
+      "code": "DUB",
+      "logo": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png",
+      "score": null
+     }
+    },
+    {
+     "id": "E2026_150",
+     "league": "euroleague",
+     "date": "2026-12-05",
+     "time": "3:15 AM",
+     "tip": "2026-12-05T03:15+08:00",
+     "status": "upcoming",
+     "status_text": "3:15 AM PHT",
+     "round": "Round 15",
+     "home": {
+      "name": "Olympiacos",
+      "code": "OLY",
+      "logo": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png",
+      "score": null
+     },
+     "away": {
+      "name": "LDLC ASVEL",
+      "code": "ASV",
+      "logo": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png",
+      "score": null
+     }
     }
    ]
   },
   {
    "key": "pba",
    "name": "PBA",
-   "games": [
-    {
-     "id": "535209",
-     "league": "pba",
-     "date": "2026-12-04",
-     "time": "5:15 PM",
-     "tip": "2026-12-04T17:15+08:00",
-     "status": "upcoming",
-     "status_text": "5:15 PM PHT",
-     "round": "",
-     "home": {
-      "name": "Barangay Ginebra San Miguel",
-      "logo": "https://media.api-sports.io/basketball/teams/2767.png",
-      "score": null
-     },
-     "away": {
-      "name": "TNT Tropang 5G",
-      "logo": "https://media.api-sports.io/basketball/teams/2776.png",
-      "score": null
-     }
-    },
-    {
-     "id": "535210",
-     "league": "pba",
-     "date": "2026-12-04",
-     "time": "7:30 PM",
-     "tip": "2026-12-04T19:30+08:00",
-     "status": "upcoming",
-     "status_text": "7:30 PM PHT",
-     "round": "",
-     "home": {
-      "name": "Converge FiberXers",
-      "logo": "https://media.api-sports.io/basketball/teams/4899.png",
-      "score": null
-     },
-     "away": {
-      "name": "NLEX Road Warriors",
-      "logo": "https://media.api-sports.io/basketball/teams/2771.png",
-      "score": null
-     }
-    }
-   ]
+   "games": []
   },
   {
    "key": "bleague",
    "name": "B.Premier",
-   "games": [
-    {
-     "id": "504807",
-     "league": "bleague",
-     "date": "2026-12-04",
-     "time": "6:05 PM",
-     "tip": "2026-12-04T18:05+08:00",
-     "status": "upcoming",
-     "status_text": "6:05 PM PHT",
-     "round": "",
-     "home": {
-      "name": "Diamond Dolphins",
-      "logo": "https://media.api-sports.io/basketball/teams/752.png",
-      "score": null
-     },
-     "away": {
-      "name": "Nagasaki",
-      "logo": "https://media.api-sports.io/basketball/teams/6034.png",
-      "score": null
-     }
-    },
-    {
-     "id": "504808",
-     "league": "bleague",
-     "date": "2026-12-04",
-     "time": "6:05 PM",
-     "tip": "2026-12-04T18:05+08:00",
-     "status": "upcoming",
-     "status_text": "6:05 PM PHT",
-     "round": "",
-     "home": {
-      "name": "NeoPhoenix",
-      "logo": "https://media.api-sports.io/basketball/teams/755.png",
-      "score": null
-     },
-     "away": {
-      "name": "Levanga Hokkaido",
-      "logo": "https://media.api-sports.io/basketball/teams/7905.png",
-      "score": null
-     }
-    },
-    {
-     "id": "504809",
-     "league": "bleague",
-     "date": "2026-12-04",
-     "time": "6:05 PM",
-     "tip": "2026-12-04T18:05+08:00",
-     "status": "upcoming",
-     "status_text": "6:05 PM PHT",
-     "round": "",
-     "home": {
-      "name": "Saga",
-      "logo": "https://media.api-sports.io/basketball/teams/6035.png",
-      "score": null
-     },
-     "away": {
-      "name": "Toyama",
-      "logo": "https://media.api-sports.io/basketball/teams/763.png",
-      "score": null
-     }
-    },
-    {
-     "id": "504810",
-     "league": "bleague",
-     "date": "2026-12-04",
-     "time": "6:05 PM",
-     "tip": "2026-12-04T18:05+08:00",
-     "status": "upcoming",
-     "status_text": "6:05 PM PHT",
-     "round": "",
-     "home": {
-      "name": "Shiga",
-      "logo": "https://media.api-sports.io/basketball/teams/760.png",
-      "score": null
-     },
-     "away": {
-      "name": "Alvark",
-      "logo": "https://media.api-sports.io/basketball/teams/749.png",
-      "score": null
-     }
-    },
-    {
-     "id": "504811",
-     "league": "bleague",
-     "date": "2026-12-04",
-     "time": "6:05 PM",
-     "tip": "2026-12-04T18:05+08:00",
-     "status": "upcoming",
-     "status_text": "6:05 PM PHT",
-     "round": "",
-     "home": {
-      "name": "Yokohama",
-      "logo": "https://media.api-sports.io/basketball/teams/765.png",
-      "score": null
-     },
-     "away": {
-      "name": "Shimane",
-      "logo": "https://media.api-sports.io/basketball/teams/761.png",
-      "score": null
-     }
-    },
-    {
-     "id": "504812",
-     "league": "bleague",
-     "date": "2026-12-04",
-     "time": "6:35 PM",
-     "tip": "2026-12-04T18:35+08:00",
-     "status": "upcoming",
-     "status_text": "6:35 PM PHT",
-     "round": "",
-     "home": {
-      "name": "SeaHorses Mikawa",
-      "logo": "https://media.api-sports.io/basketball/teams/759.png",
-      "score": null
-     },
-     "away": {
-      "name": "Utsunomiya Brex",
-      "logo": "https://media.api-sports.io/basketball/teams/764.png",
-      "score": null
-     }
-    }
-   ]
+   "games": []
   },
   {
    "key": "kbl",
    "name": "KBL",
-   "games": [
-    {
-     "id": "512115",
-     "league": "kbl",
-     "date": "2026-12-03",
-     "time": "6:00 PM",
-     "tip": "2026-12-03T18:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Goyang Sono",
-      "logo": "https://media.api-sports.io/basketball/teams/1103.png",
-      "score": 81
-     },
-     "away": {
-      "name": "Seoul Knights",
-      "logo": "https://media.api-sports.io/basketball/teams/1108.png",
-      "score": 73
-     },
-     "box": "data/box/kbl-512115.json"
-    },
-    {
-     "id": "512116",
-     "league": "kbl",
-     "date": "2026-12-03",
-     "time": "6:00 PM",
-     "tip": "2026-12-03T18:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "LG Sakers",
-      "logo": "https://media.api-sports.io/basketball/teams/1106.png",
-      "score": 82
-     },
-     "away": {
-      "name": "Anyang JungKwanJang",
-      "logo": "https://media.api-sports.io/basketball/teams/1102.png",
-      "score": 79
-     },
-     "box": "data/box/kbl-512116.json"
-    },
-    {
-     "id": "512117",
-     "league": "kbl",
-     "date": "2026-12-04",
-     "time": "6:00 PM",
-     "tip": "2026-12-04T18:00+08:00",
-     "status": "upcoming",
-     "status_text": "6:00 PM PHT",
-     "round": "",
-     "home": {
-      "name": "KCC Egis",
-      "logo": "https://media.api-sports.io/basketball/teams/1105.png",
-      "score": null
-     },
-     "away": {
-      "name": "Seoul Thunders",
-      "logo": "https://media.api-sports.io/basketball/teams/1109.png",
-      "score": null
-     }
-    },
-    {
-     "id": "512118",
-     "league": "kbl",
-     "date": "2026-12-04",
-     "time": "6:00 PM",
-     "tip": "2026-12-04T18:00+08:00",
-     "status": "upcoming",
-     "status_text": "6:00 PM PHT",
-     "round": "",
-     "home": {
-      "name": "Suwon KT",
-      "logo": "https://media.api-sports.io/basketball/teams/3173.png",
-      "score": null
-     },
-     "away": {
-      "name": "Mobis Phoebus",
-      "logo": "https://media.api-sports.io/basketball/teams/1107.png",
-      "score": null
-     }
-    }
-   ]
+   "games": []
   },
   {
    "key": "fiba",
