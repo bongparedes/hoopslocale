@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:54+08:00",
+ "updated": "2026-12-03T14:27+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -33,7 +33,7 @@
     "ftm": 2,
     "fta": 2,
     "game": "kbl-512112.json",
-    "box": "data/box/kbl-512112.json",
+    "box": null,
     "feed_name": "Gutang Justin"
    },
    "games": 3,
@@ -381,7 +381,7 @@
     "ftm": 0,
     "fta": 0,
     "game": "bleague-504803.json",
-    "box": "data/box/bleague-504803.json",
+    "box": null,
     "feed_name": "A. Edu"
    },
    "games": 4,
@@ -481,7 +481,7 @@
     "ftm": 0,
     "fta": 0,
     "game": "bleague-504804.json",
-    "box": "data/box/bleague-504804.json",
+    "box": null,
     "feed_name": "Q. Millora-Brown"
    },
    "games": 4,
@@ -636,7 +636,7 @@
     "ftm": 2,
     "fta": 3,
     "game": "bleague-504804.json",
-    "box": "data/box/bleague-504804.json",
+    "box": null,
     "feed_name": "K. Ravena"
    },
    "games": 4,
@@ -736,7 +736,7 @@
     "ftm": 0,
     "fta": 0,
     "game": "bleague-504798.json",
-    "box": "data/box/bleague-504798.json",
+    "box": null,
     "feed_name": "Ramos Dwight"
    },
    "games": 5,
@@ -811,7 +811,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "bleague-504804.json",
-   "box": "data/box/bleague-504804.json",
+   "box": null,
    "feed_name": "Q. Millora-Brown"
   },
   {
@@ -840,7 +840,7 @@
    "ftm": 2,
    "fta": 3,
    "game": "bleague-504804.json",
-   "box": "data/box/bleague-504804.json",
+   "box": null,
    "feed_name": "K. Ravena"
   },
   {
@@ -869,7 +869,7 @@
    "ftm": 2,
    "fta": 2,
    "game": "kbl-512112.json",
-   "box": "data/box/kbl-512112.json",
+   "box": null,
    "feed_name": "Gutang Justin"
   },
   {
@@ -898,7 +898,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "bleague-504798.json",
-   "box": "data/box/bleague-504798.json",
+   "box": null,
    "feed_name": "Ramos Dwight"
   },
   {
@@ -927,7 +927,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "bleague-504803.json",
-   "box": "data/box/bleague-504803.json",
+   "box": null,
    "feed_name": "A. Edu"
   },
   {

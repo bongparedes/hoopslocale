@@ -1,37 +1,37 @@
 {
- "date": "2026-12-01",
- "date_label": "December 1, 2026",
- "complete": false,
+ "date": "2026-12-02",
+ "date_label": "December 2, 2026",
+ "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Pascal Siakam",
-   "team": "IND",
-   "team_name": "Indiana Pacers",
-   "line": "38 PTS · 2 REB · 4 AST",
-   "game": "W 124–107 @ CLE",
-   "game_score": 32.1,
-   "image": "assets/cards/2026-12-01/1_pascal-siakam.png"
+   "player": "Luka Dončić",
+   "team": "LAL",
+   "team_name": "Los Angeles Lakers",
+   "line": "45 PTS · 12 REB · 11 AST",
+   "game": "W 129–123 @ NOP",
+   "game_score": 39.9,
+   "image": "assets/cards/2026-12-02/1_luka-doncic.png"
   },
   {
    "rank": 2,
-   "player": "Tyrese Maxey",
-   "team": "PHI",
-   "team_name": "Philadelphia 76ers",
-   "line": "29 PTS · 2 REB · 4 AST",
-   "game": "W 103–97 vs MEM",
-   "game_score": 21.2,
-   "image": "assets/cards/2026-12-01/2_tyrese-maxey.png"
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "team_name": "San Antonio Spurs",
+   "line": "34 PTS · 11 REB · 5 AST",
+   "game": "W 120–109 vs TOR",
+   "game_score": 32.1,
+   "image": "assets/cards/2026-12-02/2_victor-wembanyama.png"
   },
   {
    "rank": 3,
-   "player": "LeBron James",
-   "team": "PHI",
-   "team_name": "Philadelphia 76ers",
-   "line": "20 PTS · 7 REB · 7 AST",
-   "game": "W 103–97 vs MEM",
-   "game_score": 19.2,
-   "image": "assets/cards/2026-12-01/3_lebron-james.png"
+   "player": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "team_name": "Oklahoma City Thunder",
+   "line": "33 PTS · 7 REB · 8 AST",
+   "game": "L 111–119 vs BKN",
+   "game_score": 29.0,
+   "image": "assets/cards/2026-12-02/3_shai-gilgeous-alexander.png"
   }
  ]
 }
