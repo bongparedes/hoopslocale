@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:53+08:00",
+ "updated": "2026-12-03T22:14+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -199,7 +199,12 @@
     "tp_pct": 33.3,
     "ft_pct": 62.5
    },
-   "missed": null
+   "missed": {
+    "count": 1,
+    "team": "Anyang JungKwanJang",
+    "from": "2026-12-03",
+    "to": "2026-12-03"
+   }
   },
   {
    "name": "Arvin Tolentino",
@@ -211,10 +216,10 @@
    "games": 0,
    "averages": null,
    "missed": {
-    "count": 4,
+    "count": 5,
     "team": "Seoul Knights",
     "from": "2026-11-11",
-    "to": "2026-11-19"
+    "to": "2026-12-03"
    }
   },
   {
@@ -223,15 +228,49 @@
    "league_name": "KBL",
    "team": "LG Sakers",
    "team_logo": "https://media.api-sports.io/basketball/teams/1106.png",
-   "last": null,
-   "games": 0,
-   "averages": null,
-   "missed": {
-    "count": 4,
+   "last": {
+    "player": "Carl Tamayo",
+    "date": "2026-12-03",
+    "league": "kbl",
     "team": "LG Sakers",
-    "from": "2026-11-11",
-    "to": "2026-11-18"
-   }
+    "team_logo": "https://media.api-sports.io/basketball/teams/1106.png",
+    "opponent": "Anyang JungKwanJang",
+    "where": "vs",
+    "result": "W",
+    "score": "82–79",
+    "final": true,
+    "status_text": "Final",
+    "dnp": false,
+    "min": "10:02",
+    "pts": 2,
+    "reb": 2,
+    "ast": 3,
+    "stl": null,
+    "blk": null,
+    "fgm": 1,
+    "fga": 5,
+    "tpm": 0,
+    "tpa": 3,
+    "ftm": 0,
+    "fta": 0,
+    "game": "kbl-512116.json",
+    "box": "data/box/kbl-512116.json",
+    "feed_name": "Tamayo Carl"
+   },
+   "games": 1,
+   "averages": {
+    "gp": 1,
+    "tracked_gp": 1,
+    "since": "2026-12-03",
+    "min": 10.0,
+    "pts": 2.0,
+    "reb": 2.0,
+    "ast": 3.0,
+    "fg_pct": 20.0,
+    "tp_pct": 0.0,
+    "ft_pct": null
+   },
+   "missed": null
   },
   {
    "name": "Kevin Quiambao",
@@ -241,45 +280,45 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/1103.png",
    "last": {
     "player": "Kevin Quiambao",
-    "date": "2026-11-15",
+    "date": "2026-12-03",
     "league": "kbl",
     "team": "Goyang Sono",
     "team_logo": "https://media.api-sports.io/basketball/teams/1103.png",
-    "opponent": "Wonju DB",
+    "opponent": "Seoul Knights",
     "where": "vs",
     "result": "W",
-    "score": "89–83",
+    "score": "81–73",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "39:08",
-    "pts": 17,
-    "reb": 5,
-    "ast": 10,
+    "min": "40:38",
+    "pts": 10,
+    "reb": 10,
+    "ast": 3,
     "stl": null,
     "blk": null,
-    "fgm": 4,
-    "fga": 10,
-    "tpm": 2,
-    "tpa": 6,
-    "ftm": 7,
-    "fta": 8,
-    "game": "kbl-512107.json",
-    "box": null,
+    "fgm": 3,
+    "fga": 14,
+    "tpm": 1,
+    "tpa": 10,
+    "ftm": 3,
+    "fta": 5,
+    "game": "kbl-512115.json",
+    "box": "data/box/kbl-512115.json",
     "feed_name": "K. Quiambao"
    },
-   "games": 3,
+   "games": 4,
    "averages": {
-    "gp": 3,
-    "tracked_gp": 3,
+    "gp": 4,
+    "tracked_gp": 4,
     "since": "2026-11-10",
-    "min": 38.5,
-    "pts": 11.7,
-    "reb": 7.7,
-    "ast": 5.7,
-    "fg_pct": 37.5,
-    "tp_pct": 33.3,
-    "ft_pct": 77.8
+    "min": 39.0,
+    "pts": 11.2,
+    "reb": 8.2,
+    "ast": 5.0,
+    "fg_pct": 32.6,
+    "tp_pct": 22.7,
+    "ft_pct": 71.4
    },
    "missed": null
   },
@@ -756,6 +795,64 @@
   }
  ],
  "games": [
+  {
+   "player": "Kevin Quiambao",
+   "date": "2026-12-03",
+   "league": "kbl",
+   "team": "Goyang Sono",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1103.png",
+   "opponent": "Seoul Knights",
+   "where": "vs",
+   "result": "W",
+   "score": "81–73",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "40:38",
+   "pts": 10,
+   "reb": 10,
+   "ast": 3,
+   "stl": null,
+   "blk": null,
+   "fgm": 3,
+   "fga": 14,
+   "tpm": 1,
+   "tpa": 10,
+   "ftm": 3,
+   "fta": 5,
+   "game": "kbl-512115.json",
+   "box": "data/box/kbl-512115.json",
+   "feed_name": "K. Quiambao"
+  },
+  {
+   "player": "Carl Tamayo",
+   "date": "2026-12-03",
+   "league": "kbl",
+   "team": "LG Sakers",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1106.png",
+   "opponent": "Anyang JungKwanJang",
+   "where": "vs",
+   "result": "W",
+   "score": "82–79",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "10:02",
+   "pts": 2,
+   "reb": 2,
+   "ast": 3,
+   "stl": null,
+   "blk": null,
+   "fgm": 1,
+   "fga": 5,
+   "tpm": 0,
+   "tpa": 3,
+   "ftm": 0,
+   "fta": 0,
+   "game": "kbl-512116.json",
+   "box": "data/box/kbl-512116.json",
+   "feed_name": "Tamayo Carl"
+  },
   {
    "player": "Rhenz Abando",
    "date": "2026-11-19",
@@ -2177,6 +2274,12 @@
     "listed": [
      "Kevin Quiambao"
     ]
+   },
+   "kbl-512115.json": {
+    "date": "2026-12-03",
+    "listed": [
+     "Kevin Quiambao"
+    ]
    }
   },
   "kbl|Mobis Phoebus": {
@@ -2215,6 +2318,10 @@
    "kbl-512114.json": {
     "date": "2026-11-19",
     "listed": []
+   },
+   "kbl-512115.json": {
+    "date": "2026-12-03",
+    "listed": []
    }
   },
   "kbl|LG Sakers": {
@@ -2233,6 +2340,12 @@
    "kbl-512112.json": {
     "date": "2026-11-18",
     "listed": []
+   },
+   "kbl-512116.json": {
+    "date": "2026-12-03",
+    "listed": [
+     "Carl Tamayo"
+    ]
    }
   },
   "kbl|KoGas": {
@@ -2301,6 +2414,10 @@
     "listed": [
      "Rhenz Abando"
     ]
+   },
+   "kbl-512116.json": {
+    "date": "2026-12-03",
+    "listed": []
    }
   },
   "bleague|Altiri Chiba": {

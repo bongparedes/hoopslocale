@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:53+08:00",
+ "updated": "2026-12-03T22:14+08:00",
  "days": [
   "2026-11-30",
   "2026-12-01",
@@ -812,19 +812,20 @@
      "date": "2026-12-03",
      "time": "6:00 PM",
      "tip": "2026-12-03T18:00+08:00",
-     "status": "upcoming",
-     "status_text": "6:00 PM PHT",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Goyang Sono",
       "logo": "https://media.api-sports.io/basketball/teams/1103.png",
-      "score": null
+      "score": 81
      },
      "away": {
       "name": "Seoul Knights",
       "logo": "https://media.api-sports.io/basketball/teams/1108.png",
-      "score": null
-     }
+      "score": 73
+     },
+     "box": "data/box/kbl-512115.json"
     },
     {
      "id": "512116",
@@ -832,19 +833,20 @@
      "date": "2026-12-03",
      "time": "6:00 PM",
      "tip": "2026-12-03T18:00+08:00",
-     "status": "upcoming",
-     "status_text": "6:00 PM PHT",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "LG Sakers",
       "logo": "https://media.api-sports.io/basketball/teams/1106.png",
-      "score": null
+      "score": 82
      },
      "away": {
       "name": "Anyang JungKwanJang",
       "logo": "https://media.api-sports.io/basketball/teams/1102.png",
-      "score": null
-     }
+      "score": 79
+     },
+     "box": "data/box/kbl-512116.json"
     },
     {
      "id": "512117",
