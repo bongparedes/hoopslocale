@@ -1,37 +1,37 @@
 {
- "date": "2026-12-02",
- "date_label": "December 2, 2026",
+ "date": "2026-12-03",
+ "date_label": "December 3, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Luka Dončić",
-   "team": "LAL",
-   "team_name": "Los Angeles Lakers",
-   "line": "45 PTS · 12 REB · 11 AST",
-   "game": "W 129–123 @ NOP",
-   "game_score": 39.9,
-   "image": "assets/cards/2026-12-02/1_luka-doncic.png"
+   "player": "Deni Avdija",
+   "team": "POR",
+   "team_name": "Portland Trail Blazers",
+   "line": "27 PTS · 8 REB · 10 AST",
+   "game": "W 118–109 vs UTA",
+   "game_score": 26.0,
+   "image": "assets/cards/2026-12-03/1_deni-avdija.png"
   },
   {
    "rank": 2,
-   "player": "Victor Wembanyama",
-   "team": "SAS",
-   "team_name": "San Antonio Spurs",
-   "line": "34 PTS · 11 REB · 5 AST",
-   "game": "W 120–109 vs TOR",
-   "game_score": 32.1,
-   "image": "assets/cards/2026-12-02/2_victor-wembanyama.png"
+   "player": "Jarrett Allen",
+   "team": "CLE",
+   "team_name": "Cleveland Cavaliers",
+   "line": "22 PTS · 12 REB · 1 AST",
+   "game": "W 116–104 @ CHI",
+   "game_score": 23.4,
+   "image": "assets/cards/2026-12-03/2_jarrett-allen.png"
   },
   {
    "rank": 3,
-   "player": "Shai Gilgeous-Alexander",
-   "team": "OKC",
-   "team_name": "Oklahoma City Thunder",
-   "line": "33 PTS · 7 REB · 8 AST",
-   "game": "L 111–119 vs BKN",
-   "game_score": 29.0,
-   "image": "assets/cards/2026-12-02/3_shai-gilgeous-alexander.png"
+   "player": "Bam Adebayo",
+   "team": "MIA",
+   "team_name": "Miami Heat",
+   "line": "23 PTS · 13 REB · 9 AST",
+   "game": "W 125–121 vs WAS",
+   "game_score": 22.7,
+   "image": "assets/cards/2026-12-03/3_bam-adebayo.png"
   }
  ]
 }
