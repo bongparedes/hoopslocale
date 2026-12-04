@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:09+08:00",
+ "updated": "2026-12-05T06:20+08:00",
  "days": [
   "2026-12-02",
   "2026-12-03",
@@ -805,20 +805,20 @@
      "date": "2026-12-05",
      "time": "3:15 AM",
      "tip": "2026-12-05T03:15+08:00",
-     "status": "live",
-     "status_text": "In progress",
+     "status": "final",
+     "status_text": "Final",
      "round": "Round 15",
      "home": {
       "name": "Olympiacos",
       "code": "OLY",
       "logo": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png",
-      "score": 0
+      "score": 97
      },
      "away": {
       "name": "LDLC ASVEL",
       "code": "ASV",
       "logo": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png",
-      "score": 0
+      "score": 81
      },
      "box": "data/box/euroleague-E2026_150.json"
     }
