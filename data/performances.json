@@ -1,37 +1,37 @@
 {
- "date": "2026-12-03",
- "date_label": "December 3, 2026",
+ "date": "2026-12-04",
+ "date_label": "December 4, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Deni Avdija",
-   "team": "POR",
-   "team_name": "Portland Trail Blazers",
-   "line": "27 PTS · 8 REB · 10 AST",
-   "game": "W 118–109 vs UTA",
-   "game_score": 26.0,
-   "image": "assets/cards/2026-12-03/1_deni-avdija.png"
+   "player": "Daniel Gafford",
+   "team": "DAL",
+   "team_name": "Dallas Mavericks",
+   "line": "32 PTS · 11 REB · 5 AST",
+   "game": "L 122–129 vs SAS",
+   "game_score": 34.4,
+   "image": "assets/cards/2026-12-04/1_daniel-gafford.png"
   },
   {
    "rank": 2,
-   "player": "Jarrett Allen",
-   "team": "CLE",
-   "team_name": "Cleveland Cavaliers",
-   "line": "22 PTS · 12 REB · 1 AST",
-   "game": "W 116–104 @ CHI",
-   "game_score": 23.4,
-   "image": "assets/cards/2026-12-03/2_jarrett-allen.png"
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "team_name": "San Antonio Spurs",
+   "line": "40 PTS · 6 REB · 2 AST",
+   "game": "W 129–122 @ DAL",
+   "game_score": 31.7,
+   "image": "assets/cards/2026-12-04/2_victor-wembanyama.png"
   },
   {
    "rank": 3,
-   "player": "Bam Adebayo",
-   "team": "MIA",
-   "team_name": "Miami Heat",
-   "line": "23 PTS · 13 REB · 9 AST",
-   "game": "W 125–121 vs WAS",
-   "game_score": 22.7,
-   "image": "assets/cards/2026-12-03/3_bam-adebayo.png"
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "team_name": "Dallas Mavericks",
+   "line": "38 PTS · 7 REB · 8 AST",
+   "game": "L 122–129 vs SAS",
+   "game_score": 29.3,
+   "image": "assets/cards/2026-12-04/3_cooper-flagg.png"
   }
  ]
 }
