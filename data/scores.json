@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:51+08:00",
+ "updated": "2026-12-06T03:43+08:00",
  "days": [
   "2026-12-03",
   "2026-12-04",
@@ -395,6 +395,52 @@
      },
      "us_date": "2026-12-04",
      "box": "data/box/nba-0022601203.json"
+    },
+    {
+     "id": "0022601201",
+     "league": "nba",
+     "date": "2026-12-06",
+     "time": "8:30 AM",
+     "tip": "2026-12-06T08:30+08:00",
+     "status": "upcoming",
+     "status_text": "8:30 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Detroit Pistons",
+      "code": "DET",
+      "logo": "https://cdn.nba.com/logos/nba/1610612765/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Boston Celtics",
+      "code": "BOS",
+      "logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-05"
+    },
+    {
+     "id": "0022601204",
+     "league": "nba",
+     "date": "2026-12-06",
+     "time": "11:00 AM",
+     "tip": "2026-12-06T11:00+08:00",
+     "status": "upcoming",
+     "status_text": "11:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Portland Trail Blazers",
+      "code": "POR",
+      "logo": "https://cdn.nba.com/logos/nba/1610612757/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Memphis Grizzlies",
+      "code": "MEM",
+      "logo": "https://cdn.nba.com/logos/nba/1610612763/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-05"
     }
    ]
   },
