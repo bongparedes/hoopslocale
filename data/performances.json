@@ -1,37 +1,37 @@
 {
- "date": "2026-12-04",
- "date_label": "December 4, 2026",
+ "date": "2026-12-05",
+ "date_label": "December 5, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Daniel Gafford",
-   "team": "DAL",
-   "team_name": "Dallas Mavericks",
-   "line": "32 PTS · 11 REB · 5 AST",
-   "game": "L 122–129 vs SAS",
-   "game_score": 34.4,
-   "image": "assets/cards/2026-12-04/1_daniel-gafford.png"
+   "player": "Ausar Thompson",
+   "team": "DET",
+   "team_name": "Detroit Pistons",
+   "line": "18 PTS · 13 REB · 10 AST",
+   "game": "L 103–117 vs BOS",
+   "game_score": 23.8,
+   "image": "assets/cards/2026-12-05/1_ausar-thompson.png"
   },
   {
    "rank": 2,
-   "player": "Victor Wembanyama",
-   "team": "SAS",
-   "team_name": "San Antonio Spurs",
-   "line": "40 PTS · 6 REB · 2 AST",
-   "game": "W 129–122 @ DAL",
-   "game_score": 31.7,
-   "image": "assets/cards/2026-12-04/2_victor-wembanyama.png"
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "team_name": "Boston Celtics",
+   "line": "27 PTS · 6 REB · 6 AST",
+   "game": "W 117–103 @ DET",
+   "game_score": 22.5,
+   "image": "assets/cards/2026-12-05/2_jayson-tatum.png"
   },
   {
    "rank": 3,
-   "player": "Cooper Flagg",
-   "team": "DAL",
-   "team_name": "Dallas Mavericks",
-   "line": "38 PTS · 7 REB · 8 AST",
-   "game": "L 122–129 vs SAS",
-   "game_score": 29.3,
-   "image": "assets/cards/2026-12-04/3_cooper-flagg.png"
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "team_name": "Detroit Pistons",
+   "line": "22 PTS · 2 REB · 3 AST",
+   "game": "L 103–117 vs BOS",
+   "game_score": 20.4,
+   "image": "assets/cards/2026-12-05/3_daniss-jenkins.png"
   }
  ]
 }
