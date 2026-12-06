@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:43+08:00",
+ "updated": "2026-12-07T06:16+08:00",
  "days": [
   "2026-12-04",
   "2026-12-05",
@@ -186,22 +186,23 @@
      "date": "2026-12-07",
      "time": "4:30 AM",
      "tip": "2026-12-07T04:30+08:00",
-     "status": "upcoming",
-     "status_text": "4:30 AM PHT",
+     "status": "live",
+     "status_text": "3rd Qtr",
      "round": "",
      "home": {
       "name": "Houston Rockets",
       "code": "HOU",
       "logo": "https://cdn.nba.com/logos/nba/1610612745/global/L/logo.svg",
-      "score": null
+      "score": 86
      },
      "away": {
       "name": "Phoenix Suns",
       "code": "PHX",
       "logo": "https://cdn.nba.com/logos/nba/1610612756/global/L/logo.svg",
-      "score": null
+      "score": 68
      },
-     "us_date": "2026-12-06"
+     "us_date": "2026-12-06",
+     "box": "data/box/nba-0022601205.json"
     },
     {
      "id": "0022601206",
