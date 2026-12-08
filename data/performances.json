@@ -1,37 +1,37 @@
 {
- "date": "2026-12-05",
- "date_label": "December 5, 2026",
+ "date": "2026-12-07",
+ "date_label": "December 7, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Ausar Thompson",
-   "team": "DET",
-   "team_name": "Detroit Pistons",
-   "line": "18 PTS · 13 REB · 10 AST",
-   "game": "L 103–117 vs BOS",
-   "game_score": 23.8,
-   "image": "assets/cards/2026-12-05/1_ausar-thompson.png"
+   "player": "Scottie Barnes",
+   "team": "TOR",
+   "team_name": "Toronto Raptors",
+   "line": "54 PTS · 7 REB · 7 AST",
+   "game": "W 117–111 vs CHA",
+   "game_score": 40.4,
+   "image": "assets/cards/2026-12-07/1_scottie-barnes.png"
   },
   {
    "rank": 2,
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "team_name": "Boston Celtics",
-   "line": "27 PTS · 6 REB · 6 AST",
-   "game": "W 117–103 @ DET",
-   "game_score": 22.5,
-   "image": "assets/cards/2026-12-05/2_jayson-tatum.png"
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "team_name": "Golden State Warriors",
+   "line": "47 PTS · 2 REB · 3 AST",
+   "game": "W 120–119 @ NOP",
+   "game_score": 38.2,
+   "image": "assets/cards/2026-12-07/2_stephen-curry.png"
   },
   {
    "rank": 3,
-   "player": "Daniss Jenkins",
-   "team": "DET",
-   "team_name": "Detroit Pistons",
-   "line": "22 PTS · 2 REB · 3 AST",
-   "game": "L 103–117 vs BOS",
-   "game_score": 20.4,
-   "image": "assets/cards/2026-12-05/3_daniss-jenkins.png"
+   "player": "Tyrese Haliburton",
+   "team": "IND",
+   "team_name": "Indiana Pacers",
+   "line": "33 PTS · 3 REB · 4 AST",
+   "game": "W 138–110 vs MIA",
+   "game_score": 29.9,
+   "image": "assets/cards/2026-12-07/3_tyrese-haliburton.png"
   }
  ]
 }

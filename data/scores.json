@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:01+08:00",
+ "updated": "2026-12-08T11:59+08:00",
  "days": [
   "2026-12-05",
   "2026-12-06",
@@ -282,20 +282,20 @@
      "date": "2026-12-08",
      "time": "8:00 AM",
      "tip": "2026-12-08T08:00+08:00",
-     "status": "live",
-     "status_text": "2nd Qtr",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Indiana Pacers",
       "code": "IND",
       "logo": "https://cdn.nba.com/logos/nba/1610612754/global/L/logo.svg",
-      "score": 61
+      "score": 138
      },
      "away": {
       "name": "Miami Heat",
       "code": "MIA",
       "logo": "https://cdn.nba.com/logos/nba/1610612748/global/L/logo.svg",
-      "score": 60
+      "score": 110
      },
      "us_date": "2026-12-07",
      "box": "data/box/nba-0022601212.json"
@@ -306,20 +306,20 @@
      "date": "2026-12-08",
      "time": "8:30 AM",
      "tip": "2026-12-08T08:30+08:00",
-     "status": "live",
-     "status_text": "1st Qtr",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Toronto Raptors",
       "code": "TOR",
       "logo": "https://cdn.nba.com/logos/nba/1610612761/global/L/logo.svg",
-      "score": 10
+      "score": 117
      },
      "away": {
       "name": "Charlotte Hornets",
       "code": "CHA",
       "logo": "https://cdn.nba.com/logos/nba/1610612766/global/L/logo.svg",
-      "score": 18
+      "score": 111
      },
      "us_date": "2026-12-07",
      "box": "data/box/nba-0022601213.json"
@@ -330,22 +330,23 @@
      "date": "2026-12-08",
      "time": "9:00 AM",
      "tip": "2026-12-08T09:00+08:00",
-     "status": "upcoming",
-     "status_text": "9:00 AM PHT",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Chicago Bulls",
       "code": "CHI",
       "logo": "https://cdn.nba.com/logos/nba/1610612741/global/L/logo.svg",
-      "score": null
+      "score": 91
      },
      "away": {
       "name": "Brooklyn Nets",
       "code": "BKN",
       "logo": "https://cdn.nba.com/logos/nba/1610612751/global/L/logo.svg",
-      "score": null
+      "score": 118
      },
-     "us_date": "2026-12-07"
+     "us_date": "2026-12-07",
+     "box": "data/box/nba-0022601214.json"
     },
     {
      "id": "0022601215",
@@ -353,22 +354,23 @@
      "date": "2026-12-08",
      "time": "9:00 AM",
      "tip": "2026-12-08T09:00+08:00",
-     "status": "upcoming",
-     "status_text": "9:00 AM PHT",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "New Orleans Pelicans",
       "code": "NOP",
       "logo": "https://cdn.nba.com/logos/nba/1610612740/global/L/logo.svg",
-      "score": null
+      "score": 119
      },
      "away": {
       "name": "Golden State Warriors",
       "code": "GSW",
       "logo": "https://cdn.nba.com/logos/nba/1610612744/global/L/logo.svg",
-      "score": null
+      "score": 120
      },
-     "us_date": "2026-12-07"
+     "us_date": "2026-12-07",
+     "box": "data/box/nba-0022601215.json"
     }
    ]
   },
