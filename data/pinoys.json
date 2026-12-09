@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:52+08:00",
+ "updated": "2026-12-09T09:11+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -59,44 +59,44 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/1107.png",
    "last": {
     "player": "Gerry Abadiano",
-    "date": "2026-12-06",
+    "date": "2026-12-08",
     "league": "kbl",
     "team": "Mobis Phoebus",
     "team_logo": "https://media.api-sports.io/basketball/teams/1107.png",
-    "opponent": "Wonju DB",
+    "opponent": "Anyang JungKwanJang",
     "where": "@",
     "result": "L",
-    "score": "74–79",
+    "score": "70–86",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "13:31",
-    "pts": 2,
-    "reb": 1,
-    "ast": 1,
+    "min": "6:00",
+    "pts": 5,
+    "reb": 0,
+    "ast": 0,
     "stl": null,
     "blk": null,
-    "fgm": 1,
+    "fgm": 2,
     "fga": 2,
-    "tpm": 0,
-    "tpa": 0,
+    "tpm": 1,
+    "tpa": 1,
     "ftm": 0,
     "fta": 0,
-    "game": "kbl-512124.json",
-    "box": "data/box/kbl-512124.json",
+    "game": "kbl-512126.json",
+    "box": "data/box/kbl-512126.json",
     "feed_name": "G. Abadiano"
    },
-   "games": 5,
+   "games": 6,
    "averages": {
-    "gp": 5,
-    "tracked_gp": 5,
+    "gp": 6,
+    "tracked_gp": 6,
     "since": "2026-11-10",
-    "min": 9.8,
-    "pts": 3.4,
-    "reb": 0.4,
+    "min": 9.1,
+    "pts": 3.7,
+    "reb": 0.3,
     "ast": 0.2,
-    "fg_pct": 41.2,
-    "tp_pct": 25.0,
+    "fg_pct": 47.4,
+    "tp_pct": 40.0,
     "ft_pct": 100.0
    },
    "missed": null
@@ -200,10 +200,10 @@
     "ft_pct": 62.5
    },
    "missed": {
-    "count": 2,
+    "count": 3,
     "team": "Anyang JungKwanJang",
     "from": "2026-12-03",
-    "to": "2026-12-05"
+    "to": "2026-12-08"
    }
   },
   {
@@ -824,6 +824,35 @@
   }
  ],
  "games": [
+  {
+   "player": "Gerry Abadiano",
+   "date": "2026-12-08",
+   "league": "kbl",
+   "team": "Mobis Phoebus",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1107.png",
+   "opponent": "Anyang JungKwanJang",
+   "where": "@",
+   "result": "L",
+   "score": "70–86",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "6:00",
+   "pts": 5,
+   "reb": 0,
+   "ast": 0,
+   "stl": null,
+   "blk": null,
+   "fgm": 2,
+   "fga": 2,
+   "tpm": 1,
+   "tpa": 1,
+   "ftm": 0,
+   "fta": 0,
+   "game": "kbl-512126.json",
+   "box": "data/box/kbl-512126.json",
+   "feed_name": "G. Abadiano"
+  },
   {
    "player": "Ray Parks",
    "date": "2026-12-07",
@@ -3125,6 +3154,12 @@
     "listed": [
      "Gerry Abadiano"
     ]
+   },
+   "kbl-512126.json": {
+    "date": "2026-12-08",
+    "listed": [
+     "Gerry Abadiano"
+    ]
    }
   },
   "kbl|Seoul Knights": {
@@ -3298,6 +3333,10 @@
    },
    "kbl-512119.json": {
     "date": "2026-12-05",
+    "listed": []
+   },
+   "kbl-512126.json": {
+    "date": "2026-12-08",
     "listed": []
    }
   },
