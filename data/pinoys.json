@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:08+08:00",
+ "updated": "2026-12-10T10:01+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -9,45 +9,45 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/1109.png",
    "last": {
     "player": "Justin Gutang",
-    "date": "2026-12-06",
+    "date": "2026-12-09",
     "league": "kbl",
     "team": "Seoul Thunders",
     "team_logo": "https://media.api-sports.io/basketball/teams/1109.png",
-    "opponent": "KoGas",
-    "where": "@",
+    "opponent": "KCC Egis",
+    "where": "vs",
     "result": "L",
-    "score": "69–82",
+    "score": "78–86",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "21:00",
-    "pts": 5,
-    "reb": 6,
+    "min": "29:58",
+    "pts": 19,
+    "reb": 10,
     "ast": 4,
     "stl": null,
     "blk": null,
-    "fgm": 2,
-    "fga": 2,
-    "tpm": 0,
-    "tpa": 0,
-    "ftm": 1,
+    "fgm": 8,
+    "fga": 12,
+    "tpm": 3,
+    "tpa": 5,
+    "ftm": 0,
     "fta": 2,
-    "game": "kbl-512122.json",
-    "box": "data/box/kbl-512122.json",
+    "game": "kbl-512127.json",
+    "box": "data/box/kbl-512127.json",
     "feed_name": "Gutang Justin"
    },
-   "games": 5,
+   "games": 6,
    "averages": {
-    "gp": 5,
-    "tracked_gp": 5,
+    "gp": 6,
+    "tracked_gp": 6,
     "since": "2026-11-09",
     "min": 30.0,
-    "pts": 11.4,
-    "reb": 6.6,
-    "ast": 4.4,
-    "fg_pct": 60.6,
-    "tp_pct": 50.0,
-    "ft_pct": 81.8
+    "pts": 12.7,
+    "reb": 7.2,
+    "ast": 4.3,
+    "fg_pct": 62.2,
+    "tp_pct": 52.4,
+    "ft_pct": 69.2
    },
    "missed": null
   },
@@ -824,6 +824,35 @@
   }
  ],
  "games": [
+  {
+   "player": "Justin Gutang",
+   "date": "2026-12-09",
+   "league": "kbl",
+   "team": "Seoul Thunders",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1109.png",
+   "opponent": "KCC Egis",
+   "where": "vs",
+   "result": "L",
+   "score": "78–86",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "29:58",
+   "pts": 19,
+   "reb": 10,
+   "ast": 4,
+   "stl": null,
+   "blk": null,
+   "fgm": 8,
+   "fga": 12,
+   "tpm": 3,
+   "tpa": 5,
+   "ftm": 0,
+   "fta": 2,
+   "game": "kbl-512127.json",
+   "box": "data/box/kbl-512127.json",
+   "feed_name": "Gutang Justin"
+  },
   {
    "player": "Gerry Abadiano",
    "date": "2026-12-08",
@@ -3090,6 +3119,12 @@
     "listed": [
      "Justin Gutang"
     ]
+   },
+   "kbl-512127.json": {
+    "date": "2026-12-09",
+    "listed": [
+     "Justin Gutang"
+    ]
    }
   },
   "kbl|Goyang Sono": {
@@ -3305,6 +3340,10 @@
    },
    "kbl-512123.json": {
     "date": "2026-12-06",
+    "listed": []
+   },
+   "kbl-512127.json": {
+    "date": "2026-12-09",
     "listed": []
    }
   },
