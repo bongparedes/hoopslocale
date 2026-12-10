@@ -28,6 +28,8 @@ import sys
 from datetime import date, datetime
 from pathlib import Path
 
+from urllib.parse import quote
+
 import markdown
 import yaml
 
@@ -117,6 +119,7 @@ def page(title, description, body, url, image=None, share_title=None, kind="webs
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Zilla+Slab:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
   <script src="/embeds.js" defer></script>
+  <script src="/share.js" defer></script>
 </head>
 <body class="subpage">
   <header class="nav">
@@ -151,8 +154,26 @@ def page(title, description, body, url, image=None, share_title=None, kind="webs
 """
 
 
+def share_bar(url, title, where):
+    """Share buttons for a column: plain links (no Facebook/X scripts, no tracking).
+    /share.js adds the phone's own Share menu, Copy link, and hides Viber on computers."""
+    full = SITE_URL + url
+    u, t = quote(full, safe=""), quote(title, safe="")
+    label = "Share this column" if where == "bottom" else "Share"
+    return f"""
+          <div class="share-bar share-{where}" data-url="{html.escape(full)}" data-title="{html.escape(title)}">
+            <span class="share-label">{label}</span>
+            <button type="button" class="share-btn share-native" hidden>Share</button>
+            <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u={u}" target="_blank" rel="noopener">Facebook</a>
+            <a class="share-btn" href="https://x.com/intent/tweet?text={t}&amp;url={u}" target="_blank" rel="noopener">X</a>
+            <a class="share-btn share-viber" href="viber://forward?text={quote(title + ' ' + full, safe='')}">Viber</a>
+            <button type="button" class="share-btn share-copy">Copy link</button>
+          </div>"""
+
+
 def column_page(post):
     cover = post.get("cover") or {}
+    url = f"/columns/{post['slug']}/"
     tags = "".join(f'<span class="tag">{html.escape(str(t))}</span>' for t in post.get("tags") or [])
     figure = ""
     if cover.get("image"):
@@ -173,18 +194,20 @@ def column_page(post):
           <h1>{html.escape(post['title'])}</h1>
           <p class="post-byline">By {html.escape(post.get('author') or 'Hoopslocale')} · <time datetime="{post['date'].isoformat()}">{nice_date(post['date'])}</time></p>
           {f'<div class="tags">{tags}</div>' if tags else ''}
+          {share_bar(url, post['title'], 'top')}
         </div>
       </header>
       <div class="wrap post-narrow">{figure}
         <div class="post-body">
 {text}
         </div>
+        {share_bar(url, post['title'], 'bottom')}
       </div>
     </article>"""
     share = post.get("share_image") or {}
     size = (share.get("width"), share.get("height")) if share.get("width") else None
     return page(f"{post['title']} | Hoopslocale", post.get("summary"), body,
-                f"/columns/{post['slug']}/", share.get("image") or cover.get("image"),
+                url, share.get("image") or cover.get("image"),
                 share_title=post["title"], kind="article", image_size=size,
                 robots="noindex" if post.get("draft") else None)
 
