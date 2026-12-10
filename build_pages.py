@@ -21,6 +21,7 @@ On this PC, double-click run_pages.bat after changing something.
 
 import html
 import json
+import os
 import re
 import shutil
 import sys
@@ -30,7 +31,7 @@ from pathlib import Path
 import markdown
 import yaml
 
-from embeds import GROUPS, LABELS, auto_embed_markdown, embed_for, player_html
+from embeds import GROUPS, LABELS, _inline_markdown as auto_caption, auto_embed_markdown, embed_for, player_html
 
 PROJECT = Path(__file__).parent
 SITE = PROJECT / "website"
@@ -43,6 +44,9 @@ MEDIA_DATA = SITE / "data" / "media.json"
 SITE_URL = "https://hoopslocale.com"
 HOMEPAGE_COUNT = 3
 HOMEPAGE_MEDIA_COUNT = 4
+# Set HL_PREVIEW_DRAFTS=1 to include drafts (marked "DRAFT PREVIEW") when checking on this PC.
+# Never set on Netlify, so drafts never go live.
+PREVIEW_DRAFTS = os.environ.get("HL_PREVIEW_DRAFTS") == "1"
 
 
 def read_post(path):
@@ -80,10 +84,14 @@ def credit_line(cover):
     return " · ".join(parts)
 
 
-def page(title, description, body, url, image=None):
+def page(title, description, body, url, image=None, share_title=None, kind="website", image_size=None, robots=None):
     """The shared page layout (same header and footer as the homepage)."""
     t, d = html.escape(title), html.escape(description or "Where we talk all things basketball.")
+    st = html.escape(share_title or title)
     og_image = image if (image or "").startswith("http") else SITE_URL + (image or "/assets/round-orange.png")
+    size = (f'\n  <meta property="og:image:width" content="{image_size[0]}">'
+            f'\n  <meta property="og:image:height" content="{image_size[1]}">') if image_size else ""
+    no_index = f'\n  <meta name="robots" content="{robots}">' if robots else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -93,10 +101,17 @@ def page(title, description, body, url, image=None):
   <meta name="description" content="{d}">
   <meta name="theme-color" content="#FF530D">
   <link rel="icon" type="image/png" href="/assets/round-orange.png">
-  <meta property="og:title" content="{t}">
+  <link rel="canonical" href="{SITE_URL}{url}">{no_index}
+  <meta property="og:type" content="{kind}">
+  <meta property="og:site_name" content="Hoopslocale">
+  <meta property="og:title" content="{st}">
   <meta property="og:description" content="{d}">
-  <meta property="og:image" content="{html.escape(og_image)}">
+  <meta property="og:image" content="{html.escape(og_image)}">{size}
   <meta property="og:url" content="{SITE_URL}{url}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{st}">
+  <meta name="twitter:description" content="{d}">
+  <meta name="twitter:image" content="{html.escape(og_image)}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Zilla+Slab:wght@400;500&display=swap" rel="stylesheet">
@@ -141,7 +156,8 @@ def column_page(post):
     tags = "".join(f'<span class="tag">{html.escape(str(t))}</span>' for t in post.get("tags") or [])
     figure = ""
     if cover.get("image"):
-        credit = credit_line(cover)
+        # A full caption (with links) wins over the short credit line built from the credit fields
+        credit = auto_caption(cover["caption"]) if cover.get("caption") else credit_line(cover)
         figure = f"""
       <figure class="post-cover">
         <img src="{html.escape(cover['image'])}" alt="{html.escape(cover.get('alt') or '')}">
@@ -152,6 +168,7 @@ def column_page(post):
     <article class="post">
       <header class="post-head">
         <div class="wrap post-narrow">
+          {'<p class="draft-banner">DRAFT PREVIEW: not published</p>' if post.get("draft") else ''}
           <a href="/columns/" class="post-back">&larr; All columns</a>
           <h1>{html.escape(post['title'])}</h1>
           <p class="post-byline">By {html.escape(post.get('author') or 'Hoopslocale')} · <time datetime="{post['date'].isoformat()}">{nice_date(post['date'])}</time></p>
@@ -164,8 +181,12 @@ def column_page(post):
         </div>
       </div>
     </article>"""
+    share = post.get("share_image") or {}
+    size = (share.get("width"), share.get("height")) if share.get("width") else None
     return page(f"{post['title']} | Hoopslocale", post.get("summary"), body,
-                f"/columns/{post['slug']}/", cover.get("image"))
+                f"/columns/{post['slug']}/", share.get("image") or cover.get("image"),
+                share_title=post["title"], kind="article", image_size=size,
+                robots="noindex" if post.get("draft") else None)
 
 
 def card(post):
@@ -266,7 +287,7 @@ def main():
         except Exception as problem:
             problems.append(f"{path.name}: {problem}")
             continue
-        if not post.get("draft"):
+        if not post.get("draft") or PREVIEW_DRAFTS:
             posts.append(post)
     posts.sort(key=lambda p: p["date"].timestamp(), reverse=True)
 

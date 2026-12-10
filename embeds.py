@@ -168,9 +168,65 @@ def player_html(embed, title=""):
             f'allow="{allow}" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>')
 
 
+_LINK_LINE = re.compile(r"^[ \t]*<?(https?://[^\s<>]+)>?[ \t]*$")
+_IMAGE_LINE = re.compile(r"^[ \t]*!\[([^\]]*)\]\(([^)\s]+)\)[ \t]*$")
+_CAPTION_LINE = re.compile(r"^[ \t]*Caption:[ \t]*(.+?)[ \t]*$", re.I)
+
+
+def _inline_markdown(text):
+    """Caption text may use **bold**, *italics* and [links](https://...)."""
+    import markdown
+    out = markdown.markdown(text, extensions=["smarty"]).strip()
+    return re.sub(r"^<p>(.*)</p>$", r"\1", out, flags=re.S)
+
+
+def _item_html(kind, value, caption):
+    if kind == "image":
+        alt, src = value
+        body = f'<img src="{html.escape(src)}" alt="{html.escape(alt)}" loading="lazy">'
+    else:
+        plain = re.sub(r"<[^>]+>", "", _inline_markdown(caption)) if caption else ""
+        body = player_html(value, plain[:120])
+    cap = f"<figcaption>{_inline_markdown(caption)}</figcaption>" if caption else ""
+    return f'<figure class="post-figure">{body}{cap}</figure>'
+
+
 def auto_embed_markdown(text):
-    """In a column, a link alone on its own line becomes a player."""
-    def replace(match):
-        embed = embed_for(match.group(1))
-        return f"\n{player_html(embed)}\n" if embed else match.group(0)
-    return re.sub(r"(?m)^[ \t]*<?(https?://[^\s<>]+)>?[ \t]*$", replace, text)
+    """
+    In a column:
+      - A link (YouTube, TikTok, Spotify, Apple Podcasts, Instagram, Facebook, X) alone on its
+        own line becomes a player.
+      - A line starting with "Caption:" right below a player or a picture becomes its caption.
+      - Two or more players/pictures (each with its optional caption) with NO blank line between
+        them sit side by side (stacked on phones).
+    """
+    lines = text.split("\n")
+    out, group, i = [], [], 0
+
+    def flush():
+        if not group:
+            return
+        items = "".join(_item_html(*g) for g in group)
+        if len(group) == 1:
+            out.append(f"\n{items}\n")
+        else:
+            out.append(f'\n<div class="embed-grid embed-grid-{min(len(group), 3)}">{items}</div>\n')
+        group.clear()
+
+    while i < len(lines):
+        line = lines[i]
+        link, image = _LINK_LINE.match(line), _IMAGE_LINE.match(line)
+        embed = embed_for(link.group(1)) if link else None
+        if embed or image:
+            caption = None
+            if i + 1 < len(lines) and _CAPTION_LINE.match(lines[i + 1]):
+                caption = _CAPTION_LINE.match(lines[i + 1]).group(1)
+                i += 1
+            group.append(("embed", embed, caption) if embed else ("image", (image.group(1), image.group(2)), caption))
+            i += 1
+            continue
+        flush()
+        out.append(line)
+        i += 1
+    flush()
+    return "\n".join(out)

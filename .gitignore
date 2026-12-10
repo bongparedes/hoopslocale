@@ -10,7 +10,7 @@ __pycache__/
 logs/
 output/
 .claude/
-netlify_preview_site.json
+netlify_preview_site*.json
 
 # ---- Made by the scheduled GitHub job and published to the gh-pages branch ----
 # (the live site reads these from https://bongparedes.github.io/hoopslocale/)
@@ -27,3 +27,6 @@ website/columns/index.html
 website/columns/*/
 !website/columns/posts/
 website/media/index.html
+
+# ---- Your own working files (Word drafts, social graphics): never uploaded ----
+Hoopslocale Columns/

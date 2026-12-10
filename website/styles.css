@@ -422,3 +422,15 @@ p.pinoy-game { cursor: default; }
 .embed-social blockquote a { color: var(--orange); font-weight: 700; }
 .embed-facebook { height: 640px; max-width: 500px; margin: 0 auto; background: var(--white); border-radius: 12px; }
 .post-body .embed-social { margin: 1.6em auto; }
+
+/* Column figures: players and pictures with captions, side-by-side groups */
+.post-figure { margin: 1.8em 0; }
+.post-figure img { width: 100%; border-radius: 16px; }
+.post-figure figcaption, .post-cover figcaption { margin-top: 10px; font-family: var(--sans); font-size: .82rem; line-height: 1.5; color: var(--muted); }
+.post-figure figcaption a, .post-cover figcaption a { color: var(--orange); font-weight: 700; }
+.post-body .embed-grid { display: grid; gap: 20px; margin: 1.8em 0; align-items: start; }
+.post-body .embed-grid-2 { grid-template-columns: repeat(2, 1fr); }
+.post-body .embed-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.post-body .embed-grid .post-figure { margin: 0; }
+@media (max-width: 768px) { .post-body .embed-grid-2, .post-body .embed-grid-3 { grid-template-columns: 1fr; } }
+.draft-banner { display: inline-block; background: var(--ink); color: var(--white); font-weight: 800; font-size: .75rem; letter-spacing: .16em; padding: 6px 12px; border-radius: 999px; margin-bottom: 14px; }
