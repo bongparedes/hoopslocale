@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:03+08:00",
+ "updated": "2026-12-11T15:28+08:00",
  "days": [
   "2026-12-08",
   "2026-12-09",
@@ -378,20 +378,20 @@
      "date": "2026-12-11",
      "time": "11:00 AM",
      "tip": "2026-12-11T11:00+08:00",
-     "status": "live",
-     "status_text": "4th Qtr",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Golden State Warriors",
       "code": "GSW",
       "logo": "https://cdn.nba.com/logos/nba/1610612744/global/L/logo.svg",
-      "score": 101
+      "score": 142
      },
      "away": {
       "name": "Denver Nuggets",
       "code": "DEN",
       "logo": "https://cdn.nba.com/logos/nba/1610612743/global/L/logo.svg",
-      "score": 93
+      "score": 117
      },
      "us_date": "2026-12-10",
      "box": "data/box/nba-0022601223.json"
@@ -402,20 +402,20 @@
      "date": "2026-12-11",
      "time": "11:00 AM",
      "tip": "2026-12-11T11:00+08:00",
-     "status": "live",
-     "status_text": "3rd Qtr",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Los Angeles Lakers",
       "code": "LAL",
       "logo": "https://cdn.nba.com/logos/nba/1610612747/global/L/logo.svg",
-      "score": 96
+      "score": 119
      },
      "away": {
       "name": "Utah Jazz",
       "code": "UTA",
       "logo": "https://cdn.nba.com/logos/nba/1610612762/global/L/logo.svg",
-      "score": 82
+      "score": 120
      },
      "us_date": "2026-12-10",
      "box": "data/box/nba-0022601224.json"
@@ -426,20 +426,20 @@
      "date": "2026-12-11",
      "time": "11:00 AM",
      "tip": "2026-12-11T11:00+08:00",
-     "status": "live",
-     "status_text": "4th Qtr",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Sacramento Kings",
       "code": "SAC",
       "logo": "https://cdn.nba.com/logos/nba/1610612758/global/L/logo.svg",
-      "score": 73
+      "score": 109
      },
      "away": {
       "name": "Minnesota Timberwolves",
       "code": "MIN",
       "logo": "https://cdn.nba.com/logos/nba/1610612750/global/L/logo.svg",
-      "score": 81
+      "score": 106
      },
      "us_date": "2026-12-10",
      "box": "data/box/nba-0022601225.json"
@@ -450,20 +450,20 @@
      "date": "2026-12-11",
      "time": "11:30 AM",
      "tip": "2026-12-11T11:30+08:00",
-     "status": "live",
-     "status_text": "3rd Qtr",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "LA Clippers",
       "code": "LAC",
       "logo": "https://cdn.nba.com/logos/nba/1610612746/global/L/logo.svg",
-      "score": 59
+      "score": 113
      },
      "away": {
       "name": "Houston Rockets",
       "code": "HOU",
       "logo": "https://cdn.nba.com/logos/nba/1610612745/global/L/logo.svg",
-      "score": 74
+      "score": 127
      },
      "us_date": "2026-12-10",
      "box": "data/box/nba-0022601226.json"

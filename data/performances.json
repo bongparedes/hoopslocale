@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
  "date_label": "December 10, 2026",
- "complete": false,
+ "complete": true,
  "cards": [
   {
    "rank": 1,
@@ -25,13 +25,13 @@
   },
   {
    "rank": 3,
-   "player": "Zion Williamson",
-   "team": "NOP",
-   "team_name": "New Orleans Pelicans",
-   "line": "31 PTS · 5 REB · 6 AST",
-   "game": "L 116–121 @ BKN",
-   "game_score": 28.0,
-   "image": "assets/cards/2026-12-10/3_zion-williamson.png"
+   "player": "Kevin Durant",
+   "team": "HOU",
+   "team_name": "Houston Rockets",
+   "line": "33 PTS · 3 REB · 8 AST",
+   "game": "W 127–113 @ LAC",
+   "game_score": 29.4,
+   "image": "assets/cards/2026-12-10/3_kevin-durant.png"
   }
  ]
 }
