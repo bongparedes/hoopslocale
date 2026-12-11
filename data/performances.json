@@ -1,37 +1,37 @@
 {
- "date": "2026-12-07",
- "date_label": "December 7, 2026",
- "complete": true,
+ "date": "2026-12-10",
+ "date_label": "December 10, 2026",
+ "complete": false,
  "cards": [
   {
    "rank": 1,
-   "player": "Scottie Barnes",
-   "team": "TOR",
-   "team_name": "Toronto Raptors",
-   "line": "54 PTS · 7 REB · 7 AST",
-   "game": "W 117–111 vs CHA",
-   "game_score": 40.4,
-   "image": "assets/cards/2026-12-07/1_scottie-barnes.png"
+   "player": "Karl-Anthony Towns",
+   "team": "NYK",
+   "team_name": "New York Knicks",
+   "line": "33 PTS · 10 REB · 6 AST",
+   "game": "W 114–103 @ CHA",
+   "game_score": 35.0,
+   "image": "assets/cards/2026-12-10/1_karl-anthony-towns.png"
   },
   {
    "rank": 2,
-   "player": "Stephen Curry",
-   "team": "GSW",
-   "team_name": "Golden State Warriors",
-   "line": "47 PTS · 2 REB · 3 AST",
-   "game": "W 120–119 @ NOP",
-   "game_score": 38.2,
-   "image": "assets/cards/2026-12-07/2_stephen-curry.png"
+   "player": "Trae Young",
+   "team": "WAS",
+   "team_name": "Washington Wizards",
+   "line": "26 PTS · 5 REB · 12 AST",
+   "game": "W 106–105 vs IND",
+   "game_score": 29.6,
+   "image": "assets/cards/2026-12-10/2_trae-young.png"
   },
   {
    "rank": 3,
-   "player": "Tyrese Haliburton",
-   "team": "IND",
-   "team_name": "Indiana Pacers",
-   "line": "33 PTS · 3 REB · 4 AST",
-   "game": "W 138–110 vs MIA",
-   "game_score": 29.9,
-   "image": "assets/cards/2026-12-07/3_tyrese-haliburton.png"
+   "player": "Zion Williamson",
+   "team": "NOP",
+   "team_name": "New Orleans Pelicans",
+   "line": "31 PTS · 5 REB · 6 AST",
+   "game": "L 116–121 @ BKN",
+   "game_score": 28.0,
+   "image": "assets/cards/2026-12-10/3_zion-williamson.png"
   }
  ]
 }
