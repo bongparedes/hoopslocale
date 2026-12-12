@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:41+08:00",
+ "updated": "2026-12-13T07:44+08:00",
  "days": [
   "2026-12-10",
   "2026-12-11",
@@ -354,22 +354,23 @@
      "date": "2026-12-13",
      "time": "6:00 AM",
      "tip": "2026-12-13T06:00+08:00",
-     "status": "upcoming",
-     "status_text": "6:00 AM PHT",
+     "status": "live",
+     "status_text": "3rd Qtr",
      "round": "",
      "home": {
       "name": "Memphis Grizzlies",
       "code": "MEM",
       "logo": "https://cdn.nba.com/logos/nba/1610612763/global/L/logo.svg",
-      "score": null
+      "score": 85
      },
      "away": {
       "name": "Milwaukee Bucks",
       "code": "MIL",
       "logo": "https://cdn.nba.com/logos/nba/1610612749/global/L/logo.svg",
-      "score": null
+      "score": 73
      },
-     "us_date": "2026-12-12"
+     "us_date": "2026-12-12",
+     "box": "data/box/nba-0022600341.json"
     },
     {
      "id": "0022600342",
