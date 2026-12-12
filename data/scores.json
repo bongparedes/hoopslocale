@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:13+08:00",
+ "updated": "2026-12-12T12:53+08:00",
  "days": [
   "2026-12-09",
   "2026-12-10",
@@ -378,22 +378,23 @@
      "date": "2026-12-12",
      "time": "9:00 AM",
      "tip": "2026-12-12T09:00+08:00",
-     "status": "upcoming",
-     "status_text": "9:00 AM PHT",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Boston Celtics",
       "code": "BOS",
       "logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg",
-      "score": null
+      "score": 94
      },
      "away": {
       "name": "San Antonio Spurs",
       "code": "SAS",
       "logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
-      "score": null
+      "score": 84
      },
-     "us_date": "2026-12-11"
+     "us_date": "2026-12-11",
+     "box": "data/box/nba-0062600001.json"
     }
    ]
   },
@@ -754,7 +755,7 @@
      "time": "6:15 PM",
      "tip": "2026-12-11T18:15+08:00",
      "status": "final",
-     "status_text": "Final",
+     "status_text": "Final (OT)",
      "round": "",
      "home": {
       "name": "Kyoto",
@@ -774,19 +775,20 @@
      "date": "2026-12-12",
      "time": "12:05 PM",
      "tip": "2026-12-12T12:05+08:00",
-     "status": "upcoming",
-     "status_text": "12:05 PM PHT",
+     "status": "live",
+     "status_text": "Quarter 2",
      "round": "",
      "home": {
       "name": "Diamond Dolphins",
       "logo": "https://media.api-sports.io/basketball/teams/752.png",
-      "score": null
+      "score": 47
      },
      "away": {
       "name": "Saga",
       "logo": "https://media.api-sports.io/basketball/teams/6035.png",
-      "score": null
-     }
+      "score": 29
+     },
+     "box": "data/box/bleague-504833.json"
     },
     {
      "id": "504834",

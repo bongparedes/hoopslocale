@@ -1,37 +1,37 @@
 {
- "date": "2026-12-10",
- "date_label": "December 10, 2026",
+ "date": "2026-12-11",
+ "date_label": "December 11, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Karl-Anthony Towns",
-   "team": "NYK",
-   "team_name": "New York Knicks",
-   "line": "33 PTS · 10 REB · 6 AST",
-   "game": "W 114–103 @ CHA",
-   "game_score": 35.0,
-   "image": "assets/cards/2026-12-10/1_karl-anthony-towns.png"
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "team_name": "San Antonio Spurs",
+   "line": "30 PTS · 14 REB · 1 AST",
+   "game": "L 84–94 @ BOS",
+   "game_score": 23.1,
+   "image": "assets/cards/2026-12-11/1_victor-wembanyama.png"
   },
   {
    "rank": 2,
-   "player": "Trae Young",
-   "team": "WAS",
-   "team_name": "Washington Wizards",
-   "line": "26 PTS · 5 REB · 12 AST",
-   "game": "W 106–105 vs IND",
-   "game_score": 29.6,
-   "image": "assets/cards/2026-12-10/2_trae-young.png"
+   "player": "Paul George",
+   "team": "BOS",
+   "team_name": "Boston Celtics",
+   "line": "22 PTS · 6 REB · 5 AST",
+   "game": "W 94–84 vs SAS",
+   "game_score": 17.4,
+   "image": "assets/cards/2026-12-11/2_paul-george.png"
   },
   {
    "rank": 3,
-   "player": "Kevin Durant",
-   "team": "HOU",
-   "team_name": "Houston Rockets",
-   "line": "33 PTS · 3 REB · 8 AST",
-   "game": "W 127–113 @ LAC",
-   "game_score": 29.4,
-   "image": "assets/cards/2026-12-10/3_kevin-durant.png"
+   "player": "Derrick White",
+   "team": "BOS",
+   "team_name": "Boston Celtics",
+   "line": "19 PTS · 4 REB · 2 AST",
+   "game": "W 94–84 vs SAS",
+   "game_score": 15.5,
+   "image": "assets/cards/2026-12-11/3_derrick-white.png"
   }
  ]
 }
