@@ -1,37 +1,37 @@
 {
  "date": "2026-12-12",
  "date_label": "December 12, 2026",
- "complete": false,
+ "complete": true,
  "cards": [
   {
    "rank": 1,
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "team_name": "Denver Nuggets",
+   "line": "31 PTS · 5 REB · 4 AST",
+   "game": "W 137–123 @ UTA",
+   "game_score": 28.6,
+   "image": "assets/cards/2026-12-12/1_jamal-murray.png"
+  },
+  {
+   "rank": 2,
    "player": "Donovan Mitchell",
    "team": "CLE",
    "team_name": "Cleveland Cavaliers",
    "line": "38 PTS · 4 REB · 4 AST",
    "game": "L 106–116 vs GSW",
    "game_score": 27.5,
-   "image": "assets/cards/2026-12-12/1_donovan-mitchell.png"
+   "image": "assets/cards/2026-12-12/2_donovan-mitchell.png"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "player": "Yaxel Lendeborg",
    "team": "GSW",
    "team_name": "Golden State Warriors",
    "line": "27 PTS · 7 REB · 9 AST",
    "game": "W 116–106 @ CLE",
    "game_score": 27.0,
-   "image": "assets/cards/2026-12-12/2_yaxel-lendeborg.png"
-  },
-  {
-   "rank": 3,
-   "player": "Brandin Podziemski",
-   "team": "GSW",
-   "team_name": "Golden State Warriors",
-   "line": "24 PTS · 6 REB · 6 AST",
-   "game": "W 116–106 @ CLE",
-   "game_score": 25.8,
-   "image": "assets/cards/2026-12-12/3_brandin-podziemski.png"
+   "image": "assets/cards/2026-12-12/3_yaxel-lendeborg.png"
   }
  ]
 }
