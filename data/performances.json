@@ -1,37 +1,37 @@
 {
- "date": "2026-12-12",
- "date_label": "December 12, 2026",
- "complete": true,
+ "date": "2026-12-13",
+ "date_label": "December 13, 2026",
+ "complete": false,
  "cards": [
   {
    "rank": 1,
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "team_name": "Denver Nuggets",
-   "line": "31 PTS · 5 REB · 4 AST",
-   "game": "W 137–123 @ UTA",
-   "game_score": 28.6,
-   "image": "assets/cards/2026-12-12/1_jamal-murray.png"
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "team_name": "Boston Celtics",
+   "line": "36 PTS · 6 REB · 11 AST",
+   "game": "W 115–105 @ BKN",
+   "game_score": 26.5,
+   "image": "assets/cards/2026-12-13/1_jayson-tatum.png"
   },
   {
    "rank": 2,
-   "player": "Donovan Mitchell",
-   "team": "CLE",
-   "team_name": "Cleveland Cavaliers",
-   "line": "38 PTS · 4 REB · 4 AST",
-   "game": "L 106–116 vs GSW",
-   "game_score": 27.5,
-   "image": "assets/cards/2026-12-12/2_donovan-mitchell.png"
+   "player": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "team_name": "Oklahoma City Thunder",
+   "line": "32 PTS · 1 REB · 4 AST",
+   "game": "W 116–110 vs TOR",
+   "game_score": 25.8,
+   "image": "assets/cards/2026-12-13/2_shai-gilgeous-alexander.png"
   },
   {
    "rank": 3,
-   "player": "Yaxel Lendeborg",
-   "team": "GSW",
-   "team_name": "Golden State Warriors",
-   "line": "27 PTS · 7 REB · 9 AST",
-   "game": "W 116–106 @ CLE",
-   "game_score": 27.0,
-   "image": "assets/cards/2026-12-12/3_yaxel-lendeborg.png"
+   "player": "Scottie Barnes",
+   "team": "TOR",
+   "team_name": "Toronto Raptors",
+   "line": "24 PTS · 14 REB · 6 AST",
+   "game": "L 110–116 @ OKC",
+   "game_score": 21.4,
+   "image": "assets/cards/2026-12-13/3_scottie-barnes.png"
   }
  ]
 }
