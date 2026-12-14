@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:01+08:00",
+ "updated": "2026-12-14T13:27+08:00",
  "days": [
   "2026-12-11",
   "2026-12-12",
@@ -666,20 +666,20 @@
      "date": "2026-12-14",
      "time": "10:00 AM",
      "tip": "2026-12-14T10:00+08:00",
-     "status": "live",
-     "status_text": "2nd Qtr",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Sacramento Kings",
       "code": "SAC",
       "logo": "https://cdn.nba.com/logos/nba/1610612758/global/L/logo.svg",
-      "score": 33
+      "score": 110
      },
      "away": {
       "name": "New Orleans Pelicans",
       "code": "NOP",
       "logo": "https://cdn.nba.com/logos/nba/1610612740/global/L/logo.svg",
-      "score": 42
+      "score": 122
      },
      "us_date": "2026-12-13",
      "box": "data/box/nba-0022600354.json"

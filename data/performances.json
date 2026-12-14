@@ -1,7 +1,7 @@
 {
  "date": "2026-12-13",
  "date_label": "December 13, 2026",
- "complete": false,
+ "complete": true,
  "cards": [
   {
    "rank": 1,
@@ -15,23 +15,23 @@
   },
   {
    "rank": 2,
+   "player": "Darius Acuff Jr.",
+   "team": "SAC",
+   "team_name": "Sacramento Kings",
+   "line": "36 PTS · 5 REB · 5 AST",
+   "game": "L 110–122 vs NOP",
+   "game_score": 27.5,
+   "image": "assets/cards/2026-12-13/2_darius-acuff-jr.png"
+  },
+  {
+   "rank": 3,
    "player": "Amen Thompson",
    "team": "HOU",
    "team_name": "Houston Rockets",
    "line": "31 PTS · 7 REB · 1 AST",
    "game": "L 107–115 @ CHI",
    "game_score": 27.2,
-   "image": "assets/cards/2026-12-13/2_amen-thompson.png"
-  },
-  {
-   "rank": 3,
-   "player": "Aaron Nesmith",
-   "team": "IND",
-   "team_name": "Indiana Pacers",
-   "line": "32 PTS · 6 REB · 3 AST",
-   "game": "W 122–108 vs DET",
-   "game_score": 26.9,
-   "image": "assets/cards/2026-12-13/3_aaron-nesmith.png"
+   "image": "assets/cards/2026-12-13/3_amen-thompson.png"
   }
  ]
 }
