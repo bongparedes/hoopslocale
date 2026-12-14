@@ -5,33 +5,33 @@
  "cards": [
   {
    "rank": 1,
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "team_name": "Boston Celtics",
-   "line": "36 PTS · 6 REB · 11 AST",
-   "game": "W 115–105 @ BKN",
-   "game_score": 26.5,
-   "image": "assets/cards/2026-12-13/1_jayson-tatum.png"
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "team_name": "San Antonio Spurs",
+   "line": "46 PTS · 15 REB · 8 AST",
+   "game": "W 111–106 vs LAC",
+   "game_score": 41.5,
+   "image": "assets/cards/2026-12-13/1_victor-wembanyama.png"
   },
   {
    "rank": 2,
-   "player": "Shai Gilgeous-Alexander",
-   "team": "OKC",
-   "team_name": "Oklahoma City Thunder",
-   "line": "32 PTS · 1 REB · 4 AST",
-   "game": "W 116–110 vs TOR",
-   "game_score": 25.8,
-   "image": "assets/cards/2026-12-13/2_shai-gilgeous-alexander.png"
+   "player": "Amen Thompson",
+   "team": "HOU",
+   "team_name": "Houston Rockets",
+   "line": "31 PTS · 7 REB · 1 AST",
+   "game": "L 107–115 @ CHI",
+   "game_score": 27.2,
+   "image": "assets/cards/2026-12-13/2_amen-thompson.png"
   },
   {
    "rank": 3,
-   "player": "Scottie Barnes",
-   "team": "TOR",
-   "team_name": "Toronto Raptors",
-   "line": "24 PTS · 14 REB · 6 AST",
-   "game": "L 110–116 @ OKC",
-   "game_score": 21.4,
-   "image": "assets/cards/2026-12-13/3_scottie-barnes.png"
+   "player": "Aaron Nesmith",
+   "team": "IND",
+   "team_name": "Indiana Pacers",
+   "line": "32 PTS · 6 REB · 3 AST",
+   "game": "W 122–108 vs DET",
+   "game_score": 26.9,
+   "image": "assets/cards/2026-12-13/3_aaron-nesmith.png"
   }
  ]
 }
