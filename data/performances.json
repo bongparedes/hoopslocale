@@ -1,37 +1,37 @@
 {
- "date": "2026-12-13",
- "date_label": "December 13, 2026",
- "complete": true,
+ "date": "2026-12-14",
+ "date_label": "December 14, 2026",
+ "complete": false,
  "cards": [
   {
    "rank": 1,
-   "player": "Victor Wembanyama",
-   "team": "SAS",
-   "team_name": "San Antonio Spurs",
-   "line": "46 PTS · 15 REB · 8 AST",
-   "game": "W 111–106 vs LAC",
-   "game_score": 41.5,
-   "image": "assets/cards/2026-12-13/1_victor-wembanyama.png"
+   "player": "Cedric Coward",
+   "team": "MEM",
+   "team_name": "Memphis Grizzlies",
+   "line": "44 PTS · 6 REB · 6 AST",
+   "game": "W 135–129 vs GSW",
+   "game_score": 38.4,
+   "image": "assets/cards/2026-12-14/1_cedric-coward.png"
   },
   {
    "rank": 2,
-   "player": "Darius Acuff Jr.",
-   "team": "SAC",
-   "team_name": "Sacramento Kings",
-   "line": "36 PTS · 5 REB · 5 AST",
-   "game": "L 110–122 vs NOP",
-   "game_score": 27.5,
-   "image": "assets/cards/2026-12-13/2_darius-acuff-jr.png"
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "team_name": "Golden State Warriors",
+   "line": "40 PTS · 4 REB · 3 AST",
+   "game": "L 129–135 @ MEM",
+   "game_score": 33.1,
+   "image": "assets/cards/2026-12-14/2_stephen-curry.png"
   },
   {
    "rank": 3,
-   "player": "Amen Thompson",
-   "team": "HOU",
-   "team_name": "Houston Rockets",
-   "line": "31 PTS · 7 REB · 1 AST",
-   "game": "L 107–115 @ CHI",
-   "game_score": 27.2,
-   "image": "assets/cards/2026-12-13/3_amen-thompson.png"
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "team_name": "Dallas Mavericks",
+   "line": "35 PTS · 7 REB · 11 AST",
+   "game": "W 119–104 vs MIL",
+   "game_score": 32.6,
+   "image": "assets/cards/2026-12-14/3_cooper-flagg.png"
   }
  ]
 }
