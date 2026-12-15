@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:14+08:00",
+ "updated": "2026-12-15T19:51+08:00",
  "days": [
   "2026-12-12",
   "2026-12-13",
@@ -1193,18 +1193,18 @@
      "date": "2026-12-15",
      "time": "6:00 PM",
      "tip": "2026-12-15T18:00+08:00",
-     "status": "upcoming",
-     "status_text": "6:00 PM PHT",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Seoul Knights",
       "logo": "https://media.api-sports.io/basketball/teams/1108.png",
-      "score": null
+      "score": 75
      },
      "away": {
       "name": "Suwon KT",
       "logo": "https://media.api-sports.io/basketball/teams/3173.png",
-      "score": null
+      "score": 92
      }
     },
     {
