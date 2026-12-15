@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:34+08:00",
+ "updated": "2026-12-15T17:14+08:00",
  "days": [
   "2026-12-12",
   "2026-12-13",
@@ -618,20 +618,20 @@
      "date": "2026-12-15",
      "time": "11:00 AM",
      "tip": "2026-12-15T11:00+08:00",
-     "status": "live",
-     "status_text": "3rd Qtr",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Los Angeles Lakers",
       "code": "LAL",
       "logo": "https://cdn.nba.com/logos/nba/1610612747/global/L/logo.svg",
-      "score": 63
+      "score": 111
      },
      "away": {
       "name": "New Orleans Pelicans",
       "code": "NOP",
       "logo": "https://cdn.nba.com/logos/nba/1610612740/global/L/logo.svg",
-      "score": 66
+      "score": 103
      },
      "us_date": "2026-12-14",
      "box": "data/box/nba-0022600365.json"
