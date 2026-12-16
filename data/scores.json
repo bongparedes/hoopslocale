@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:26+08:00",
+ "updated": "2026-12-16T15:17+08:00",
  "days": [
   "2026-12-13",
   "2026-12-14",
@@ -642,20 +642,20 @@
      "date": "2026-12-16",
      "time": "12:00 PM",
      "tip": "2026-12-16T12:00+08:00",
-     "status": "live",
-     "status_text": "Q3 12:00",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Portland Trail Blazers",
       "code": "POR",
       "logo": "https://cdn.nba.com/logos/nba/1610612757/global/L/logo.svg",
-      "score": 45
+      "score": 111
      },
      "away": {
       "name": "Denver Nuggets",
       "code": "DEN",
       "logo": "https://cdn.nba.com/logos/nba/1610612743/global/L/logo.svg",
-      "score": 56
+      "score": 120
      },
      "us_date": "2026-12-15",
      "box": "data/box/nba-0022600367.json"
