@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:38+08:00",
+ "updated": "2026-12-17T06:30+08:00",
  "days": [
   "2026-12-14",
   "2026-12-15",
@@ -963,20 +963,20 @@
      "date": "2026-12-17",
      "time": "3:15 AM",
      "tip": "2026-12-17T03:15+08:00",
-     "status": "live",
-     "status_text": "In progress",
+     "status": "final",
+     "status_text": "Final",
      "round": "Round 17",
      "home": {
       "name": "Panathinaikos",
       "code": "PAO",
       "logo": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png",
-      "score": 0
+      "score": 91
      },
      "away": {
       "name": "Crvena Zvezda",
       "code": "CZV",
       "logo": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png",
-      "score": 0
+      "score": 103
      },
      "box": "data/box/euroleague-E2026_170.json"
     },
@@ -986,20 +986,20 @@
      "date": "2026-12-17",
      "time": "3:30 AM",
      "tip": "2026-12-17T03:30+08:00",
-     "status": "live",
-     "status_text": "In progress",
+     "status": "final",
+     "status_text": "Final",
      "round": "Round 17",
      "home": {
       "name": "Baskonia",
       "code": "KBA",
       "logo": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png",
-      "score": 0
+      "score": 78
      },
      "away": {
       "name": "FC Barcelona",
       "code": "BAR",
       "logo": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png",
-      "score": 0
+      "score": 72
      },
      "box": "data/box/euroleague-E2026_168.json"
     },
