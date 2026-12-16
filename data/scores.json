@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:40+08:00",
+ "updated": "2026-12-17T04:38+08:00",
  "days": [
   "2026-12-14",
   "2026-12-15",
@@ -940,20 +940,20 @@
      "date": "2026-12-17",
      "time": "1:00 AM",
      "tip": "2026-12-17T01:00+08:00",
-     "status": "live",
-     "status_text": "In progress",
+     "status": "final",
+     "status_text": "Final",
      "round": "Round 17",
      "home": {
       "name": "Besiktas",
       "code": "BJK",
       "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png",
-      "score": 0
+      "score": 77
      },
      "away": {
       "name": "Milan",
       "code": "MIL",
       "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png",
-      "score": 0
+      "score": 84
      },
      "box": "data/box/euroleague-E2026_167.json"
     },
@@ -963,21 +963,22 @@
      "date": "2026-12-17",
      "time": "3:15 AM",
      "tip": "2026-12-17T03:15+08:00",
-     "status": "upcoming",
-     "status_text": "3:15 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 17",
      "home": {
       "name": "Panathinaikos",
       "code": "PAO",
       "logo": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Crvena Zvezda",
       "code": "CZV",
       "logo": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_170.json"
     },
     {
      "id": "E2026_168",
@@ -985,21 +986,22 @@
      "date": "2026-12-17",
      "time": "3:30 AM",
      "tip": "2026-12-17T03:30+08:00",
-     "status": "upcoming",
-     "status_text": "3:30 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 17",
      "home": {
       "name": "Baskonia",
       "code": "KBA",
       "logo": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "FC Barcelona",
       "code": "BAR",
       "logo": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_168.json"
     },
     {
      "id": "E2026_171",
