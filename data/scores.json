@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:30+08:00",
+ "updated": "2026-12-16T13:26+08:00",
  "days": [
   "2026-12-13",
   "2026-12-14",
@@ -618,20 +618,20 @@
      "date": "2026-12-16",
      "time": "9:00 AM",
      "tip": "2026-12-16T09:00+08:00",
-     "status": "live",
-     "status_text": "Q4 5:05",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Cleveland Cavaliers",
       "code": "CLE",
       "logo": "https://cdn.nba.com/logos/nba/1610612739/global/L/logo.svg",
-      "score": 105
+      "score": 113
      },
      "away": {
       "name": "San Antonio Spurs",
       "code": "SAS",
       "logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
-      "score": 105
+      "score": 117
      },
      "us_date": "2026-12-15",
      "box": "data/box/nba-0022600366.json"
@@ -642,22 +642,23 @@
      "date": "2026-12-16",
      "time": "12:00 PM",
      "tip": "2026-12-16T12:00+08:00",
-     "status": "upcoming",
-     "status_text": "12:00 PM PHT",
+     "status": "live",
+     "status_text": "Q3 12:00",
      "round": "",
      "home": {
       "name": "Portland Trail Blazers",
       "code": "POR",
       "logo": "https://cdn.nba.com/logos/nba/1610612757/global/L/logo.svg",
-      "score": null
+      "score": 45
      },
      "away": {
       "name": "Denver Nuggets",
       "code": "DEN",
       "logo": "https://cdn.nba.com/logos/nba/1610612743/global/L/logo.svg",
-      "score": null
+      "score": 56
      },
-     "us_date": "2026-12-15"
+     "us_date": "2026-12-15",
+     "box": "data/box/nba-0022600367.json"
     }
    ]
   },
