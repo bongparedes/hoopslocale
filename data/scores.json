@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:28+08:00",
+ "updated": "2026-12-18T03:31+08:00",
  "days": [
   "2026-12-15",
   "2026-12-16",
@@ -947,21 +947,22 @@
      "date": "2026-12-18",
      "time": "2:00 AM",
      "tip": "2026-12-18T02:00+08:00",
-     "status": "upcoming",
-     "status_text": "2:00 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 18",
      "home": {
       "name": "Hapoel TLV",
       "code": "HTA",
       "logo": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Zalgiris",
       "code": "ZAL",
       "logo": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_171.json"
     },
     {
      "id": "E2026_173",
@@ -969,21 +970,22 @@
      "date": "2026-12-18",
      "time": "3:00 AM",
      "tip": "2026-12-18T03:00+08:00",
-     "status": "upcoming",
-     "status_text": "3:00 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 18",
      "home": {
       "name": "Fenerbahce",
       "code": "FBT",
       "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Maccabi",
       "code": "MTA",
       "logo": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_173.json"
     },
     {
      "id": "E2026_172",
@@ -991,21 +993,22 @@
      "date": "2026-12-18",
      "time": "3:00 AM",
      "tip": "2026-12-18T03:00+08:00",
-     "status": "upcoming",
-     "status_text": "3:00 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 18",
      "home": {
       "name": "LDLC ASVEL",
       "code": "ASV",
       "logo": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Dubai",
       "code": "DUB",
       "logo": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_172.json"
     },
     {
      "id": "E2026_174",
