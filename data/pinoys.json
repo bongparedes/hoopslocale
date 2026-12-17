@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:54+08:00",
+ "updated": "2026-12-18T01:28+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -2774,7 +2774,7 @@
    "ftm": 3,
    "fta": 5,
    "game": "kbl-512115.json",
-   "box": "data/box/kbl-512115.json",
+   "box": null,
    "feed_name": "K. Quiambao"
   },
   {
@@ -2803,7 +2803,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "kbl-512116.json",
-   "box": "data/box/kbl-512116.json",
+   "box": null,
    "feed_name": "Tamayo Carl"
   },
   {
