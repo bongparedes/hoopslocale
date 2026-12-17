@@ -1,37 +1,37 @@
 {
- "date": "2026-12-15",
- "date_label": "December 15, 2026",
+ "date": "2026-12-16",
+ "date_label": "December 16, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Victor Wembanyama",
-   "team": "SAS",
-   "team_name": "San Antonio Spurs",
-   "line": "39 PTS · 12 REB · 1 AST",
-   "game": "W 117–113 @ CLE",
-   "game_score": 29.4,
-   "image": "assets/cards/2026-12-15/1_victor-wembanyama.png"
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "team_name": "Dallas Mavericks",
+   "line": "35 PTS · 7 REB · 13 AST",
+   "game": "W 124–118 @ BKN",
+   "game_score": 39.1,
+   "image": "assets/cards/2026-12-16/1_cooper-flagg.png"
   },
   {
    "rank": 2,
-   "player": "James Harden",
-   "team": "CLE",
-   "team_name": "Cleveland Cavaliers",
-   "line": "24 PTS · 5 REB · 9 AST",
-   "game": "L 113–117 vs SAS",
-   "game_score": 21.4,
-   "image": "assets/cards/2026-12-15/2_james-harden.png"
+   "player": "Devin Booker",
+   "team": "PHX",
+   "team_name": "Phoenix Suns",
+   "line": "40 PTS · 4 REB · 4 AST",
+   "game": "W 120–108 @ DET",
+   "game_score": 28.5,
+   "image": "assets/cards/2026-12-16/2_devin-booker.png"
   },
   {
    "rank": 3,
-   "player": "Stephon Castle",
-   "team": "SAS",
-   "team_name": "San Antonio Spurs",
-   "line": "23 PTS · 6 REB · 14 AST",
-   "game": "W 117–113 @ CLE",
-   "game_score": 21.4,
-   "image": "assets/cards/2026-12-15/3_stephon-castle.png"
+   "player": "Austin Reaves",
+   "team": "LAL",
+   "team_name": "Los Angeles Lakers",
+   "line": "35 PTS · 10 REB · 4 AST",
+   "game": "W 121–118 @ MIN",
+   "game_score": 28.2,
+   "image": "assets/cards/2026-12-16/3_austin-reaves.png"
   }
  ]
 }
