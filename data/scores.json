@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:07+08:00",
+ "updated": "2026-12-18T22:44+08:00",
  "days": [
   "2026-12-15",
   "2026-12-16",
@@ -1180,18 +1180,18 @@
      "date": "2026-12-18",
      "time": "7:00 PM",
      "tip": "2026-12-18T19:00+08:00",
-     "status": "live",
-     "status_text": "Halftime",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "NLEX Road Warriors",
       "logo": "https://media.api-sports.io/basketball/teams/2771.png",
-      "score": 46
+      "score": 98
      },
      "away": {
       "name": "TNT Tropang 5G",
       "logo": "https://media.api-sports.io/basketball/teams/2776.png",
-      "score": 56
+      "score": 95
      }
     }
    ]
@@ -1206,18 +1206,18 @@
      "date": "2026-12-18",
      "time": "6:05 PM",
      "tip": "2026-12-18T18:05+08:00",
-     "status": "live",
-     "status_text": "Quarter 4",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Chiba",
       "logo": "https://media.api-sports.io/basketball/teams/751.png",
-      "score": 81
+      "score": 89
      },
      "away": {
       "name": "Yokohama",
       "logo": "https://media.api-sports.io/basketball/teams/765.png",
-      "score": 88
+      "score": 95
      },
      "box": "data/box/bleague-504866.json"
     },
@@ -1227,18 +1227,18 @@
      "date": "2026-12-18",
      "time": "6:05 PM",
      "tip": "2026-12-18T18:05+08:00",
-     "status": "live",
-     "status_text": "Quarter 4",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "NeoPhoenix",
       "logo": "https://media.api-sports.io/basketball/teams/755.png",
-      "score": 78
+      "score": 86
      },
      "away": {
       "name": "Diamond Dolphins",
       "logo": "https://media.api-sports.io/basketball/teams/752.png",
-      "score": 87
+      "score": 93
      },
      "box": "data/box/bleague-504867.json"
     },
@@ -1248,8 +1248,8 @@
      "date": "2026-12-18",
      "time": "6:05 PM",
      "tip": "2026-12-18T18:05+08:00",
-     "status": "live",
-     "status_text": "Quarter 4",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Osaka",
@@ -1269,18 +1269,18 @@
      "date": "2026-12-18",
      "time": "6:05 PM",
      "tip": "2026-12-18T18:05+08:00",
-     "status": "live",
-     "status_text": "Quarter 4",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Toyama",
       "logo": "https://media.api-sports.io/basketball/teams/763.png",
-      "score": 87
+      "score": 92
      },
      "away": {
       "name": "Nagasaki",
       "logo": "https://media.api-sports.io/basketball/teams/6034.png",
-      "score": 64
+      "score": 72
      },
      "box": "data/box/bleague-504869.json"
     },
@@ -1290,18 +1290,18 @@
      "date": "2026-12-18",
      "time": "6:35 PM",
      "tip": "2026-12-18T18:35+08:00",
-     "status": "live",
-     "status_text": "Quarter 3",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "SeaHorses Mikawa",
       "logo": "https://media.api-sports.io/basketball/teams/759.png",
-      "score": 41
+      "score": 74
      },
      "away": {
       "name": "Shimane",
       "logo": "https://media.api-sports.io/basketball/teams/761.png",
-      "score": 46
+      "score": 71
      },
      "box": "data/box/bleague-504870.json"
     },
@@ -1530,7 +1530,8 @@
       "name": "Goyang Sono",
       "logo": "https://media.api-sports.io/basketball/teams/1103.png",
       "score": 79
-     }
+     },
+     "box": "data/box/kbl-512140.json"
     },
     {
      "id": "512141",
