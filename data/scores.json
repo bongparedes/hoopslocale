@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:10+08:00",
+ "updated": "2026-12-19T03:30+08:00",
  "days": [
   "2026-12-16",
   "2026-12-17",
@@ -1054,21 +1054,22 @@
      "date": "2026-12-19",
      "time": "1:30 AM",
      "tip": "2026-12-19T01:30+08:00",
-     "status": "upcoming",
-     "status_text": "1:30 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 18",
      "home": {
       "name": "Anadolu Efes",
       "code": "EFS",
       "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Milan",
       "code": "MIL",
       "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_176.json"
     },
     {
      "id": "E2026_180",
@@ -1076,21 +1077,22 @@
      "date": "2026-12-19",
      "time": "2:30 AM",
      "tip": "2026-12-19T02:30+08:00",
-     "status": "upcoming",
-     "status_text": "2:30 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 18",
      "home": {
       "name": "Olympiacos",
       "code": "OLY",
       "logo": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Partizan",
       "code": "PAR",
       "logo": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_180.json"
     },
     {
      "id": "E2026_179",
@@ -1098,21 +1100,22 @@
      "date": "2026-12-19",
      "time": "3:00 AM",
      "tip": "2026-12-19T03:00+08:00",
-     "status": "upcoming",
-     "status_text": "3:00 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 18",
      "home": {
       "name": "Bayern Munich",
       "code": "BAY",
       "logo": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Panathinaikos",
       "code": "PAO",
       "logo": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_179.json"
     },
     {
      "id": "E2026_177",
@@ -1120,21 +1123,22 @@
      "date": "2026-12-19",
      "time": "3:30 AM",
      "tip": "2026-12-19T03:30+08:00",
-     "status": "upcoming",
-     "status_text": "3:30 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 18",
      "home": {
       "name": "Baskonia",
       "code": "KBA",
       "logo": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Paris",
       "code": "PBB",
       "logo": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_177.json"
     },
     {
      "id": "E2026_175",
@@ -1142,21 +1146,22 @@
      "date": "2026-12-19",
      "time": "3:30 AM",
      "tip": "2026-12-19T03:30+08:00",
-     "status": "upcoming",
-     "status_text": "3:30 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 18",
      "home": {
       "name": "Crvena Zvezda",
       "code": "CZV",
       "logo": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Besiktas",
       "code": "BJK",
       "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_175.json"
     },
     {
      "id": "E2026_178",
