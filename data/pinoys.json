@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:53+08:00",
+ "updated": "2026-12-20T00:19+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -2827,7 +2827,7 @@
    "ftm": 1,
    "fta": 2,
    "game": "kbl-512120.json",
-   "box": "data/box/kbl-512120.json",
+   "box": null,
    "feed_name": "Belangel Samjosef"
   },
   {
@@ -2856,7 +2856,7 @@
    "ftm": 2,
    "fta": 2,
    "game": "bleague-504814.json",
-   "box": "data/box/bleague-504814.json",
+   "box": null,
    "feed_name": "B. Parks"
   },
   {
@@ -2885,7 +2885,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "bleague-504815.json",
-   "box": "data/box/bleague-504815.json",
+   "box": null,
    "feed_name": "M. Phillips"
   },
   {
@@ -2914,7 +2914,7 @@
    "ftm": 1,
    "fta": 2,
    "game": "kbl-512119.json",
-   "box": "data/box/kbl-512119.json",
+   "box": null,
    "feed_name": "K. Quiambao"
   },
   {
@@ -2943,7 +2943,7 @@
    "ftm": 2,
    "fta": 2,
    "game": "bleague-504813.json",
-   "box": "data/box/bleague-504813.json",
+   "box": null,
    "feed_name": "Sotto Kai"
   },
   {
@@ -2972,7 +2972,7 @@
    "ftm": 4,
    "fta": 4,
    "game": "kbl-512121.json",
-   "box": "data/box/kbl-512121.json",
+   "box": null,
    "feed_name": "Albano Ethan"
   },
   {
@@ -3001,7 +3001,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "kbl-512120.json",
-   "box": "data/box/kbl-512120.json",
+   "box": null,
    "feed_name": "Tamayo Carl"
   },
   {
@@ -3030,7 +3030,7 @@
    "ftm": 1,
    "fta": 2,
    "game": "bleague-504816.json",
-   "box": "data/box/bleague-504816.json",
+   "box": null,
    "feed_name": "A. Edu"
   },
   {
