@@ -1,37 +1,37 @@
 {
- "date": "2026-12-17",
- "date_label": "December 17, 2026",
+ "date": "2026-12-18",
+ "date_label": "December 18, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "team_name": "Denver Nuggets",
-   "line": "33 PTS · 5 REB · 10 AST",
-   "game": "L 115–122 vs ATL",
-   "game_score": 25.9,
-   "image": "assets/cards/2026-12-17/1_jamal-murray.png"
+   "player": "Jalen Suggs",
+   "team": "ORL",
+   "team_name": "Orlando Magic",
+   "line": "45 PTS · 7 REB · 7 AST",
+   "game": "W 101–97 @ BKN",
+   "game_score": 35.2,
+   "image": "assets/cards/2026-12-18/1_jalen-suggs.png"
   },
   {
    "rank": 2,
-   "player": "Tyrese Maxey",
-   "team": "PHI",
-   "team_name": "Philadelphia 76ers",
-   "line": "31 PTS · 2 REB · 4 AST",
-   "game": "W 111–108 vs DAL",
-   "game_score": 25.6,
-   "image": "assets/cards/2026-12-17/2_tyrese-maxey.png"
+   "player": "Austin Reaves",
+   "team": "LAL",
+   "team_name": "Los Angeles Lakers",
+   "line": "35 PTS · 6 REB · 8 AST",
+   "game": "W 131–116 @ MIN",
+   "game_score": 34.6,
+   "image": "assets/cards/2026-12-18/2_austin-reaves.png"
   },
   {
    "rank": 3,
-   "player": "Dyson Daniels",
-   "team": "ATL",
-   "team_name": "Atlanta Hawks",
-   "line": "12 PTS · 11 REB · 8 AST",
-   "game": "W 122–115 @ DEN",
-   "game_score": 22.4,
-   "image": "assets/cards/2026-12-17/3_dyson-daniels.png"
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "team_name": "Boston Celtics",
+   "line": "35 PTS · 6 REB · 11 AST",
+   "game": "W 144–129 vs UTA",
+   "game_score": 33.4,
+   "image": "assets/cards/2026-12-18/3_jayson-tatum.png"
   }
  ]
 }
