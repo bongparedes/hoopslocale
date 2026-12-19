@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:37+08:00",
+ "updated": "2026-12-19T21:53+08:00",
  "days": [
   "2026-12-16",
   "2026-12-17",
@@ -1829,7 +1829,8 @@
       "name": "Mobis Phoebus",
       "logo": "https://media.api-sports.io/basketball/teams/1107.png",
       "score": 96
-     }
+     },
+     "box": "data/box/kbl-512141.json"
     },
     {
      "id": "512142",
@@ -1849,7 +1850,8 @@
       "name": "Wonju DB",
       "logo": "https://media.api-sports.io/basketball/teams/1111.png",
       "score": 83
-     }
+     },
+     "box": "data/box/kbl-512142.json"
     },
     {
      "id": "512143",
@@ -1869,7 +1871,8 @@
       "name": "LG Sakers",
       "logo": "https://media.api-sports.io/basketball/teams/1106.png",
       "score": 101
-     }
+     },
+     "box": "data/box/kbl-512143.json"
     },
     {
      "id": "512144",
