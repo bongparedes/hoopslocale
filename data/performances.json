@@ -1,37 +1,37 @@
 {
- "date": "2026-12-18",
- "date_label": "December 18, 2026",
+ "date": "2026-12-19",
+ "date_label": "December 19, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Jalen Suggs",
-   "team": "ORL",
-   "team_name": "Orlando Magic",
-   "line": "45 PTS · 7 REB · 7 AST",
-   "game": "W 101–97 @ BKN",
-   "game_score": 35.2,
-   "image": "assets/cards/2026-12-18/1_jalen-suggs.png"
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "team_name": "Dallas Mavericks",
+   "line": "48 PTS · 7 REB · 8 AST",
+   "game": "W 128–107 vs CHI",
+   "game_score": 43.7,
+   "image": "assets/cards/2026-12-19/1_cooper-flagg.png"
   },
   {
    "rank": 2,
-   "player": "Austin Reaves",
-   "team": "LAL",
-   "team_name": "Los Angeles Lakers",
-   "line": "35 PTS · 6 REB · 8 AST",
-   "game": "W 131–116 @ MIN",
-   "game_score": 34.6,
-   "image": "assets/cards/2026-12-18/2_austin-reaves.png"
+   "player": "Ja Morant",
+   "team": "POR",
+   "team_name": "Portland Trail Blazers",
+   "line": "31 PTS · 3 REB · 7 AST",
+   "game": "W 119–108 @ CHA",
+   "game_score": 24.9,
+   "image": "assets/cards/2026-12-19/2_ja-morant.png"
   },
   {
    "rank": 3,
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "team_name": "Boston Celtics",
-   "line": "35 PTS · 6 REB · 11 AST",
-   "game": "W 144–129 vs UTA",
-   "game_score": 33.4,
-   "image": "assets/cards/2026-12-18/3_jayson-tatum.png"
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "team_name": "Denver Nuggets",
+   "line": "29 PTS · 7 REB · 10 AST",
+   "game": "L 106–114 vs LAL",
+   "game_score": 24.8,
+   "image": "assets/cards/2026-12-19/3_jamal-murray.png"
   }
  ]
 }
