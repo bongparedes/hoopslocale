@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:35+08:00",
+ "updated": "2026-12-21T03:04+08:00",
  "days": [
   "2026-12-18",
   "2026-12-19",
@@ -467,6 +467,236 @@
      },
      "us_date": "2026-12-19",
      "box": "data/box/nba-0022600399.json"
+    },
+    {
+     "id": "0022600400",
+     "league": "nba",
+     "date": "2026-12-21",
+     "time": "4:00 AM",
+     "tip": "2026-12-21T04:00+08:00",
+     "status": "upcoming",
+     "status_text": "4:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Brooklyn Nets",
+      "code": "BKN",
+      "logo": "https://cdn.nba.com/logos/nba/1610612751/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Washington Wizards",
+      "code": "WAS",
+      "logo": "https://cdn.nba.com/logos/nba/1610612764/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-20"
+    },
+    {
+     "id": "0022600401",
+     "league": "nba",
+     "date": "2026-12-21",
+     "time": "4:30 AM",
+     "tip": "2026-12-21T04:30+08:00",
+     "status": "upcoming",
+     "status_text": "4:30 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Toronto Raptors",
+      "code": "TOR",
+      "logo": "https://cdn.nba.com/logos/nba/1610612761/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Houston Rockets",
+      "code": "HOU",
+      "logo": "https://cdn.nba.com/logos/nba/1610612745/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-20"
+    },
+    {
+     "id": "0022600402",
+     "league": "nba",
+     "date": "2026-12-21",
+     "time": "5:00 AM",
+     "tip": "2026-12-21T05:00+08:00",
+     "status": "upcoming",
+     "status_text": "5:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Memphis Grizzlies",
+      "code": "MEM",
+      "logo": "https://cdn.nba.com/logos/nba/1610612763/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Phoenix Suns",
+      "code": "PHX",
+      "logo": "https://cdn.nba.com/logos/nba/1610612756/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-20"
+    },
+    {
+     "id": "0022600403",
+     "league": "nba",
+     "date": "2026-12-21",
+     "time": "7:00 AM",
+     "tip": "2026-12-21T07:00+08:00",
+     "status": "upcoming",
+     "status_text": "7:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Cleveland Cavaliers",
+      "code": "CLE",
+      "logo": "https://cdn.nba.com/logos/nba/1610612739/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Utah Jazz",
+      "code": "UTA",
+      "logo": "https://cdn.nba.com/logos/nba/1610612762/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-20"
+    },
+    {
+     "id": "0022600404",
+     "league": "nba",
+     "date": "2026-12-21",
+     "time": "7:00 AM",
+     "tip": "2026-12-21T07:00+08:00",
+     "status": "upcoming",
+     "status_text": "7:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Miami Heat",
+      "code": "MIA",
+      "logo": "https://cdn.nba.com/logos/nba/1610612748/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Sacramento Kings",
+      "code": "SAC",
+      "logo": "https://cdn.nba.com/logos/nba/1610612758/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-20"
+    },
+    {
+     "id": "0022600405",
+     "league": "nba",
+     "date": "2026-12-21",
+     "time": "8:00 AM",
+     "tip": "2026-12-21T08:00+08:00",
+     "status": "upcoming",
+     "status_text": "8:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Atlanta Hawks",
+      "code": "ATL",
+      "logo": "https://cdn.nba.com/logos/nba/1610612737/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Oklahoma City Thunder",
+      "code": "OKC",
+      "logo": "https://cdn.nba.com/logos/nba/1610612760/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-20"
+    },
+    {
+     "id": "0022600406",
+     "league": "nba",
+     "date": "2026-12-21",
+     "time": "8:00 AM",
+     "tip": "2026-12-21T08:00+08:00",
+     "status": "upcoming",
+     "status_text": "8:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "New Orleans Pelicans",
+      "code": "NOP",
+      "logo": "https://cdn.nba.com/logos/nba/1610612740/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "San Antonio Spurs",
+      "code": "SAS",
+      "logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-20"
+    },
+    {
+     "id": "0022600407",
+     "league": "nba",
+     "date": "2026-12-21",
+     "time": "9:00 AM",
+     "tip": "2026-12-21T09:00+08:00",
+     "status": "upcoming",
+     "status_text": "9:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Boston Celtics",
+      "code": "BOS",
+      "logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Detroit Pistons",
+      "code": "DET",
+      "logo": "https://cdn.nba.com/logos/nba/1610612765/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-20"
+    },
+    {
+     "id": "0022600408",
+     "league": "nba",
+     "date": "2026-12-21",
+     "time": "9:00 AM",
+     "tip": "2026-12-21T09:00+08:00",
+     "status": "upcoming",
+     "status_text": "9:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Milwaukee Bucks",
+      "code": "MIL",
+      "logo": "https://cdn.nba.com/logos/nba/1610612749/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Golden State Warriors",
+      "code": "GSW",
+      "logo": "https://cdn.nba.com/logos/nba/1610612744/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-20"
+    },
+    {
+     "id": "0022600409",
+     "league": "nba",
+     "date": "2026-12-21",
+     "time": "11:00 AM",
+     "tip": "2026-12-21T11:00+08:00",
+     "status": "upcoming",
+     "status_text": "11:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "LA Clippers",
+      "code": "LAC",
+      "logo": "https://cdn.nba.com/logos/nba/1610612746/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Indiana Pacers",
+      "code": "IND",
+      "logo": "https://cdn.nba.com/logos/nba/1610612754/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2026-12-20"
     }
    ]
   },
