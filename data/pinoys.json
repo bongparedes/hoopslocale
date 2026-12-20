@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:45+08:00",
+ "updated": "2026-12-20T22:07+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -720,21 +720,21 @@
     "team_logo": "https://media.api-sports.io/basketball/teams/758.png",
     "opponent": "Kobe",
     "where": "vs",
-    "result": "",
-    "score": "77–67",
-    "final": false,
-    "status_text": "Quarter 4",
+    "result": "W",
+    "score": "79–70",
+    "final": true,
+    "status_text": "Final",
     "dnp": false,
-    "min": "16:31",
+    "min": "17:35",
     "pts": 5,
     "reb": 1,
     "ast": 3,
     "stl": null,
     "blk": null,
     "fgm": 2,
-    "fga": 8,
+    "fga": 9,
     "tpm": 1,
-    "tpa": 6,
+    "tpa": 7,
     "ftm": 0,
     "fta": 0,
     "game": "bleague-504891.json",
@@ -746,12 +746,12 @@
     "gp": 6,
     "tracked_gp": 6,
     "since": "2026-11-09",
-    "min": 21.4,
+    "min": 21.6,
     "pts": 10.8,
     "reb": 1.7,
     "ast": 3.2,
-    "fg_pct": 36.4,
-    "tp_pct": 30.2,
+    "fg_pct": 35.8,
+    "tp_pct": 29.5,
     "ft_pct": 80.0
    },
    "missed": null
@@ -953,21 +953,21 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/758.png",
    "opponent": "Kobe",
    "where": "vs",
-   "result": "",
-   "score": "77–67",
-   "final": false,
-   "status_text": "Quarter 4",
+   "result": "W",
+   "score": "79–70",
+   "final": true,
+   "status_text": "Final",
    "dnp": false,
-   "min": "16:31",
+   "min": "17:35",
    "pts": 5,
    "reb": 1,
    "ast": 3,
    "stl": null,
    "blk": null,
    "fgm": 2,
-   "fga": 8,
+   "fga": 9,
    "tpm": 1,
-   "tpa": 6,
+   "tpa": 7,
    "ftm": 0,
    "fta": 0,
    "game": "bleague-504891.json",
@@ -5609,6 +5609,12 @@
     "listed": [
      "Kiefer Ravena"
     ]
+   },
+   "bleague-504891.json": {
+    "date": "2026-12-20",
+    "listed": [
+     "Kiefer Ravena"
+    ]
    }
   },
   "bleague|Ibaraki Robots": {
@@ -6174,6 +6180,10 @@
    },
    "bleague-504879.json": {
     "date": "2026-12-19",
+    "listed": []
+   },
+   "bleague-504891.json": {
+    "date": "2026-12-20",
     "listed": []
    }
   },
