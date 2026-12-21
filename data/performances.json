@@ -1,37 +1,37 @@
 {
- "date": "2026-12-19",
- "date_label": "December 19, 2026",
- "complete": true,
+ "date": "2026-12-20",
+ "date_label": "December 20, 2026",
+ "complete": false,
  "cards": [
   {
    "rank": 1,
-   "player": "Cooper Flagg",
-   "team": "DAL",
-   "team_name": "Dallas Mavericks",
-   "line": "48 PTS · 7 REB · 8 AST",
-   "game": "W 128–107 vs CHI",
-   "game_score": 43.7,
-   "image": "assets/cards/2026-12-19/1_cooper-flagg.png"
+   "player": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "team_name": "Miami Heat",
+   "line": "33 PTS · 10 REB · 6 AST",
+   "game": "W 119–107 vs SAC",
+   "game_score": 34.6,
+   "image": "assets/cards/2026-12-20/1_giannis-antetokounmpo.png"
   },
   {
    "rank": 2,
-   "player": "Ja Morant",
-   "team": "POR",
-   "team_name": "Portland Trail Blazers",
-   "line": "31 PTS · 3 REB · 7 AST",
-   "game": "W 119–108 @ CHA",
-   "game_score": 24.9,
-   "image": "assets/cards/2026-12-19/2_ja-morant.png"
+   "player": "Devin Booker",
+   "team": "PHX",
+   "team_name": "Phoenix Suns",
+   "line": "35 PTS · 9 REB · 5 AST",
+   "game": "W 105–96 @ MEM",
+   "game_score": 29.6,
+   "image": "assets/cards/2026-12-20/2_devin-booker.png"
   },
   {
    "rank": 3,
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "team_name": "Denver Nuggets",
-   "line": "29 PTS · 7 REB · 10 AST",
-   "game": "L 106–114 vs LAL",
-   "game_score": 24.8,
-   "image": "assets/cards/2026-12-19/3_jamal-murray.png"
+   "player": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "team_name": "Oklahoma City Thunder",
+   "line": "34 PTS · 6 REB · 6 AST",
+   "game": "W 120–110 @ ATL",
+   "game_score": 28.6,
+   "image": "assets/cards/2026-12-20/3_shai-gilgeous-alexander.png"
   }
  ]
 }
