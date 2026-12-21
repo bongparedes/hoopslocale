@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:39+08:00",
+ "updated": "2026-12-22T06:24+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -394,23 +394,23 @@
     "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uab.svg",
     "opponent": "UNC Asheville",
     "where": "vs",
-    "result": "",
-    "score": "37–32",
-    "final": false,
-    "status_text": "1st 01:31",
+    "result": "W",
+    "score": "65–55",
+    "final": true,
+    "status_text": "Final",
     "dnp": false,
-    "min": "15:00",
-    "pts": 3,
-    "reb": 2,
-    "ast": 3,
+    "min": "34:00",
+    "pts": 10,
+    "reb": 4,
+    "ast": 4,
     "stl": 1,
     "blk": 0,
-    "fgm": 1,
-    "fga": 3,
-    "tpm": 1,
-    "tpa": 1,
-    "ftm": 0,
-    "fta": 0,
+    "fgm": 2,
+    "fga": 8,
+    "tpm": 2,
+    "tpa": 4,
+    "ftm": 4,
+    "fta": 6,
     "game": "ncaa-6652428.json",
     "box": "data/box/ncaa-6652428.json",
     "feed_name": "Deuce Jones"
@@ -420,13 +420,13 @@
     "gp": 13,
     "tracked_gp": 13,
     "since": "2026-11-03",
-    "min": 27.7,
-    "pts": 13.1,
-    "reb": 2.8,
-    "ast": 3.7,
-    "fg_pct": 34.7,
-    "tp_pct": 27.0,
-    "ft_pct": 82.1
+    "min": 29.2,
+    "pts": 13.6,
+    "reb": 3.0,
+    "ast": 3.8,
+    "fg_pct": 34.1,
+    "tp_pct": 27.5,
+    "ft_pct": 81.2
    },
    "missed": null
   },
@@ -469,10 +469,10 @@
    "games": 0,
    "averages": null,
    "missed": {
-    "count": 14,
+    "count": 15,
     "team": "UNC Asheville",
     "from": "2026-11-03",
-    "to": "2026-12-20"
+    "to": "2026-12-22"
    }
   },
   {
@@ -903,10 +903,10 @@
     "ft_pct": null
    },
    "missed": {
-    "count": 8,
+    "count": 9,
     "team": "Stockton",
     "from": "2026-11-22",
-    "to": "2026-12-20"
+    "to": "2026-12-22"
    }
   }
  ],
@@ -950,23 +950,23 @@
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uab.svg",
    "opponent": "UNC Asheville",
    "where": "vs",
-   "result": "",
-   "score": "37–32",
-   "final": false,
-   "status_text": "1st 01:31",
+   "result": "W",
+   "score": "65–55",
+   "final": true,
+   "status_text": "Final",
    "dnp": false,
-   "min": "15:00",
-   "pts": 3,
-   "reb": 2,
-   "ast": 3,
+   "min": "34:00",
+   "pts": 10,
+   "reb": 4,
+   "ast": 4,
    "stl": 1,
    "blk": 0,
-   "fgm": 1,
-   "fga": 3,
-   "tpm": 1,
-   "tpa": 1,
-   "ftm": 0,
-   "fta": 0,
+   "fgm": 2,
+   "fga": 8,
+   "tpm": 2,
+   "tpa": 4,
+   "ftm": 4,
+   "fta": 6,
    "game": "ncaa-6652428.json",
    "box": "data/box/ncaa-6652428.json",
    "feed_name": "Deuce Jones"
@@ -5819,6 +5819,12 @@
     "listed": [
      "Deuce Jones II"
     ]
+   },
+   "ncaa-6652428.json": {
+    "date": "2026-12-22",
+    "listed": [
+     "Deuce Jones II"
+    ]
    }
   },
   "ncaa|Georgetown": {
@@ -6110,6 +6116,10 @@
    },
    "ncaa-6655043.json": {
     "date": "2026-12-20",
+    "listed": []
+   },
+   "ncaa-6652428.json": {
+    "date": "2026-12-22",
     "listed": []
    }
   },
@@ -6972,6 +6982,10 @@
    },
    "ncaa-6667883.json": {
     "date": "2026-12-17",
+    "listed": []
+   },
+   "ncaa-6669095.json": {
+    "date": "2026-12-22",
     "listed": []
    }
   }

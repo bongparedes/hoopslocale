@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:39+08:00",
+ "updated": "2026-12-22T06:24+08:00",
  "days": [
   "2026-12-19",
   "2026-12-20",
@@ -1441,18 +1441,18 @@
      "date": "2026-12-22",
      "time": "3:00 AM",
      "tip": "2026-12-22T03:00+08:00",
-     "status": "live",
-     "status_text": "2nd 05:43",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Hood",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/hood.svg",
-      "score": 94
+      "score": 106
      },
      "away": {
       "name": "Stockton",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/richard-stockton.svg",
-      "score": 75
+      "score": 89
      },
      "box": "data/box/ncaa-6669095.json"
     },
@@ -1462,18 +1462,18 @@
      "date": "2026-12-22",
      "time": "4:00 AM",
      "tip": "2026-12-22T04:00+08:00",
-     "status": "live",
-     "status_text": "1st 01:31",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "UAB",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uab.svg",
-      "score": 35
+      "score": 65
      },
      "away": {
       "name": "UNC Asheville",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/unc-asheville.svg",
-      "score": 32
+      "score": 55
      },
      "box": "data/box/ncaa-6652428.json"
     },
