@@ -4,6 +4,7 @@
 //   Pinoy Asian Imports: Filipino Asian-quota imports in the KBL and B.Premier (data/pinoys.json, from pinoys.py)
 //   Pinoy's in US NCAA: Filipino-heritage players in US college basketball (data/college.json, from ncaa.py)
 // options.tabs = false: one grid for everyone instead of a tab per league
+// options.group = p => [key, tab label]: tabs by something other than league (US NCAA: by division)
 async function playerSection(sectionId, file, options = {}) {
   const section = document.getElementById(sectionId);
   if (!section) return;
@@ -114,16 +115,20 @@ async function playerSection(sectionId, file, options = {}) {
     </article>`;
   }
 
+  const group = options.group || (p => [p.league, p.league_name]);
+  const groupKey = p => group(p)[0];
+
   function show(league) {
     tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.league === league));
-    const players = data.players.filter(p => league === '*' || p.league === league)
+    const players = data.players.filter(p => league === '*' || groupKey(p) === league)
       .sort((a, b) => (b.last?.date || '').localeCompare(a.last?.date || '') || a.name.localeCompare(b.name));
     grid.innerHTML = players.map(playerCard).join('');
   }
 
-  const leagues = [...new Map(data.players.map(p => [p.league, p.league_name])).entries()];
+  const leagues = [...new Map(data.players.map(group)).entries()];
+  if (options.group) leagues.sort((a, b) => a[0].localeCompare(b[0]));
   tabs.innerHTML = leagues.map(([key, name]) =>
-    `<button role="tab" data-league="${esc(key)}">${esc(name)}<span>${data.players.filter(p => p.league === key).length}</span></button>`).join('');
+    `<button role="tab" data-league="${esc(key)}">${esc(name)}<span>${data.players.filter(p => groupKey(p) === key).length}</span></button>`).join('');
   tabs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(b.dataset.league); });
   grid.addEventListener('click', e => {
     const b = e.target.closest('[data-box]');
@@ -137,4 +142,11 @@ async function playerSection(sectionId, file, options = {}) {
 playerSection('nba-pinoys', 'data/nba_pinoys.json');
 playerSection('abroad', 'data/abroad.json', { tabs: false });
 playerSection('pinoys', 'data/pinoys.json');
-playerSection('college', 'data/college.json');
+// US NCAA: a tab per division (league_name is 'NCAA D1', 'NCAA D2' or 'NCAA D3')
+const DIVISIONS = { d1: 'Division I', d2: 'Division II', d3: 'Division III' };
+playerSection('college', 'data/college.json', {
+  group: p => {
+    const d = ((p.league_name || '').match(/D[123]/i) || ['D1'])[0].toLowerCase();
+    return [d, DIVISIONS[d]];
+  },
+});
