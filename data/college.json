@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:42+08:00",
+ "updated": "2026-12-21T22:29+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -767,7 +767,7 @@
     "ft_pct": null
    },
    "missed": {
-    "count": 7,
+    "count": 10,
     "team": "Jefferson",
     "from": "2026-11-15",
     "to": "2026-12-19"
@@ -781,46 +781,46 @@
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/mars-hill.svg",
    "last": {
     "player": "Caelum Harris",
-    "date": "2026-11-29",
+    "date": "2026-12-17",
     "league": "ncaa",
     "league_name": "NCAA",
     "team": "Mars Hill",
     "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/mars-hill.svg",
-    "opponent": "Newberry",
+    "opponent": "Tusculum",
     "where": "@",
     "result": "L",
-    "score": "71–85",
+    "score": "55–73",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "19:12",
-    "pts": 11,
-    "reb": 0,
+    "min": "12:24",
+    "pts": 12,
+    "reb": 1,
     "ast": 0,
-    "stl": 2,
-    "blk": 0,
+    "stl": 0,
+    "blk": 2,
     "fgm": 4,
-    "fga": 8,
-    "tpm": 1,
+    "fga": 9,
+    "tpm": 2,
     "tpa": 4,
     "ftm": 2,
-    "fta": 2,
-    "game": "ncaa-6675616.json",
-    "box": null,
+    "fta": 4,
+    "game": "ncaa-6676037.json",
+    "box": "data/box/ncaa-6676037.json",
     "feed_name": "Caelum Harris"
    },
-   "games": 6,
+   "games": 11,
    "averages": {
-    "gp": 6,
-    "tracked_gp": 6,
+    "gp": 11,
+    "tracked_gp": 11,
     "since": "2026-11-10",
-    "min": 15.6,
-    "pts": 7.2,
-    "reb": 1.3,
-    "ast": 0.8,
-    "fg_pct": 51.5,
+    "min": 12.6,
+    "pts": 5.4,
+    "reb": 0.8,
+    "ast": 0.5,
+    "fg_pct": 48.9,
     "tp_pct": 40.0,
-    "ft_pct": 100.0
+    "ft_pct": 70.0
    },
    "missed": null
   },
@@ -874,7 +874,7 @@
     "ft_pct": null
    },
    "missed": {
-    "count": 3,
+    "count": 8,
     "team": "Stockton",
     "from": "2026-11-22",
     "to": "2026-12-20"
@@ -1273,6 +1273,36 @@
    "feed_name": "Jaland Lowe"
   },
   {
+   "player": "Caelum Harris",
+   "date": "2026-12-17",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Mars Hill",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/mars-hill.svg",
+   "opponent": "Tusculum",
+   "where": "@",
+   "result": "L",
+   "score": "55–73",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "12:24",
+   "pts": 12,
+   "reb": 1,
+   "ast": 0,
+   "stl": 0,
+   "blk": 2,
+   "fgm": 4,
+   "fga": 9,
+   "tpm": 2,
+   "tpa": 4,
+   "ftm": 2,
+   "fta": 4,
+   "game": "ncaa-6676037.json",
+   "box": "data/box/ncaa-6676037.json",
+   "feed_name": "Caelum Harris"
+  },
+  {
    "player": "Uriah Tenette",
    "date": "2026-12-16",
    "league": "ncaa",
@@ -1513,6 +1543,36 @@
    "feed_name": "Deuce Jones"
   },
   {
+   "player": "Caelum Harris",
+   "date": "2026-12-13",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Mars Hill",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/mars-hill.svg",
+   "opponent": "Coker",
+   "where": "@",
+   "result": "W",
+   "score": "68–40",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "4:12",
+   "pts": 2,
+   "reb": 0,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 1,
+   "fga": 1,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 0,
+   "fta": 1,
+   "game": "ncaa-6676156.json",
+   "box": "data/box/ncaa-6676156.json",
+   "feed_name": "Caelum Harris"
+  },
+  {
    "player": "Andy Gemao",
    "date": "2026-12-13",
    "league": "ncaa",
@@ -1723,6 +1783,36 @@
    "feed_name": "Jaland Lowe"
   },
   {
+   "player": "Caelum Harris",
+   "date": "2026-12-10",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Mars Hill",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/mars-hill.svg",
+   "opponent": "Lincoln Memorial",
+   "where": "vs",
+   "result": "L",
+   "score": "68–87",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "3:54",
+   "pts": 0,
+   "reb": 0,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 0,
+   "fga": 0,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6665410.json",
+   "box": "data/box/ncaa-6665410.json",
+   "feed_name": "Caelum Harris"
+  },
+  {
    "player": "Deuce Jones II",
    "date": "2026-12-09",
    "league": "ncaa",
@@ -1906,6 +1996,7 @@
    "player": "Uriah Tenette",
    "date": "2026-12-06",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "New Mexico",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/new-mexico.svg",
    "opponent": "New Mexico St.",
@@ -1935,6 +2026,7 @@
    "player": "JJ Mandaquit",
    "date": "2026-12-06",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Arizona",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/arizona.svg",
    "opponent": "St. John's (NY)",
@@ -1964,6 +2056,7 @@
    "player": "Deuce Jones II",
    "date": "2026-12-06",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "UAB",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uab.svg",
    "opponent": "Troy",
@@ -1990,9 +2083,40 @@
    "feed_name": "Deuce Jones"
   },
   {
+   "player": "Caelum Harris",
+   "date": "2026-12-06",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Mars Hill",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/mars-hill.svg",
+   "opponent": "Anderson (SC)",
+   "where": "vs",
+   "result": "L",
+   "score": "81–87",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "8:24",
+   "pts": 0,
+   "reb": 0,
+   "ast": 0,
+   "stl": 1,
+   "blk": 1,
+   "fgm": 0,
+   "fga": 1,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6676155.json",
+   "box": null,
+   "feed_name": "Caelum Harris"
+  },
+  {
    "player": "Bryce Quinet",
    "date": "2026-12-06",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Evansville",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/evansville.svg",
    "opponent": "Western Ky.",
@@ -2022,6 +2146,7 @@
    "player": "Aleksander Pachucki",
    "date": "2026-12-06",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Bucknell",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/bucknell.svg",
    "opponent": "St. Thomas (MN)",
@@ -2051,6 +2176,7 @@
    "player": "Aiden Argabright",
    "date": "2026-12-06",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Richmond",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/richmond.svg",
    "opponent": "Old Dominion",
@@ -2080,6 +2206,7 @@
    "player": "Thomas Batties",
    "date": "2026-12-05",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Harvard",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/harvard.svg",
    "opponent": "Duke",
@@ -2109,6 +2236,7 @@
    "player": "Connor Sevilla",
    "date": "2026-12-04",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "UC Davis",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uc-davis.svg",
    "opponent": "North Dakota St.",
@@ -2138,6 +2266,7 @@
    "player": "Thomas Batties",
    "date": "2026-12-03",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Harvard",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/harvard.svg",
    "opponent": "New Hampshire",
@@ -2167,6 +2296,7 @@
    "player": "James Sanderson",
    "date": "2026-12-03",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Louisiana Tech",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/louisiana-tech.svg",
    "opponent": "Texas St.",
@@ -2196,6 +2326,7 @@
    "player": "Jaland Lowe",
    "date": "2026-12-03",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Georgetown",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/georgetown.svg",
    "opponent": "UMass Lowell",
@@ -2225,6 +2356,7 @@
    "player": "Deuce Jones II",
    "date": "2026-12-03",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "UAB",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uab.svg",
    "opponent": "Samford",
@@ -2251,9 +2383,40 @@
    "feed_name": "Deuce Jones"
   },
   {
+   "player": "Caelum Harris",
+   "date": "2026-12-03",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Mars Hill",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/mars-hill.svg",
+   "opponent": "Lenoir-Rhyne",
+   "where": "vs",
+   "result": "L",
+   "score": "62–85",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "16:24",
+   "pts": 2,
+   "reb": 0,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 1,
+   "fga": 3,
+   "tpm": 0,
+   "tpa": 1,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6675619.json",
+   "box": null,
+   "feed_name": "Caelum Harris"
+  },
+  {
    "player": "Aleksander Pachucki",
    "date": "2026-12-03",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Bucknell",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/bucknell.svg",
    "opponent": "Delaware",
@@ -2283,6 +2446,7 @@
    "player": "Terrence Hill Jr.",
    "date": "2026-12-02",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Tennessee",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/tennessee.svg",
    "opponent": "Florida St.",
@@ -2312,6 +2476,7 @@
    "player": "Lino Mark",
    "date": "2026-12-02",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Rutgers",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/rutgers.svg",
    "opponent": "Indiana",
@@ -2341,6 +2506,7 @@
    "player": "JJ Mandaquit",
    "date": "2026-12-02",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Arizona",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/arizona.svg",
    "opponent": "LSU New Orleans ",
@@ -2370,6 +2536,7 @@
    "player": "Connor Sevilla",
    "date": "2026-12-02",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "UC Davis",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uc-davis.svg",
    "opponent": "Portland",
@@ -2399,6 +2566,7 @@
    "player": "Andy Gemao",
    "date": "2026-12-02",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Penn St.",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/penn-st.svg",
    "opponent": "UAlbany",
@@ -2428,6 +2596,7 @@
    "player": "Aiden Argabright",
    "date": "2026-12-02",
    "league": "ncaa",
+   "league_name": "NCAA",
    "team": "Richmond",
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/richmond.svg",
    "opponent": "East Carolina",
@@ -6565,6 +6734,18 @@
    "ncaa-6676299.json": {
     "date": "2026-12-19",
     "listed": []
+   },
+   "ncaa-6662821.json": {
+    "date": "2026-12-03",
+    "listed": []
+   },
+   "ncaa-6677087.json": {
+    "date": "2026-12-06",
+    "listed": []
+   },
+   "ncaa-6676912.json": {
+    "date": "2026-12-09",
+    "listed": []
    }
   },
   "ncaa|Mars Hill": {
@@ -6603,6 +6784,36 @@
     "listed": [
      "Caelum Harris"
     ]
+   },
+   "ncaa-6675619.json": {
+    "date": "2026-12-03",
+    "listed": [
+     "Caelum Harris"
+    ]
+   },
+   "ncaa-6676155.json": {
+    "date": "2026-12-06",
+    "listed": [
+     "Caelum Harris"
+    ]
+   },
+   "ncaa-6665410.json": {
+    "date": "2026-12-10",
+    "listed": [
+     "Caelum Harris"
+    ]
+   },
+   "ncaa-6676156.json": {
+    "date": "2026-12-13",
+    "listed": [
+     "Caelum Harris"
+    ]
+   },
+   "ncaa-6676037.json": {
+    "date": "2026-12-17",
+    "listed": [
+     "Caelum Harris"
+    ]
    }
   },
   "ncaa|Stockton": {
@@ -6622,6 +6833,26 @@
    },
    "ncaa-6674355.json": {
     "date": "2026-12-20",
+    "listed": []
+   },
+   "ncaa-6671940.json": {
+    "date": "2026-12-03",
+    "listed": []
+   },
+   "ncaa-6670965.json": {
+    "date": "2026-12-06",
+    "listed": []
+   },
+   "ncaa-6669094.json": {
+    "date": "2026-12-10",
+    "listed": []
+   },
+   "ncaa-6678204.json": {
+    "date": "2026-12-13",
+    "listed": []
+   },
+   "ncaa-6667883.json": {
+    "date": "2026-12-17",
     "listed": []
    }
   }
@@ -6647,24 +6878,6 @@
   "ncaa|Stockton": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/richard-stockton.svg"
  },
  "player_list": [
-  "arizona|jj mandaquit",
-  "bucknell|aleksander pachucki",
-  "evansville|bryce quinet",
-  "georgetown|jaland lowe",
-  "georgetown|vyctorious miller",
-  "harvard|thomas batties",
-  "louisiana-tech|james sanderson",
-  "montana-st|daniel johnson",
-  "new-mexico|uriah tenette",
-  "penn-st|andy gemao",
-  "richmond|aiden argabright",
-  "rutgers|lino mark",
-  "tennessee|terrence hill",
-  "uab|deuce jones",
-  "uc-davis|connor sevilla",
-  "unc-asheville|sage tolentino"
- ],
- "refilling": [
   "d1|arizona|jj mandaquit",
   "d1|bucknell|aleksander pachucki",
   "d1|evansville|bryce quinet",
@@ -6685,6 +6898,7 @@
   "d2|mars-hill|caelum harris",
   "d3|stockton|alex konov"
  ],
+ "refilling": null,
  "checked_dates": [
   "2026-11-01",
   "2026-11-02",
@@ -6715,7 +6929,26 @@
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-13",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20"
  ],
  "seen_games": [
   "ncaa-6648943.json",
@@ -6896,6 +7129,7 @@
   "ncaa-6660592.json",
   "ncaa-6660644.json",
   "ncaa-6661824.json",
+  "ncaa-6662821.json",
   "ncaa-6662825.json",
   "ncaa-6663037.json",
   "ncaa-6663509.json",
@@ -6905,22 +7139,36 @@
   "ncaa-6664647.json",
   "ncaa-6664648.json",
   "ncaa-6665014.json",
+  "ncaa-6665410.json",
   "ncaa-6667293.json",
   "ncaa-6667299.json",
   "ncaa-6667302.json",
+  "ncaa-6667883.json",
   "ncaa-6668291.json",
+  "ncaa-6669094.json",
+  "ncaa-6670965.json",
+  "ncaa-6671940.json",
   "ncaa-6673066.json",
   "ncaa-6673709.json",
+  "ncaa-6674355.json",
   "ncaa-6675616.json",
   "ncaa-6675618.json",
+  "ncaa-6675619.json",
+  "ncaa-6676037.json",
   "ncaa-6676152.json",
   "ncaa-6676153.json",
   "ncaa-6676154.json",
+  "ncaa-6676155.json",
+  "ncaa-6676156.json",
+  "ncaa-6676299.json",
   "ncaa-6676662.json",
   "ncaa-6676675.json",
   "ncaa-6676705.json",
+  "ncaa-6676912.json",
   "ncaa-6676987.json",
   "ncaa-6676988.json",
+  "ncaa-6677087.json",
+  "ncaa-6678204.json",
   "ncaa-6679558.json"
  ]
 }

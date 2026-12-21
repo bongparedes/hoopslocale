@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:38+08:00",
+ "updated": "2026-12-21T22:28+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -298,46 +298,46 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/1106.png",
    "last": {
     "player": "Carl Tamayo",
-    "date": "2026-12-19",
+    "date": "2026-12-21",
     "league": "kbl",
     "league_name": "KBL",
     "team": "LG Sakers",
     "team_logo": "https://media.api-sports.io/basketball/teams/1106.png",
-    "opponent": "Suwon KT",
+    "opponent": "KCC Egis",
     "where": "@",
     "result": "W",
-    "score": "101–90",
+    "score": "90–86",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "24:51",
-    "pts": 14,
-    "reb": 3,
-    "ast": 3,
+    "min": "17:21",
+    "pts": 9,
+    "reb": 0,
+    "ast": 2,
     "stl": null,
     "blk": null,
-    "fgm": 6,
-    "fga": 9,
-    "tpm": 2,
-    "tpa": 4,
-    "ftm": 0,
-    "fta": 0,
-    "game": "kbl-512143.json",
-    "box": "data/box/kbl-512143.json",
+    "fgm": 3,
+    "fga": 3,
+    "tpm": 1,
+    "tpa": 1,
+    "ftm": 2,
+    "fta": 2,
+    "game": "kbl-512147.json",
+    "box": "data/box/kbl-512147.json",
     "feed_name": "Tamayo Carl"
    },
-   "games": 6,
+   "games": 7,
    "averages": {
-    "gp": 16,
-    "tracked_gp": 0,
-    "since": null,
-    "min": 23.0,
-    "pts": 10.3,
-    "reb": 3.6,
+    "gp": 17,
+    "tracked_gp": 1,
+    "since": "2026-12-21",
+    "min": 22.7,
+    "pts": 10.2,
+    "reb": 3.4,
     "ast": 1.6,
-    "fg_pct": 43.9,
-    "tp_pct": 34.3,
-    "ft_pct": 50.0,
+    "fg_pct": 47.2,
+    "tp_pct": 38.2,
+    "ft_pct": 52.9,
     "base": {
      "as_of": "2026-12-20",
      "source": "KBL",
@@ -976,6 +976,36 @@
   }
  ],
  "games": [
+  {
+   "player": "Carl Tamayo",
+   "date": "2026-12-21",
+   "league": "kbl",
+   "league_name": "KBL",
+   "team": "LG Sakers",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1106.png",
+   "opponent": "KCC Egis",
+   "where": "@",
+   "result": "W",
+   "score": "90–86",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "17:21",
+   "pts": 9,
+   "reb": 0,
+   "ast": 2,
+   "stl": null,
+   "blk": null,
+   "fgm": 3,
+   "fga": 3,
+   "tpm": 1,
+   "tpa": 1,
+   "ftm": 2,
+   "fta": 2,
+   "game": "kbl-512147.json",
+   "box": "data/box/kbl-512147.json",
+   "feed_name": "Tamayo Carl"
+  },
   {
    "player": "Thirdy Ravena",
    "date": "2026-12-20",
@@ -5503,6 +5533,12 @@
     "listed": [
      "Carl Tamayo"
     ]
+   },
+   "kbl-512147.json": {
+    "date": "2026-12-21",
+    "listed": [
+     "Carl Tamayo"
+    ]
    }
   },
   "kbl|KoGas": {
@@ -5644,6 +5680,10 @@
    },
    "kbl-512141.json": {
     "date": "2026-12-19",
+    "listed": []
+   },
+   "kbl-512147.json": {
+    "date": "2026-12-21",
     "listed": []
    }
   },

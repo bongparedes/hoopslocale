@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:38+08:00",
+ "updated": "2026-12-21T22:28+08:00",
  "days": [
   "2026-12-18",
   "2026-12-19",
@@ -1303,19 +1303,20 @@
      "date": "2026-12-21",
      "time": "6:00 PM",
      "tip": "2026-12-21T18:00+08:00",
-     "status": "upcoming",
-     "status_text": "6:00 PM PHT",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "KCC Egis",
       "logo": "https://media.api-sports.io/basketball/teams/1105.png",
-      "score": null
+      "score": 86
      },
      "away": {
       "name": "LG Sakers",
       "logo": "https://media.api-sports.io/basketball/teams/1106.png",
-      "score": null
-     }
+      "score": 90
+     },
+     "box": "data/box/kbl-512147.json"
     },
     {
      "id": "512148",
