@@ -76,11 +76,12 @@ a { color: inherit; }
 }
 .nav.scrolled { box-shadow: 0 6px 24px rgba(120, 30, 0, .25); }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
-.nav-logo img { height: 44px; width: auto; }
-.nav-links { display: flex; gap: 28px; align-items: center; }
+.nav-logo { flex-shrink: 0; margin-right: 48px; }
+.nav-logo img { height: 44px; width: auto; display: block; }
+.nav-links { display: flex; gap: 26px; align-items: center; }
 .nav-links a {
-  color: var(--white); text-decoration: none;
-  font-weight: 700; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--white); text-decoration: none; white-space: nowrap;
+  font-weight: 700; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase;
 }
 .nav-links a:not(.nav-cta):hover { color: var(--soft-white); }
 .nav-cta { background: var(--white); color: var(--orange) !important; padding: 9px 20px; border-radius: 999px; }
@@ -405,16 +406,17 @@ p.pinoy-game { cursor: default; }
 .pinoy-missed { margin-top: 12px; padding: 8px 12px; border-radius: 12px; background: var(--soft-white); color: var(--panel); font-size: .78rem; font-weight: 700; line-height: 1.4; }
 .pinoy-none .pinoy-missed { background: rgba(255, 255, 255, .92); }
 
-/* Medium screens: the menu has 5 links, so use the tap-to-open menu below 1040px wide */
-@media (max-width: 1040px) {
+/* The menu has 7 links, so below 1240px wide use the tap-to-open menu instead of squeezing them */
+@media (max-width: 1240px) {
   .nav-toggle { display: block; }
   .nav-links {
     position: absolute; top: 72px; left: 0; right: 0;
     flex-direction: column; gap: 0; background: var(--orange);
     max-height: 0; overflow: hidden; transition: max-height .25s ease;
   }
-  .nav.open .nav-links { max-height: 360px; padding-bottom: 16px; }
+  .nav.open .nav-links { max-height: 480px; padding-bottom: 20px; }
   .nav-links a { padding: 14px 0; }
+  .nav-links a.nav-cta { padding: 10px 28px; margin-top: 8px; }
 }
 
 /* Social posts (Instagram, X: official embeds; Facebook: Facebook's post plugin) */
