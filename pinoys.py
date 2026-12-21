@@ -11,8 +11,11 @@ its own to rebuild the list from the box scores already saved:
 import json
 import re
 import sys
+import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+
+import requests
 
 PROJECT = Path(__file__).parent
 PLAYERS_FILE = PROJECT / "pinoy_imports.json"
@@ -149,8 +152,56 @@ def averages(lines, season_so_far=None):
             value = b if b is not None else t
             result[key] = round(value, 1) if value is not None else None
     if base:
-        result["base"] = {"as_of": base["as_of"], "source": base.get("source") or "", "gp": bgp}
+        result["base"] = {"as_of": base["as_of"], "source": base.get("source") or "", "gp": bgp,
+                          "official": bool(base.get("official"))}
     return result
+
+
+BLEAGUE_STATS = "https://www.bleague.jp/en/stats/"
+
+
+def _minutes(clock):
+    """'20:17' -> 20.3 (minutes as a number)"""
+    return round(_seconds(clock) / 60, 1) if clock else None
+
+
+def _number(text):
+    try:
+        return float(str(text).rstrip("%"))
+    except ValueError:
+        return None
+
+
+def official_bleague(players):
+    """Official B.Premier season averages from bleague.jp, for players with a 'bleague_id'.
+    Returns {player name: season numbers in the same shape as season_so_far}."""
+    wanted = {p["bleague_id"]: p["name"] for p in players if p.get("league") == "bleague" and p.get("bleague_id")}
+    if not wanted:
+        return {}
+    today = datetime.now(MANILA).date()
+    season = today.year if today.month >= 8 else today.year - 1   # B.League's "2026" = the 2026-27 season
+    found = {}
+    for index in range(0, 1000, 50):   # 50 players a page, most points first
+        params = dict(data_format="json", year=season, tab=1, target="player-b1", value="AveragePoints",
+                      o="desc", e=2, dt="avg", index=index)
+        rows = requests.get(BLEAGUE_STATS, params=params, timeout=30).json().get("topics", [])
+        for row in rows:
+            pid = re.search(r"PlayerID=(\d+)", row)
+            if not pid or pid.group(1) not in wanted:
+                continue
+            # Number cells in order: rank, G, GS, MIN, MIN/G, PTS, FGM, FGA, FG%, 2PM, 2PA, 2P%,
+            # 3PM, 3PA, 3P%, FTM, FTA, FT%, OREB, DREB, REB, AST, ...
+            c = re.findall(r"<td[^>]*>([^<]*)</td>", row)
+            found[wanted[pid.group(1)]] = {
+                "as_of": today.isoformat(), "source": "B.League", "official": True,
+                "gp": int(_number(c[1]) or 0), "min": _minutes(c[4]), "pts": _number(c[5]),
+                "reb": _number(c[20]), "ast": _number(c[21]),
+                "fg_pct": _number(c[8]), "tp_pct": _number(c[14]), "ft_pct": _number(c[17]),
+            }
+        if len(rows) < 50 or len(found) == len(wanted):
+            break
+        time.sleep(1)
+    return found
 
 
 def missed_games(player_name, team, games_of_team):
@@ -225,6 +276,13 @@ def update(quiet=False):
     for key in list(team_games):
         team_games[key] = {g: v for g, v in team_games[key].items() if v["date"] >= season_start}
 
+    # Official whole-season averages where the league publishes them (B.Premier)
+    try:
+        official = official_bleague(players)
+    except Exception as problem:  # bleague.jp not answering: keep the tracked numbers this run
+        official = {}
+        print(f"  Pinoy Imports: couldn't get B.League season stats ({problem})")
+
     roster = []
     for p in players:
         mine = [g for g in games if g["player"] == p["name"]]
@@ -235,7 +293,7 @@ def update(quiet=False):
             "name": p["name"], "league": p["league"], "league_name": LEAGUES.get(p["league"], p["league"]),
             "team": team, "team_logo": team_logos.get(team_key) or (mine[0]["team_logo"] if mine else None),
             "last": mine[0] if mine else None, "games": len([g for g in mine if not g["dnp"]]),
-            "averages": averages(mine, p.get("season_so_far")),
+            "averages": averages(mine, official.get(p["name"]) or p.get("season_so_far")),
             "missed": missed_games(p["name"], team, team_games.get(team_key, {})),
         })
 
@@ -246,7 +304,8 @@ def update(quiet=False):
     }, ensure_ascii=False, indent=1), encoding="utf-8")
 
     if not quiet:
-        print(f"  Pinoy Imports: {len(games)} game line(s) for {sum(1 for r in roster if r['last'])} of {len(players)} players")
+        print(f"  Pinoy Imports: {len(games)} game line(s) for {sum(1 for r in roster if r['last'])} of {len(players)} players"
+              f"; official season averages for {len(official)}")
         for match in new_matches:
             print(f"    new: {match}")
     return games

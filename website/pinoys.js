@@ -31,7 +31,9 @@ async function playerSection(sectionId, file) {
     const title = a.base
       ? `Per game · ${games} this season`
       : `Per game · ${games} since ${day(a.since)}`;
-    const note = a.base
+    const note = a.base && a.base.official
+      ? `<p class="pinoy-avg-note">Official ${esc(a.base.source)} stats${a.tracked_gp ? ` + ${a.tracked_gp} game${a.tracked_gp === 1 ? '' : 's'} tracked since` : ''}</p>`
+      : a.base
       ? `<p class="pinoy-avg-note">Includes ${a.base.gp} game${a.base.gp === 1 ? '' : 's'} to ${day(a.base.as_of)}${a.base.source ? ` (${esc(a.base.source)} stats)` : ''}${a.tracked_gp ? ` + ${a.tracked_gp} tracked since` : ''}</p>`
       : '';
     return `

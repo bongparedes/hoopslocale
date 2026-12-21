@@ -121,14 +121,22 @@ Every score run also checks the KBL and B.Premier box scores for the players lis
 (kept for the whole season). The website's Pinoy Imports section shows each player's per-game
 averages, latest game and last few games, and opens the full box score on a tap.
 
-- **Averages** (PPG, RPG, APG, MPG, FG%, 3P%, FT%) are worked out from the games Hoopslocale
-  has tracked, counted only when the player played, and the card says how many games and since
-  when. API-Sports' free plan doesn't give official season averages for the current season.
-- **Season numbers you type in:** for any player, fill in `season_so_far` in `pinoy_imports.json`
-  with their official numbers from the KBL or B.League site: `as_of` (the date they go up to),
-  `gp` (games played), per-game `min`, `pts`, `reb`, `ast`, and `fg_pct`, `tp_pct`, `ft_pct`.
-  The card then shows season averages, and games tracked after `as_of` are added on top.
-  Tolentino, Tamayo and Oczon already have empty ones ready; `gp: null` means switched off.
+- **Averages cover the whole season:**
+  - **B.Premier:** every run reads each player's official season averages from bleague.jp
+    (B.League's own stats page, free, no key), using the `bleague_id` in `pinoy_imports.json`
+    (the PlayerID in their bleague.jp/roster_detail/?PlayerID=... page). The card says
+    "Official B.League stats". If bleague.jp doesn't answer, that run uses the tracked games.
+  - **KBL:** kbl.or.kr's stats can't be read automatically (its data service needs the site's
+    own sign-in), so each KBL player has `season_so_far` in `pinoy_imports.json`: official
+    numbers typed in from kbl.or.kr (Records → Player records, filter player type = Asian
+    quota) up to the `as_of` date. Every game tracked after that date is added on top
+    automatically, so these never need updating as long as the daily job runs. Filled in for
+    all nine KBL players as of Dec 20, 2026. To refresh them (e.g. after the job missed some
+    games), ask Claude to "refresh the KBL season numbers".
+  - Without either, averages come from the games Hoopslocale has tracked, counted only when
+    the player played, and the card says how many games and since when.
+- **`season_so_far` fields:** `as_of` (the date the numbers go up to), `gp` (games played),
+  per-game `min`, `pts`, `reb`, `ast`, and `fg_pct`, `tp_pct`, `ft_pct`. `gp: null` switches it off.
 - **Team:** `team` in `pinoy_imports.json` (as the feed writes it, e.g. "LG Sakers", "Seoul Knights",
   "Mobis Phoebus") shows the team on the card before the player has a tracked game. The scores feed
   only lists players who got on the court, so when a player isn't in his team's latest box scores,
@@ -139,8 +147,9 @@ averages, latest game and last few games, and opens the full box score on a tap.
   "Sotto Kai" or "K. Sotto". Put nicknames or full first names in `other_first`
   (e.g. SJ Belangel is "Samjosef", Ray Parks is "Bobby Ray").
 - After editing, double-click `run_scores.bat` (or run `pinoys.py`) to update the section.
-- Games are only caught while the PC runs the daily task: the free API-Sports plan can't look
-  back more than a day, so if the PC is off for two days or more, those games are missed.
+- Games are only caught while the daily GitHub job runs: the free API-Sports plan can't look
+  back more than a day, so if the job misses two days or more, those games are missed. (B.Premier
+  averages stay right anyway; KBL ones would need their `season_so_far` refreshed.)
 
 ## Columns and Watch & Listen (written in the online editor)
 
