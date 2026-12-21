@@ -1,0 +1,14 @@
+{
+  "_help": "Filipino-heritage players in Europe and Mexico, shown in the website's Pinoys in Europe & Mexico section. To add a player, copy a line and change it; to remove one, delete the line. 'first'/'last' are how the name is usually written; 'other_first'/'other_last' list other spellings. 'team' is the club as the scores feed writes it. 'league' is their main league (its averages show on the card): acb, bbl, aba, hrv (Croatia), lnbp. 'also' lists other competitions whose games are tracked too: bcl (Champions League), fec (FIBA Europe Cup), hrv. 'team_match' are words from the club's name in the scores feed (used to tell apart players with the same initial and last name). A new club also needs its name added to that league's 'teams' in leagues.json.",
+  "_help_season_so_far": "Season numbers in the main league up to 'as_of' (Manila date), typed in from the league's official site. Games Hoopslocale tracks after that date are added on top automatically.",
+  "players": [
+    {"name": "Boogie Ellis", "first": "Boogie", "last": "Ellis", "other_first": ["Rejean", "R"], "league": "acb", "also": ["bcl", "fec"], "team": "Joventut Badalona", "team_match": ["Joventut", "Badalona"],
+     "season_so_far": {"as_of": "2026-12-21", "source": "ACB", "gp": 8, "min": 14.6, "pts": 8.3, "reb": 1.3, "ast": 0.9, "fg_pct": 48.9, "tp_pct": 28.6, "ft_pct": 87.5}},
+    {"name": "Kamaka Hepa", "first": "Kamaka", "last": "Hepa", "league": "aba", "also": ["hrv", "bcl", "fec"], "team": "Cibona", "team_match": ["Cibona"],
+     "season_so_far": {"as_of": "2026-12-21", "source": "ABA League", "gp": 11, "min": 20.0, "pts": 6.4, "reb": 3.9, "ast": 0.5, "fg_pct": 50.0, "tp_pct": 36.0, "ft_pct": 78.9}},
+    {"name": "Kihei Clark", "first": "Kihei", "last": "Clark", "league": "bbl", "also": ["bcl", "fec"], "team": "Vechta", "team_match": ["Vechta"],
+     "season_so_far": {"as_of": "2026-12-21", "source": "BBL", "gp": 6, "min": 13.6, "pts": 3.5, "reb": 0.3, "ast": 3.2, "fg_pct": 28.6, "tp_pct": 33.3, "ft_pct": 70.0}},
+    {"name": "Mikh McKinney", "first": "Mikh", "last": "McKinney", "other_first": ["Mikahel", "M"], "league": "lnbp", "team": "Dorados de Chihuahua", "team_match": ["Dorados", "Chihuahua"],
+     "season_so_far": {"as_of": "2026-10-24", "source": "LNBP", "gp": 30, "min": 24.4, "pts": 11.6, "reb": 2.1, "ast": 3.3, "fg_pct": 45.9, "tp_pct": 39.4, "ft_pct": 82.1}}
+  ]
+}

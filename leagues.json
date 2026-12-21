@@ -1,5 +1,5 @@
 {
-  "_help": "Which leagues appear on the website's Scores section. 'source' is where scores come from. For api-sports leagues, 'ids' are API-Sports league numbers (find more with:  run_scores.bat --find NAME ). If 'ids' is empty, leagues are matched by 'match' words + 'country' instead. Set 'show' to false to hide a league.",
+  "_help": "Which leagues appear on the website's Scores section ('tab': false = followed only for a Pinoy section, not shown as a Scores tab; 'teams' = only games of these clubs). 'source' is where scores come from. For api-sports leagues, 'ids' are API-Sports league numbers (find more with:  run_scores.bat --find NAME ). If 'ids' is empty, leagues are matched by 'match' words + 'country' instead. Set 'show' to false to hide a league.",
   "leagues": [
     {"key": "nba", "name": "NBA", "source": "nba", "show": true},
     {"key": "euroleague", "name": "EuroLeague", "source": "euroleague", "competition": "E", "show": true},
@@ -8,6 +8,13 @@
     {"key": "bleague", "name": "B.Premier", "source": "api-sports", "ids": [56], "_ids": "API-Sports calls it 'B League'; since 2026-27 it is the top division, B.Premier. B.One is not in API-Sports (checked Nov 2026).", "show": true},
     {"key": "kbl", "name": "KBL", "source": "api-sports", "ids": [91], "show": true},
     {"key": "ncaa", "name": "US NCAA", "source": "ncaa", "_note": "NCAA Division I men's, from NCAA.com (free, no key). Only games of the schools in pinoy_college.json are shown.", "show": true},
+    {"key": "acb", "name": "ACB", "source": "api-sports", "ids": [117], "teams": ["Joventut", "Badalona"], "tab": false, "_note": "Not a Scores tab: only followed for the Pinoys in Europe & Mexico section ('teams' = clubs of the players in pinoy_abroad.json).", "show": true},
+    {"key": "bbl", "name": "BBL", "source": "api-sports", "ids": [40], "teams": ["Vechta"], "tab": false, "show": true},
+    {"key": "aba", "name": "ABA League", "source": "api-sports", "ids": [198], "teams": ["Cibona"], "tab": false, "show": true},
+    {"key": "hrv", "name": "Croatian League", "source": "api-sports", "ids": [30], "teams": ["Cibona"], "tab": false, "_ids": "Croatia's Premijer liga", "show": true},
+    {"key": "bcl", "name": "Champions League", "source": "api-sports", "ids": [202], "teams": ["Joventut", "Badalona", "Cibona", "Vechta"], "tab": false, "_ids": "Basketball Champions League (FIBA)", "show": true},
+    {"key": "fec", "name": "FIBA Europe Cup", "source": "api-sports", "ids": [201], "teams": ["Joventut", "Badalona", "Cibona", "Vechta"], "tab": false, "show": true},
+    {"key": "lnbp", "name": "LNBP", "source": "api-sports", "ids": [63], "teams": ["Dorados", "Chihuahua"], "tab": false, "_ids": "Mexico's Liga Nacional de Baloncesto Profesional (season about July to November)", "show": true},
     {"key": "fiba", "name": "FIBA", "source": "api-sports", "ids": [281, 301], "_ids": "World Cup (includes all regional World Cup qualifiers), Asia Cup (includes Asia Cup qualifiers)", "show": true}
   ]
 }

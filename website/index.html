@@ -27,8 +27,15 @@
       </button>
       <nav class="nav-links" aria-label="Main">
         <a href="#scores">Scores</a>
-        <a href="#pinoys">Pinoy Imports</a>
-        <a href="#college">Pinoy's in US NCAA</a>
+        <div class="nav-group">
+          <a href="#nba-pinoys" class="nav-group-label" aria-haspopup="true">Pinoys</a>
+          <div class="nav-sub">
+            <a href="#nba-pinoys">NBA Pinoys</a>
+            <a href="#abroad">Pinoys in Europe &amp; Mexico</a>
+            <a href="#pinoys">Pinoy Asian Imports</a>
+            <a href="#college">Pinoy's in US NCAA</a>
+          </div>
+        </div>
         <a href="columns/">Columns</a>
         <a href="media/">Watch &amp; Listen</a>
         <a href="#performances">Top Performances</a>
@@ -68,7 +75,7 @@
         <div class="section-head">
           <span class="eyebrow">Around the World</span>
           <h2>Scores</h2>
-          <p class="lead">NBA, EuroLeague, PBA, B.Premier, KBL, FIBA, and NCAA games of schools with Filipino players. Tap a game for its box score. All times in Manila time.</p>
+          <p class="lead">NBA, EuroLeague, PBA, B.Premier, KBL, FIBA, and US NCAA games of schools with Filipino players. Tap a game for its box score. All times in Manila time.</p>
         </div>
         <div class="league-tabs" role="tablist" aria-label="Leagues"></div>
         <div class="games" id="games" aria-live="polite"><p class="games-empty">Loading scores…</p></div>
@@ -76,12 +83,38 @@
       </div>
     </section>
 
-    <!-- PINOY IMPORTS (filled from data/pinoys.json by pinoys.js) -->
-    <section id="pinoys" class="section section-orange pinoys" hidden>
+    <!-- NBA PINOYS (filled from data/nba_pinoys.json by pinoys.js) -->
+    <section id="nba-pinoys" class="section section-orange pinoys" hidden>
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow eyebrow-light">Filipinos in the NBA</span>
+          <h2>NBA Pinoys</h2>
+          <p class="lead">Filipino-heritage players in the NBA, game by game, with their averages for the whole season. Tap a game for the full box score.</p>
+        </div>
+        <div class="league-tabs pinoy-tabs" role="tablist" aria-label="League"></div>
+        <div class="pinoy-grid"></div>
+      </div>
+    </section>
+
+    <!-- PINOYS IN EUROPE & MEXICO (filled from data/abroad.json by pinoys.js) -->
+    <section id="abroad" class="section section-orange pinoys" hidden>
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow eyebrow-light">Filipinos Abroad</span>
-          <h2>Pinoy Imports</h2>
+          <h2>Pinoys in Europe &amp; Mexico</h2>
+          <p class="lead">Filipino-heritage players in Spain, Germany, the ABA League and Mexico's LNBP, game by game, with their league averages for the season. Tap a game for the full box score.</p>
+        </div>
+        <div class="league-tabs pinoy-tabs" role="tablist" aria-label="League"></div>
+        <div class="pinoy-grid"></div>
+      </div>
+    </section>
+
+    <!-- PINOY ASIAN IMPORTS (filled from data/pinoys.json by pinoys.js) -->
+    <section id="pinoys" class="section section-orange pinoys" hidden>
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow eyebrow-light">Filipinos in Asia</span>
+          <h2>Pinoy Asian Imports</h2>
           <p class="lead">Our Asian-quota imports in the KBL and B.Premier, game by game. Tap a game for the full box score.</p>
         </div>
         <div class="league-tabs pinoy-tabs" id="pinoy-tabs" role="tablist" aria-label="League"></div>

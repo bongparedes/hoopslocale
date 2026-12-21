@@ -85,6 +85,16 @@ a { color: inherit; }
 }
 .nav-links a:not(.nav-cta):hover { color: var(--soft-white); }
 .nav-cta { background: var(--white); color: var(--orange) !important; padding: 9px 20px; border-radius: 999px; }
+/* "Pinoys" drop-down: opens on hover or keyboard focus; always open inside the tap menu */
+.nav-group { position: relative; padding: 26px 0; }
+.nav-group-label::after { content: "\25BE"; margin-left: 6px; font-size: .75em; }
+.nav-sub {
+  display: none; position: absolute; top: 100%; left: -18px; min-width: 250px; flex-direction: column;
+  padding: 8px 0 12px; background: var(--orange); border-radius: 0 0 16px 16px; box-shadow: 0 12px 24px rgba(120, 30, 0, .25);
+}
+.nav-group:hover .nav-sub, .nav-group:focus-within .nav-sub { display: flex; }
+.nav-links .nav-sub a { padding: 10px 18px; }
+.nav-links .nav-sub a:hover { background: rgba(255, 255, 255, .12); }
 .nav-toggle { display: none; background: none; border: 0; width: 40px; height: 40px; cursor: pointer; position: relative; }
 .nav-toggle span { position: absolute; left: 8px; right: 8px; height: 3px; background: var(--white); border-radius: 2px; transition: transform .2s ease; }
 .nav-toggle span:first-child { top: 14px; }
@@ -406,17 +416,22 @@ p.pinoy-game { cursor: default; }
 .pinoy-missed { margin-top: 12px; padding: 8px 12px; border-radius: 12px; background: var(--soft-white); color: var(--panel); font-size: .78rem; font-weight: 700; line-height: 1.4; }
 .pinoy-none .pinoy-missed { background: rgba(255, 255, 255, .92); }
 
-/* The menu has 7 links, so below 1240px wide use the tap-to-open menu instead of squeezing them */
-@media (max-width: 1240px) {
+/* Below 1040px wide use the tap-to-open menu instead of squeezing the links */
+@media (max-width: 1040px) {
   .nav-toggle { display: block; }
   .nav-links {
     position: absolute; top: 72px; left: 0; right: 0;
     flex-direction: column; gap: 0; background: var(--orange);
     max-height: 0; overflow: hidden; transition: max-height .25s ease;
   }
-  .nav.open .nav-links { max-height: 480px; padding-bottom: 20px; }
+  .nav.open .nav-links { max-height: calc(100vh - 72px); overflow-y: auto; padding-bottom: 20px; }
   .nav-links a { padding: 14px 0; }
   .nav-links a.nav-cta { padding: 10px 28px; margin-top: 8px; }
+  .nav-group { padding: 0; display: flex; flex-direction: column; align-items: center; }
+  .nav-group-label::after { content: none; }
+  .nav-sub { display: flex; position: static; min-width: 0; padding: 0; background: none; box-shadow: none; align-items: center; }
+  .nav-links .nav-sub a { padding: 9px 0; font-size: .72rem; opacity: .85; }
+  .nav-links .nav-sub a:hover { background: none; opacity: 1; }
 }
 
 /* Social posts (Instagram, X: official embeds; Facebook: Facebook's post plugin) */

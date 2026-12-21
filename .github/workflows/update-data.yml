@@ -1,6 +1,6 @@
 # Hoopslocale's daily data job, run on GitHub's servers (replaces the PC's 2 PM task).
 #
-# Makes last night's NBA cards, updates scores, box scores and Pinoy Imports, and publishes them
+# Makes last night's NBA cards, updates scores, box scores and the Pinoy sections, and publishes them
 # to the "gh-pages" branch, which GitHub Pages serves at https://bongparedes.github.io/hoopslocale/
 # The website (on Netlify) reads its live data from there, so these updates use no Netlify credits.
 #
@@ -70,7 +70,7 @@ jobs:
           sudo apt-get install -y -qq fonts-dejavu-core > /dev/null
           pip install --quiet -r requirements.txt
 
-      - name: Update scores, box scores, Pinoy Imports and Pinoy College
+      - name: Update scores, box scores and the Pinoy sections (NBA, Europe & Mexico, Asian Imports, US NCAA)
         run: python fetch_scores.py
 
       - name: Make last night's NBA cards (from the NBA box scores just saved)
@@ -80,7 +80,7 @@ jobs:
       - name: Publish to GitHub Pages
         run: |
           mkdir -p published/data published/assets
-          for f in scores.json pinoys.json college.json performances.json; do
+          for f in scores.json pinoys.json nba_pinoys.json abroad.json college.json performances.json; do
             [ -f "website/data/$f" ] && cp "website/data/$f" published/data/
           done
           rm -rf published/data/box published/assets/cards

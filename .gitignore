@@ -31,3 +31,5 @@ website/media/index.html
 
 # ---- Your own working files (Word drafts, social graphics): never uploaded ----
 Hoopslocale Columns/
+website/data/nba_pinoys.json
+website/data/abroad.json

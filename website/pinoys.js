@@ -1,7 +1,10 @@
-// Player sections, both updated after every score run by fetch_scores.py:
-//   Pinoy Imports: Filipino Asian-quota imports in the KBL and B.Premier (data/pinoys.json, from pinoys.py)
-//   Pinoy College: Filipino-heritage players in NCAA Division I (data/college.json, from ncaa.py)
-async function playerSection(sectionId, file) {
+// Player sections, all updated after every score run by fetch_scores.py:
+//   NBA Pinoys: Filipino-heritage NBA players (data/nba_pinoys.json, from pinoys.py)
+//   Pinoys in Europe & Mexico: ACB, BBL, ABA League, LNBP... (data/abroad.json, from pinoys.py)
+//   Pinoy Asian Imports: Filipino Asian-quota imports in the KBL and B.Premier (data/pinoys.json, from pinoys.py)
+//   Pinoy's in US NCAA: Filipino-heritage players in US college basketball (data/college.json, from ncaa.py)
+// options.tabs = false: one grid for everyone instead of a tab per league
+async function playerSection(sectionId, file, options = {}) {
   const section = document.getElementById(sectionId);
   if (!section) return;
   const tabs = section.querySelector('.pinoy-tabs');
@@ -21,6 +24,8 @@ async function playerSection(sectionId, file) {
   }
 
   const gameText = g => `${g.result ? g.result + ' ' : ''}${esc(g.score)} ${g.where} ${esc(g.opponent)}`;
+  // Games outside the player's main league (e.g. Champions League) say which competition they were in
+  const comp = (g, p) => g.league && g.league !== p.league && g.league_name ? ` · ${esc(g.league_name)}` : '';
 
   const num = v => v == null ? '-' : Number(v).toFixed(1);
 
@@ -92,8 +97,8 @@ async function playerSection(sectionId, file) {
           <span><b>${shot(g.ftm, g.fta) || '-'}</b> FT</span>
         </div>`;
     const gameLine = g.box
-      ? `<button class="pinoy-game" data-box="${esc(g.box)}">${day(g.date)} · ${gameText(g)} <span>Box score &rarr;</span></button>`
-      : `<p class="pinoy-game">${day(g.date)} · ${gameText(g)}</p>`;
+      ? `<button class="pinoy-game" data-box="${esc(g.box)}">${day(g.date)} · ${gameText(g)}${comp(g, p)} <span>Box score &rarr;</span></button>`
+      : `<p class="pinoy-game">${day(g.date)} · ${gameText(g)}${comp(g, p)}</p>`;
     return `<article class="pinoy">
       <header class="pinoy-head">${logo}<div><h3>${esc(p.name)}</h3><span>${teamLine}</span></div></header>
       ${avgBlock(p.averages)}
@@ -103,7 +108,7 @@ async function playerSection(sectionId, file) {
       ${statBlock}
       ${recent.length ? `<ul class="pinoy-recent">${recent.map(r => `
         <li>${r.box ? `<button data-box="${esc(r.box)}">` : '<span>'}
-          <span>${day(r.date)} ${r.where} ${esc(r.opponent)}</span>
+          <span>${day(r.date)} ${r.where} ${esc(r.opponent)}${comp(r, p)}</span>
           <b>${r.dnp ? 'DNP' : `${r.pts ?? 0} PTS · ${r.reb ?? 0} REB · ${r.ast ?? 0} AST`}</b>
         ${r.box ? '</button>' : '</span>'}</li>`).join('')}</ul>` : ''}
     </article>`;
@@ -111,7 +116,7 @@ async function playerSection(sectionId, file) {
 
   function show(league) {
     tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.league === league));
-    const players = data.players.filter(p => p.league === league)
+    const players = data.players.filter(p => league === '*' || p.league === league)
       .sort((a, b) => (b.last?.date || '').localeCompare(a.last?.date || '') || a.name.localeCompare(b.name));
     grid.innerHTML = players.map(playerCard).join('');
   }
@@ -124,10 +129,12 @@ async function playerSection(sectionId, file) {
     const b = e.target.closest('[data-box]');
     if (b && window.openBoxScore) window.openBoxScore(b.dataset.box);
   });
-  if (leagues.length < 2) tabs.style.display = 'none'; // one league: no need for tabs
-  show(leagues[0][0]);
+  if (leagues.length < 2 || options.tabs === false) tabs.style.display = 'none'; // one grid: no need for tabs
+  show(options.tabs === false ? '*' : leagues[0][0]);
   section.hidden = false;
 }
 
+playerSection('nba-pinoys', 'data/nba_pinoys.json');
+playerSection('abroad', 'data/abroad.json', { tabs: false });
 playerSection('pinoys', 'data/pinoys.json');
 playerSection('college', 'data/college.json');

@@ -1,0 +1,16 @@
+{
+  "_help": "Filipino-heritage players in the NBA, shown in the website's NBA Pinoys section. To add a player, copy a line and change it; to remove one, delete the line. 'first'/'last' are how the name is usually written; 'other_first'/'other_last' list other spellings. 'team' is the club as the scores feed writes it. 'team' must be written like NBA.com does, e.g. 'New York Knicks'.",
+  "_help_season_so_far": "Season numbers up to 'as_of' (Manila date), from NBA.com. Every NBA game Hoopslocale tracks after that date is added on top automatically. 'min', 'pts', 'reb', 'ast' are per game; the _pct ones are percentages.",
+  "players": [
+    {"name": "Jordan Clarkson", "first": "Jordan", "last": "Clarkson", "league": "nba", "team": "New York Knicks",
+     "season_so_far": {"as_of": "2026-12-21", "source": "NBA.com", "gp": 13, "min": 9.6, "pts": 4.9, "reb": 1.5, "ast": 0.4, "fg_pct": 49.1, "tp_pct": 42.9, "ft_pct": 80.0}},
+    {"name": "Jalen Green", "first": "Jalen", "last": "Green", "league": "nba", "team": "New Orleans Pelicans",
+     "season_so_far": {"as_of": "2026-12-21", "source": "NBA.com", "gp": 27, "min": 28.2, "pts": 13.8, "reb": 3.7, "ast": 3.2, "fg_pct": 41.7, "tp_pct": 30.3, "ft_pct": 70.6}},
+    {"name": "Dylan Harper", "first": "Dylan", "last": "Harper", "league": "nba", "team": "San Antonio Spurs",
+     "season_so_far": {"as_of": "2026-12-21", "source": "NBA.com", "gp": 23, "min": 30.3, "pts": 18.8, "reb": 4.9, "ast": 4.5, "fg_pct": 51.5, "tp_pct": 28.2, "ft_pct": 86.3}},
+    {"name": "Ron Harper Jr.", "first": "Ron", "last": "Harper Jr.", "league": "nba", "team": "Boston Celtics", "other_last": ["Harper Jr", "Harper"],
+     "season_so_far": {"as_of": "2026-12-21", "source": "NBA.com", "gp": 18, "min": 9.2, "pts": 3.2, "reb": 0.7, "ast": 0.4, "fg_pct": 45.8, "tp_pct": 36.1, "ft_pct": 33.3}},
+    {"name": "Jared McCain", "first": "Jared", "last": "McCain", "league": "nba", "team": "Oklahoma City Thunder",
+     "season_so_far": {"as_of": "2026-12-21", "source": "NBA.com", "gp": 28, "min": 28.6, "pts": 15.3, "reb": 2.9, "ast": 1.7, "fg_pct": 44.3, "tp_pct": 35.1, "ft_pct": 79.4}}
+  ]
+}

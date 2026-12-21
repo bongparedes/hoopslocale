@@ -43,7 +43,7 @@ while IFS=$'	' read -r status f; do
     # Used only by the GitHub data job or this PC, never by the Netlify build (build_pages.py,
     # embeds.py, requirements-site.txt, netlify.toml and website/ are NOT in this list):
     fetch_scores.py|ncaa.py|pinoys.py|boxscores.py|card.py|make_cards.py|fetch_stats.py|deploy_preview.py|\
-    leagues.json|pinoy_imports.json|pinoy_college.json|requirements.txt|README.md|*.bat|*.vbs|\
+    leagues.json|pinoy_imports.json|pinoy_college.json|pinoy_nba.json|pinoy_abroad.json|requirements.txt|README.md|*.bat|*.vbs|\
     .github/*|.gitignore|.gitattributes|fonts/*)
       continue ;;
     *) echo "Changed: $f (not a post): building."; exit 1 ;;

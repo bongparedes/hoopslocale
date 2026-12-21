@@ -128,7 +128,15 @@ def page(title, description, body, url, image=None, share_title=None, kind="webs
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
       <nav class="nav-links" aria-label="Main">
         <a href="/#scores">Scores</a>
-        <a href="/#pinoys">Pinoy Imports</a>
+        <div class="nav-group">
+          <a href="/#nba-pinoys" class="nav-group-label" aria-haspopup="true">Pinoys</a>
+          <div class="nav-sub">
+            <a href="/#nba-pinoys">NBA Pinoys</a>
+            <a href="/#abroad">Pinoys in Europe &amp; Mexico</a>
+            <a href="/#pinoys">Pinoy Asian Imports</a>
+            <a href="/#college">Pinoy's in US NCAA</a>
+          </div>
+        </div>
         <a href="/columns/">Columns</a>
         <a href="/media/">Watch &amp; Listen</a>
         <a href="/#performances">Top Performances</a>

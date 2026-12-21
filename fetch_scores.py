@@ -307,6 +307,10 @@ def apisports_games(key, apisports_leagues, days):
             for league in apisports_leagues:
                 if not league_matches(league, g["league"], g.get("country")):
                     continue
+                # 'teams' (optional): only games of these clubs, e.g. the Pinoys abroad
+                names = (g["teams"]["home"]["name"] + " " + g["teams"]["away"]["name"]).lower()
+                if league.get("teams") and not any(t.lower() in names for t in league["teams"]):
+                    continue
                 status, text = apisports_status(g)
                 tip = datetime.fromtimestamp(g["timestamp"], MANILA)
                 round_name = fiba_label(g["league"], tip) if league["key"] == "fiba" else (g.get("stage") or "")
@@ -460,20 +464,21 @@ def main():
         "leagues": [
             {"key": lg["key"], "name": lg["name"],
              "games": [public(g) for g in sorted(results[lg["key"]], key=lambda g: g["tip"])]}
-            for lg in leagues
+            for lg in leagues if lg.get("tab", True)
         ],
     }
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_FILE.write_text(json.dumps(output, ensure_ascii=False, indent=1), encoding="utf-8")
 
+    for lg in leagues:
+        if not lg.get("tab", True):
+            boxes = sum(1 for g in results[lg["key"]] if box_path(g).exists())
+            print(f'  {lg["name"]:<11} {len(results[lg["key"]])} game(s), {boxes} box score(s) (not a Scores tab)')
     for lg in output["leagues"]:
         boxes = sum(1 for g in lg["games"] if g.get("box"))
         print(f'  {lg["name"]:<11} {len(lg["games"])} game(s), {boxes} box score(s)')
-    # Pinoy Imports section: Filipino players' lines from the KBL and B.Premier box scores
-    try:
-        pinoys.update()
-    except Exception as problem:
-        problems.append(f"Pinoy Imports: {problem}")
+    # Pinoy sections (Asian Imports, NBA Pinoys, Pinoys in Europe & Mexico): players' lines from the box scores
+    problems.extend(pinoys.update_all())
 
     # Pinoy College section: Filipino-heritage players in the NCAA (fills in the season by itself)
     try:

@@ -1,9 +1,13 @@
 """
-Pinoy Imports: finds the Filipino players listed in pinoy_imports.json in KBL and B.Premier
-box scores, and keeps their game-by-game stat lines in website/data/pinoys.json.
+Pinoy player sections: finds the Filipino players listed in a player file in the saved box
+scores, and keeps their game-by-game stat lines for the website. Three groups use it:
 
-fetch_scores.py calls update() after it saves new box scores. You can also run this file on
-its own to rebuild the list from the box scores already saved:
+    imports  pinoy_imports.json -> website/data/pinoys.json   (KBL, B.Premier: Pinoy Asian Imports)
+    nba      pinoy_nba.json     -> website/data/nba_pinoys.json (NBA Pinoys)
+    abroad   pinoy_abroad.json  -> website/data/abroad.json   (Pinoys in Europe & Mexico)
+
+fetch_scores.py calls update_all() after it saves new box scores. You can also run this file
+on its own to rebuild the lists from the box scores already saved:
 
     python pinoys.py
 """
@@ -18,13 +22,22 @@ from pathlib import Path
 import requests
 
 PROJECT = Path(__file__).parent
-PLAYERS_FILE = PROJECT / "pinoy_imports.json"
 BOX_FOLDER = PROJECT / "website" / "data" / "box"
 SCORES_FILE = PROJECT / "website" / "data" / "scores.json"
-OUTPUT_FILE = PROJECT / "website" / "data" / "pinoys.json"
+DATA = PROJECT / "website" / "data"
 MANILA = timezone(timedelta(hours=8))
 
-LEAGUES = {"kbl": "KBL", "bleague": "B.Premier"}
+GROUPS = {
+    "imports": {"players": PROJECT / "pinoy_imports.json", "output": DATA / "pinoys.json", "label": "Pinoy Asian Imports"},
+    "nba": {"players": PROJECT / "pinoy_nba.json", "output": DATA / "nba_pinoys.json", "label": "NBA Pinoys"},
+    "abroad": {"players": PROJECT / "pinoy_abroad.json", "output": DATA / "abroad.json", "label": "Pinoys in Europe & Mexico"},
+}
+# Shown names of the league keys used in leagues.json and in the player files
+LEAGUES = {"kbl": "KBL", "bleague": "B.Premier", "nba": "NBA", "acb": "ACB", "bbl": "BBL",
+           "aba": "ABA League", "hrv": "Croatian League", "bcl": "Champions League",
+           "fec": "FIBA Europe Cup", "lnbp": "LNBP", "ncaa": "NCAA"}
+# Month a season starts in (default September). Mexico's LNBP runs about July to November.
+SEASON_START_MONTH = {"lnbp": 7}
 
 
 def _norm(text):
@@ -43,13 +56,25 @@ def name_forms(player):
     return forms
 
 
-def load_players():
-    players = json.loads(PLAYERS_FILE.read_text(encoding="utf-8"))["players"]
-    lookup = {}  # (league, normalized name) -> player
+def competitions(player):
+    """The player's main league first, then any others tracked for them ('also')."""
+    return [player["league"]] + [c for c in player.get("also", []) if c != player["league"]]
+
+
+def load_players(players_file):
+    players = json.loads(players_file.read_text(encoding="utf-8"))["players"]
+    lookup = {}  # (league, normalized name) -> list of players with that name form
     for p in players:
-        for form in name_forms(p):
-            lookup[(p["league"], form)] = p
+        for league in competitions(p):
+            for form in name_forms(p):
+                lookup.setdefault((league, form), []).append(p)
     return players, lookup
+
+
+def _team_ok(player, team_name):
+    """'team_match' words (optional) make sure 'K. Clark' is Vechta's K. Clark and not another one."""
+    words = player.get("team_match")
+    return not words or any(w.lower() in team_name.lower() for w in words)
 
 
 def _game_dates():
@@ -76,7 +101,7 @@ def _line(league, box_path, box, side, player, game_date):
     won = box.get("final") and (team["score"] or 0) > (opp["score"] or 0)
     lost = box.get("final") and (team["score"] or 0) < (opp["score"] or 0)
     return {
-        "date": game_date, "league": league,
+        "date": game_date, "league": league, "league_name": LEAGUES.get(league, league),
         "team": team["name"], "team_logo": team.get("logo"),
         "opponent": opp["name"], "where": "vs" if side == 1 else "@",
         "result": "W" if won else "L" if lost else "",
@@ -94,11 +119,13 @@ def _line(league, box_path, box, side, player, game_date):
     }
 
 
-def season_start_date(today=None):
-    """KBL and B.League seasons run from about October to May; a season 'starts' on Sept 1."""
+def season_start_date(today=None, league=None):
+    """Most seasons run from about October to May, so a season 'starts' on Sept 1.
+    Mexico's LNBP (July to November) starts on July 1."""
     today = today or date.today()
-    year = today.year if today.month >= 9 else today.year - 1
-    return f"{year}-09-01"
+    month = SEASON_START_MONTH.get(league, 9)
+    year = today.year if today.month >= month else today.year - 1
+    return f"{year}-{month:02d}-01"
 
 
 def _seconds(clock):
@@ -219,9 +246,14 @@ def missed_games(player_name, team, games_of_team):
     return {"count": count, "team": team, "from": earliest, "to": latest} if count else None
 
 
-def update(quiet=False):
-    """Scan saved KBL and B.Premier box scores and update website/data/pinoys.json."""
-    players, lookup = load_players()
+def update(group="imports", quiet=False):
+    """Scan the saved box scores of the group's leagues and update its website data file."""
+    settings = GROUPS[group]
+    OUTPUT_FILE, label = settings["output"], settings["label"]
+    if not settings["players"].exists():
+        return []
+    players, lookup = load_players(settings["players"])
+    leagues = sorted({c for p in players for c in competitions(p)})
     dates = _game_dates()
 
     # Start from what we already have, so games stay listed after their box score files are cleaned up.
@@ -243,7 +275,7 @@ def update(quiet=False):
     team_logos = previous.get("team_logos", {})   # "kbl|LG Sakers" -> logo URL
 
     new_matches = []
-    for league in LEAGUES:
+    for league in leagues:
         for path in BOX_FOLDER.glob(f"{league}-*.json"):
             box = json.loads(path.read_text(encoding="utf-8"))
             game_date = box.get("date") or dates.get(path.name) or _date_from_save_time(path)
@@ -251,7 +283,8 @@ def update(quiet=False):
                 team_key = f'{league}|{team["name"]}'
                 listed = []
                 for p in team["players"]:
-                    who = lookup.get((league, _norm(p["name"])))
+                    who = next((w for w in lookup.get((league, _norm(p["name"])), [])
+                                if _team_ok(w, team["name"])), None)
                     if not who:
                         continue
                     listed.append(who["name"])
@@ -264,9 +297,9 @@ def update(quiet=False):
                 if team.get("logo"):
                     team_logos[team_key] = team["logo"]
 
-    # Keep every game of the current season (KBL and B.League seasons start in the fall).
-    season_start = season_start_date()
-    games = sorted((g for g in found.values() if g["date"] >= season_start),
+    # Keep every game of the current season (most seasons start in the fall, the LNBP's in July).
+    starts = {lg: season_start_date(league=lg) for lg in set(leagues) | {g["league"] for g in found.values()}}
+    games = sorted((g for g in found.values() if g["date"] >= starts[g["league"]]),
                    key=lambda g: (g["date"], g["player"]), reverse=True)
     for g in games:
         if g.get("box") and not (PROJECT / "website" / g["box"]).exists():
@@ -274,26 +307,33 @@ def update(quiet=False):
 
     # Drop team games from earlier seasons
     for key in list(team_games):
-        team_games[key] = {g: v for g, v in team_games[key].items() if v["date"] >= season_start}
+        start = starts.get(key.split("|")[0]) or season_start_date()
+        team_games[key] = {g: v for g, v in team_games[key].items() if v["date"] >= start}
 
     # Official whole-season averages where the league publishes them (B.Premier)
     try:
         official = official_bleague(players)
     except Exception as problem:  # bleague.jp not answering: keep the tracked numbers this run
         official = {}
-        print(f"  Pinoy Imports: couldn't get B.League season stats ({problem})")
+        print(f"  {label}: couldn't get B.League season stats ({problem})")
 
     roster = []
     for p in players:
         mine = [g for g in games if g["player"] == p["name"]]
-        # The team typed in pinoy_imports.json wins; otherwise the team from their latest game.
-        team = p.get("team") or (mine[0]["team"] if mine else "")
+        # Averages are for the main league; the game list shows every competition tracked.
+        main = [g for g in mine if g["league"] == p["league"]]
+        # The team typed in the player file wins; otherwise the team from their latest game.
+        team = p.get("team") or (main[0]["team"] if main else mine[0]["team"] if mine else "")
         team_key = f'{p["league"]}|{team}'
+        # Typed-in season numbers count only for the season they're from
+        base = official.get(p["name"]) or p.get("season_so_far")
+        if base and base.get("as_of") and base["as_of"] < starts.get(p["league"], season_start_date(league=p["league"])):
+            base = None
         roster.append({
             "name": p["name"], "league": p["league"], "league_name": LEAGUES.get(p["league"], p["league"]),
             "team": team, "team_logo": team_logos.get(team_key) or (mine[0]["team_logo"] if mine else None),
             "last": mine[0] if mine else None, "games": len([g for g in mine if not g["dnp"]]),
-            "averages": averages(mine, official.get(p["name"]) or p.get("season_so_far")),
+            "averages": averages(main, base),
             "missed": missed_games(p["name"], team, team_games.get(team_key, {})),
         })
 
@@ -304,13 +344,25 @@ def update(quiet=False):
     }, ensure_ascii=False, indent=1), encoding="utf-8")
 
     if not quiet:
-        print(f"  Pinoy Imports: {len(games)} game line(s) for {sum(1 for r in roster if r['last'])} of {len(players)} players"
+        print(f"  {label}: {len(games)} game line(s) for {sum(1 for r in roster if r['last'])} of {len(players)} players"
               f"; official season averages for {len(official)}")
         for match in new_matches:
             print(f"    new: {match}")
     return games
 
 
+def update_all(quiet=False):
+    """Update every group. A problem in one group doesn't stop the others."""
+    problems = []
+    for group in GROUPS:
+        try:
+            update(group, quiet)
+        except Exception as problem:
+            problems.append(f'{GROUPS[group]["label"]}: {problem}')
+    return problems
+
+
 if __name__ == "__main__":
-    update()
+    for problem in update_all():
+        print(f"  Problem: {problem}")
     sys.exit(0)

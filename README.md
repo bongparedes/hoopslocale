@@ -114,11 +114,31 @@ NCAA games stop updating, that's the first thing to check. All of this is in `nc
 - Box score files are kept two weeks like every league's; older games keep their stat line.
 - API-Sports isn't used for NCAA: it has NCAA scores but no player stats (checked Dec 2026).
 
-## Pinoy Imports (Filipino imports in the KBL and B.Premier)
+## NBA Pinoys and Pinoys in Europe & Mexico
+
+Two more player sections work the same way as Pinoy Asian Imports below (same code, `pinoys.py`):
+
+- **NBA Pinoys:** players in **`pinoy_nba.json`** (Jordan Clarkson, Jalen Green, Dylan Harper,
+  Ron Harper Jr., Jared McCain). Their lines come from the NBA box scores the job already saves.
+  `team` must be written like NBA.com does ("New York Knicks").
+- **Pinoys in Europe & Mexico:** players in **`pinoy_abroad.json`** (Boogie Ellis: ACB; Kamaka Hepa:
+  ABA League; Kihei Clark: BBL; Mikh McKinney: Mexico's LNBP). `league` is the main league (its
+  averages show on the card); `also` lists other competitions also tracked (Champions League,
+  FIBA Europe Cup, Croatian League); those games show with the competition's name.
+  The games come from API-Sports. The leagues are in `leagues.json` with `"tab": false` (followed
+  but not shown as Scores tabs) and `teams` (only those clubs' games). **A player on a new club
+  needs that club's name added to the league's `teams` in `leagues.json`**, or ask Claude.
+- **Season averages:** typed in as `season_so_far` on Dec 21, 2026, from NBA.com and the official
+  ACB, BBL, ABA League and LNBP sites; every game tracked after `as_of` is added on top. Numbers
+  from an earlier season are ignored automatically once a new season starts (Sept 1; July 1 for
+  the LNBP, whose season runs July to November).
+- On the page the four Pinoy sections sit under one **Pinoys** drop-down in the top menu.
+
+## Pinoy Asian Imports (Filipino imports in the KBL and B.Premier)
 
 Every score run also checks the KBL and B.Premier box scores for the players listed in
 **`pinoy_imports.json`** and saves their game-by-game lines to `website\data\pinoys.json`
-(kept for the whole season). The website's Pinoy Imports section shows each player's per-game
+(kept for the whole season). The website's Pinoy Asian Imports section shows each player's per-game
 averages, latest game and last few games, and opens the full box score on a tap.
 
 - **Averages cover the whole season:**
