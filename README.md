@@ -85,18 +85,30 @@ box score. It runs automatically after the 2 PM cards, or double-click **`run_sc
 - To pin a league exactly, find its ID with `run_scores.bat --find KBL` and put it in
   `"ids"` in **`leagues.json`**. Set `"show": false` there to hide a league.
 
-## NCAA (only schools with Filipino players)
+## NCAA and Pinoy College (Filipino-heritage players in US college basketball)
 
-The Scores section's NCAA tab (NCAA Division I men's, from API-Sports) shows only games of the
-schools in **`pinoy_college.json`**. That file lists the Filipino-heritage college players and
-their schools, so adding a player there also adds his school's games.
+**`pinoy_college.json`** lists the Filipino-heritage NCAA Division I players and their schools.
+It drives two things:
+
+- The Scores section's **NCAA** tab shows only games of those schools, with box scores.
+- The **Pinoy College** section shows each player's whole-season averages, latest game and last
+  few games (saved to `website/data/college.json`).
+
+Data comes from **NCAA.com**, through the free ncaa-api mirror (https://ncaa-api.henrygd.me,
+no key, no daily limit worth worrying about). It's an unofficial, community-run mirror, so if
+NCAA games stop updating, that's the first thing to check. All of this is in `ncaa.py`.
 
 - **Add a player:** copy a line in `pinoy_college.json` and change the name and school. Write the
-  school the way API-Sports does (e.g. "Penn State", "UNC Asheville", "Richmond Spiders").
-  If a school's games never show up, its name in the feed is different.
-- NCAA games cost no extra API-Sports requests: they come in the same daily games list.
-- API-Sports has **no player box scores for NCAA** (checked Dec 2026), so NCAA games show the
-  score only, and no requests are spent on box scores (`"box": false` in `leagues.json`).
+  school as NCAA.com does ("Penn St.", "UNC Asheville", "Richmond"; "Penn State" works too).
+  The name must match NCAA.com's box score; "Jr." or "II" can be left in or out. If NCAA.com
+  spells someone differently, add `"other_names": ["..."]`.
+- **Whole season, automatically:** NCAA.com can look back to any date, so every run checks the
+  season's dates it hasn't finished yet. Any change to the player list makes it check the whole
+  season again (takes a minute or two), so a new player's earlier games are filled in too.
+- NCAA.com only lists players who got on the court. A player who hasn't played (injured,
+  redshirting, or listed at the wrong school) shows "Not in the box score of ..." on his card.
+- Box score files are kept two weeks like every league's; older games keep their stat line.
+- API-Sports isn't used for NCAA: it has NCAA scores but no player stats (checked Dec 2026).
 
 ## Pinoy Imports (Filipino imports in the KBL and B.Premier)
 

@@ -1,20 +1,20 @@
 {
-  "_help": "Filipino-heritage players in US college basketball (NCAA Division I men's). The Scores section's NCAA tab shows only games of the schools listed here, so adding a player also adds his school. 'school' is the school as the API-Sports scores feed writes it, e.g. 'Penn State', 'UNC Asheville', 'Richmond Spiders'. If a school's games don't show up, its name in the feed is probably different: tell Claude, or check the NCAA tab's team names. To add a player, copy a line and change it. To remove one, delete the line. After editing, double-click run_scores.bat (or wait for the next automatic run).",
+  "_help": "Filipino-heritage players in US college basketball (NCAA Division I men's). The Scores section's NCAA tab shows only games of the schools listed here, so adding a player also adds his school. 'school' is the school as NCAA.com writes it, e.g. 'Penn St.', 'UNC Asheville', 'Richmond' ('Penn State' works too). 'name' must match NCAA.com's box score ('Jr.', 'II' and the like can be left in or out); if NCAA.com spells a player differently, add the other spelling in 'other_names', e.g. \"other_names\": [\"AJ Smith\"]. A new player's earlier games this season are filled in automatically on the next run. To add a player, copy a line and change it. To remove one, delete the line. After editing, double-click run_scores.bat (or wait for the next automatic run).",
   "players": [
-    {"name": "Aleksander Pachuki",  "school": "Bucknell"},
+    {"name": "Aleksander Pachucki", "school": "Bucknell"},
     {"name": "Lino Mark",           "school": "Rutgers"},
     {"name": "Jaland Lowe",         "school": "Georgetown"},
     {"name": "Vyctorious Miller",   "school": "Georgetown"},
     {"name": "JJ Mandaquit",        "school": "Arizona"},
     {"name": "Bryce Quinet",        "school": "Evansville"},
-    {"name": "Andy Gemao",          "school": "Penn State"},
+    {"name": "Andy Gemao",          "school": "Penn St."},
     {"name": "Terrence Hill Jr.",   "school": "Tennessee"},
     {"name": "Deuce Jones II",      "school": "UAB"},
     {"name": "Sage Tolentino",      "school": "UNC Asheville"},
-    {"name": "Aiden Argabright",    "school": "Richmond Spiders"},
+    {"name": "Aiden Argabright",    "school": "Richmond"},
     {"name": "James Sanderson",     "school": "Louisiana Tech"},
     {"name": "Thomas Batties",      "school": "Harvard"},
-    {"name": "Daniel Johnson",      "school": "Montana State"},
+    {"name": "Daniel Johnson",      "school": "Montana St."},
     {"name": "Uriah Tenette",       "school": "New Mexico"},
     {"name": "Connor Sevilla",      "school": "UC Davis"}
   ]

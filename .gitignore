@@ -16,6 +16,7 @@ netlify_preview_site*.json
 # (the live site reads these from https://bongparedes.github.io/hoopslocale/)
 website/data/scores.json
 website/data/pinoys.json
+website/data/college.json
 website/data/performances.json
 website/data/box/
 website/assets/cards/

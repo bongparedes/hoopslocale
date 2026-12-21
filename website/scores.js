@@ -88,6 +88,7 @@
     'NBA.com': 'https://www.nba.com',
     'EuroLeague': 'https://www.euroleaguebasketball.net',
     'API-Sports': 'https://api-sports.io',
+    'NCAA.com': 'https://www.ncaa.com',
   };
 
   function teamTable(t, box) {

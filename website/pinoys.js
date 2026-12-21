@@ -1,16 +1,18 @@
-// Pinoy Imports section: Filipino Asian-quota imports in the KBL and B.Premier.
-// Reads data/pinoys.json, which fetch_scores.py (pinoys.py) updates after every score run.
-(async () => {
-  const section = document.getElementById('pinoys');
-  const tabs = document.getElementById('pinoy-tabs');
-  const grid = document.getElementById('pinoy-grid');
+// Player sections, both updated after every score run by fetch_scores.py:
+//   Pinoy Imports: Filipino Asian-quota imports in the KBL and B.Premier (data/pinoys.json, from pinoys.py)
+//   Pinoy College: Filipino-heritage players in NCAA Division I (data/college.json, from ncaa.py)
+async function playerSection(sectionId, file) {
+  const section = document.getElementById(sectionId);
+  if (!section) return;
+  const tabs = section.querySelector('.pinoy-tabs');
+  const grid = section.querySelector('.pinoy-grid');
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const day = iso => new Date(iso + 'T00:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
   const shot = (m, a) => a == null ? '' : `${m}-${a}`;
 
   let data;
   try {
-    const res = await fetch(HL.data('data/pinoys.json'), { cache: 'no-cache' });
+    const res = await fetch(HL.data(file), { cache: 'no-cache' });
     if (!res.ok) throw new Error(res.status);
     data = await res.json();
   } catch {
@@ -120,6 +122,10 @@
     const b = e.target.closest('[data-box]');
     if (b && window.openBoxScore) window.openBoxScore(b.dataset.box);
   });
+  if (leagues.length < 2) tabs.style.display = 'none'; // one league: no need for tabs
   show(leagues[0][0]);
   section.hidden = false;
-})();
+}
+
+playerSection('pinoys', 'data/pinoys.json');
+playerSection('college', 'data/college.json');

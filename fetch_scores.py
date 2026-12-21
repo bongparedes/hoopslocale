@@ -29,6 +29,7 @@ from pathlib import Path
 import requests
 
 import boxscores
+import ncaa
 import pinoys
 
 PROJECT = Path(__file__).parent
@@ -87,17 +88,7 @@ def load_key():
 
 
 def load_leagues():
-    leagues = [lg for lg in json.loads(LEAGUES_FILE.read_text(encoding="utf-8"))["leagues"] if lg.get("show", True)]
-    for lg in leagues:
-        # e.g. NCAA: only the schools of the players in pinoy_college.json
-        if lg.get("teams_from"):
-            players = json.loads((PROJECT / lg["teams_from"]).read_text(encoding="utf-8"))["players"]
-            lg["_teams"] = {_team_key(p["school"]) for p in players if p.get("school")}
-    return leagues
-
-
-def _team_key(name):
-    return " ".join(name.lower().replace(".", "").split())
+    return [lg for lg in json.loads(LEAGUES_FILE.read_text(encoding="utf-8"))["leagues"] if lg.get("show", True)]
 
 
 def ask_apisports(key, endpoint, params):
@@ -217,6 +208,28 @@ def nba_games_live(days):
     return [g for g in games.values() if g["date"] in {d.isoformat() for d in days}]
 
 
+# ---- NCAA (NCAA.com, only the schools in pinoy_college.json) ---------------
+def ncaa_games(days):
+    """Games of our schools that fall on the given Manila dates. NCAA.com uses US dates,
+    which are a day behind Manila's, so the US day before each Manila day is checked too."""
+    schools = ncaa.school_keys()
+    found, seen = [], set()
+    for us_day in sorted({d - timedelta(days=1) for d in days} | set(days)):
+        for g in ncaa.scoreboard(us_day):
+            tip = ncaa.tip_time(g)
+            if g["gameID"] in seen or not tip or tip.date() not in days or not ncaa.is_ours(g, schools):
+                continue
+            seen.add(g["gameID"])
+            status, text = ncaa.status(g, tip)
+
+            def fetch(g=g):
+                return ncaa.box(g["gameID"], g)
+
+            found.append(make_game("ncaa", g["gameID"], tip, status, text, "",
+                                   ncaa.team_info(g, "home"), ncaa.team_info(g, "away"), fetch=fetch))
+    return found
+
+
 # ---- EuroLeague ----------------------------------------------------------
 def euroleague_games(league, days):
     """Games from EuroLeague's own feed that fall on the given Manila dates."""
@@ -293,9 +306,6 @@ def apisports_games(key, apisports_leagues, days):
             for league in apisports_leagues:
                 if not league_matches(league, g["league"], g.get("country")):
                     continue
-                if "_teams" in league and not ({_team_key(g["teams"][s]["name"]) for s in ("home", "away")}
-                                               & league["_teams"]):
-                    continue
                 status, text = apisports_status(g)
                 tip = datetime.fromtimestamp(g["timestamp"], MANILA)
                 round_name = fiba_label(g["league"], tip) if league["key"] == "fiba" else (g.get("stage") or "")
@@ -309,7 +319,7 @@ def apisports_games(key, apisports_leagues, days):
                     return boxscores.apisports_box(rows, g, final, text)
 
                 game = make_game(league["key"], g["id"], tip, status, text, round_name,
-                                 team("home"), team("away"), fetch=fetch if league.get("box", True) else None)
+                                 team("home"), team("away"), fetch=fetch)
                 game["_apisports"] = True
                 found[league["key"]].append(game)
                 break
@@ -416,6 +426,8 @@ def main():
                 results[league["key"]] = nba_games_live(days) if live else nba_games(days)
             elif league["source"] == "euroleague":
                 results[league["key"]] = euroleague_games(league, days)
+            elif league["source"] == "ncaa":
+                results[league["key"]] = ncaa_games(days)
         except RuntimeError as problem:
             problems.append(f'{league["name"]}: {problem}')
 
@@ -461,6 +473,12 @@ def main():
         pinoys.update()
     except Exception as problem:
         problems.append(f"Pinoy Imports: {problem}")
+
+    # Pinoy College section: Filipino-heritage players in the NCAA (fills in the season by itself)
+    try:
+        ncaa.update()
+    except Exception as problem:
+        problems.append(f"Pinoy College: {problem}")
 
     for problem in problems:
         print(f"  Problem: {problem}")

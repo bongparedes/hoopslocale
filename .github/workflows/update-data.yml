@@ -70,7 +70,7 @@ jobs:
           sudo apt-get install -y -qq fonts-dejavu-core > /dev/null
           pip install --quiet -r requirements.txt
 
-      - name: Update scores, box scores and Pinoy Imports
+      - name: Update scores, box scores, Pinoy Imports and Pinoy College
         run: python fetch_scores.py
 
       - name: Make last night's NBA cards (from the NBA box scores just saved)
@@ -80,7 +80,7 @@ jobs:
       - name: Publish to GitHub Pages
         run: |
           mkdir -p published/data published/assets
-          for f in scores.json pinoys.json performances.json; do
+          for f in scores.json pinoys.json college.json performances.json; do
             [ -f "website/data/$f" ] && cp "website/data/$f" published/data/
           done
           rm -rf published/data/box published/assets/cards
