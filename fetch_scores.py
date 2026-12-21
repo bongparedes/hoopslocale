@@ -87,7 +87,17 @@ def load_key():
 
 
 def load_leagues():
-    return [lg for lg in json.loads(LEAGUES_FILE.read_text(encoding="utf-8"))["leagues"] if lg.get("show", True)]
+    leagues = [lg for lg in json.loads(LEAGUES_FILE.read_text(encoding="utf-8"))["leagues"] if lg.get("show", True)]
+    for lg in leagues:
+        # e.g. NCAA: only the schools of the players in pinoy_college.json
+        if lg.get("teams_from"):
+            players = json.loads((PROJECT / lg["teams_from"]).read_text(encoding="utf-8"))["players"]
+            lg["_teams"] = {_team_key(p["school"]) for p in players if p.get("school")}
+    return leagues
+
+
+def _team_key(name):
+    return " ".join(name.lower().replace(".", "").split())
 
 
 def ask_apisports(key, endpoint, params):
@@ -283,6 +293,9 @@ def apisports_games(key, apisports_leagues, days):
             for league in apisports_leagues:
                 if not league_matches(league, g["league"], g.get("country")):
                     continue
+                if "_teams" in league and not ({_team_key(g["teams"][s]["name"]) for s in ("home", "away")}
+                                               & league["_teams"]):
+                    continue
                 status, text = apisports_status(g)
                 tip = datetime.fromtimestamp(g["timestamp"], MANILA)
                 round_name = fiba_label(g["league"], tip) if league["key"] == "fiba" else (g.get("stage") or "")
@@ -296,7 +309,7 @@ def apisports_games(key, apisports_leagues, days):
                     return boxscores.apisports_box(rows, g, final, text)
 
                 game = make_game(league["key"], g["id"], tip, status, text, round_name,
-                                 team("home"), team("away"), fetch=fetch)
+                                 team("home"), team("away"), fetch=fetch if league.get("box", True) else None)
                 game["_apisports"] = True
                 found[league["key"]].append(game)
                 break

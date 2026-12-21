@@ -7,6 +7,7 @@
     {"key": "uaap", "name": "UAAP", "source": "api-sports", "ids": [], "country": "Philippines", "match": ["UAAP"], "_note": "API-Sports does not carry UAAP (checked Nov 2026), so this is hidden.", "show": false},
     {"key": "bleague", "name": "B.Premier", "source": "api-sports", "ids": [56], "_ids": "API-Sports calls it 'B League'; since 2026-27 it is the top division, B.Premier. B.One is not in API-Sports (checked Nov 2026).", "show": true},
     {"key": "kbl", "name": "KBL", "source": "api-sports", "ids": [91], "show": true},
+    {"key": "ncaa", "name": "NCAA", "source": "api-sports", "ids": [116], "teams_from": "pinoy_college.json", "box": false, "_note": "NCAA Division I men's. Only games of the schools in pinoy_college.json are shown. API-Sports has no NCAA player box scores (checked Dec 2026), so 'box' is false: no requests are spent on them.", "show": true},
     {"key": "fiba", "name": "FIBA", "source": "api-sports", "ids": [281, 301], "_ids": "World Cup (includes all regional World Cup qualifiers), Asia Cup (includes Asia Cup qualifiers)", "show": true}
   ]
 }

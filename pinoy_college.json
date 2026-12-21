@@ -1,0 +1,21 @@
+{
+  "_help": "Filipino-heritage players in US college basketball (NCAA Division I men's). The Scores section's NCAA tab shows only games of the schools listed here, so adding a player also adds his school. 'school' is the school as the API-Sports scores feed writes it, e.g. 'Penn State', 'UNC Asheville', 'Richmond Spiders'. If a school's games don't show up, its name in the feed is probably different: tell Claude, or check the NCAA tab's team names. To add a player, copy a line and change it. To remove one, delete the line. After editing, double-click run_scores.bat (or wait for the next automatic run).",
+  "players": [
+    {"name": "Aleksander Pachuki",  "school": "Bucknell"},
+    {"name": "Lino Mark",           "school": "Rutgers"},
+    {"name": "Jaland Lowe",         "school": "Georgetown"},
+    {"name": "Vyctorious Miller",   "school": "Georgetown"},
+    {"name": "JJ Mandaquit",        "school": "Arizona"},
+    {"name": "Bryce Quinet",        "school": "Evansville"},
+    {"name": "Andy Gemao",          "school": "Penn State"},
+    {"name": "Terrence Hill Jr.",   "school": "Tennessee"},
+    {"name": "Deuce Jones II",      "school": "UAB"},
+    {"name": "Sage Tolentino",      "school": "UNC Asheville"},
+    {"name": "Aiden Argabright",    "school": "Richmond Spiders"},
+    {"name": "James Sanderson",     "school": "Louisiana Tech"},
+    {"name": "Thomas Batties",      "school": "Harvard"},
+    {"name": "Daniel Johnson",      "school": "Montana State"},
+    {"name": "Uriah Tenette",       "school": "New Mexico"},
+    {"name": "Connor Sevilla",      "school": "UC Davis"}
+  ]
+}

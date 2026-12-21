@@ -85,6 +85,19 @@ box score. It runs automatically after the 2 PM cards, or double-click **`run_sc
 - To pin a league exactly, find its ID with `run_scores.bat --find KBL` and put it in
   `"ids"` in **`leagues.json`**. Set `"show": false` there to hide a league.
 
+## NCAA (only schools with Filipino players)
+
+The Scores section's NCAA tab (NCAA Division I men's, from API-Sports) shows only games of the
+schools in **`pinoy_college.json`**. That file lists the Filipino-heritage college players and
+their schools, so adding a player there also adds his school's games.
+
+- **Add a player:** copy a line in `pinoy_college.json` and change the name and school. Write the
+  school the way API-Sports does (e.g. "Penn State", "UNC Asheville", "Richmond Spiders").
+  If a school's games never show up, its name in the feed is different.
+- NCAA games cost no extra API-Sports requests: they come in the same daily games list.
+- API-Sports has **no player box scores for NCAA** (checked Dec 2026), so NCAA games show the
+  score only, and no requests are spent on box scores (`"box": false` in `leagues.json`).
+
 ## Pinoy Imports (Filipino imports in the KBL and B.Premier)
 
 Every score run also checks the KBL and B.Premier box scores for the players listed in
