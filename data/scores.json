@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:29+08:00",
+ "updated": "2026-12-21T15:38+08:00",
  "days": [
   "2026-12-18",
   "2026-12-19",
@@ -637,6 +637,30 @@
      "box": "data/box/nba-0022600406.json"
     },
     {
+     "id": "0022600407",
+     "league": "nba",
+     "date": "2026-12-21",
+     "time": "9:00 AM",
+     "tip": "2026-12-21T09:00+08:00",
+     "status": "final",
+     "status_text": "Final",
+     "round": "",
+     "home": {
+      "name": "Boston Celtics",
+      "code": "BOS",
+      "logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg",
+      "score": 118
+     },
+     "away": {
+      "name": "Detroit Pistons",
+      "code": "DET",
+      "logo": "https://cdn.nba.com/logos/nba/1610612765/global/L/logo.svg",
+      "score": 115
+     },
+     "us_date": "2026-12-20",
+     "box": "data/box/nba-0022600407.json"
+    },
+    {
      "id": "0022600408",
      "league": "nba",
      "date": "2026-12-21",
@@ -661,49 +685,25 @@
      "box": "data/box/nba-0022600408.json"
     },
     {
-     "id": "0022600407",
-     "league": "nba",
-     "date": "2026-12-21",
-     "time": "9:00 AM",
-     "tip": "2026-12-21T09:00+08:00",
-     "status": "live",
-     "status_text": "Q4 :05.2",
-     "round": "",
-     "home": {
-      "name": "Boston Celtics",
-      "code": "BOS",
-      "logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg",
-      "score": 116
-     },
-     "away": {
-      "name": "Detroit Pistons",
-      "code": "DET",
-      "logo": "https://cdn.nba.com/logos/nba/1610612765/global/L/logo.svg",
-      "score": 114
-     },
-     "us_date": "2026-12-20",
-     "box": "data/box/nba-0022600407.json"
-    },
-    {
      "id": "0022600409",
      "league": "nba",
      "date": "2026-12-21",
      "time": "11:00 AM",
      "tip": "2026-12-21T11:00+08:00",
-     "status": "live",
-     "status_text": "Q1 4:41",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "LA Clippers",
       "code": "LAC",
       "logo": "https://cdn.nba.com/logos/nba/1610612746/global/L/logo.svg",
-      "score": 24
+      "score": 124
      },
      "away": {
       "name": "Indiana Pacers",
       "code": "IND",
       "logo": "https://cdn.nba.com/logos/nba/1610612754/global/L/logo.svg",
-      "score": 23
+      "score": 132
      },
      "us_date": "2026-12-20",
      "box": "data/box/nba-0022600409.json"
@@ -1341,7 +1341,7 @@
   },
   {
    "key": "ncaa",
-   "name": "NCAA",
+   "name": "US NCAA",
    "games": [
     {
      "id": "6652427",
@@ -1384,6 +1384,27 @@
       "score": 58
      },
      "box": "data/box/ncaa-6650156.json"
+    },
+    {
+     "id": "6676299",
+     "league": "ncaa",
+     "date": "2026-12-19",
+     "time": "4:30 AM",
+     "tip": "2026-12-19T04:30+08:00",
+     "status": "final",
+     "status_text": "Final",
+     "round": "",
+     "home": {
+      "name": "Saint Anselm",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/st-anselm.svg",
+      "score": 72
+     },
+     "away": {
+      "name": "Jefferson",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/philadelphia-u.svg",
+      "score": 97
+     },
+     "box": "data/box/ncaa-6676299.json"
     },
     {
      "id": "6649674",
@@ -1512,6 +1533,27 @@
      "box": "data/box/ncaa-6654366.json"
     },
     {
+     "id": "6674355",
+     "league": "ncaa",
+     "date": "2026-12-20",
+     "time": "5:00 AM",
+     "tip": "2026-12-20T05:00+08:00",
+     "status": "final",
+     "status_text": "Final",
+     "round": "",
+     "home": {
+      "name": "Stockton",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/richard-stockton.svg",
+      "score": 65
+     },
+     "away": {
+      "name": "Penn St. Harrisburg",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/penn-st-harrisburg.svg",
+      "score": 75
+     },
+     "box": "data/box/ncaa-6674355.json"
+    },
+    {
      "id": "6655043",
      "league": "ncaa",
      "date": "2026-12-20",
@@ -1636,6 +1678,26 @@
       "score": 55
      },
      "box": "data/box/ncaa-6650865.json"
+    },
+    {
+     "id": "6669095",
+     "league": "ncaa",
+     "date": "2026-12-22",
+     "time": "3:00 AM",
+     "tip": "2026-12-22T03:00+08:00",
+     "status": "scheduled",
+     "status_text": "3:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Hood",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/hood.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Stockton",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/richard-stockton.svg",
+      "score": null
+     }
     },
     {
      "id": "6652428",

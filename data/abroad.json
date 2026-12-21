@@ -1,0 +1,292 @@
+{
+ "updated": "2026-12-21T15:38+08:00",
+ "players": [
+  {
+   "name": "Boogie Ellis",
+   "league": "acb",
+   "league_name": "ACB",
+   "team": "Joventut Badalona",
+   "team_logo": "https://media.api-sports.io/basketball/teams/2334.png",
+   "last": null,
+   "games": 0,
+   "averages": {
+    "gp": 8,
+    "tracked_gp": 0,
+    "since": null,
+    "min": 14.6,
+    "pts": 8.3,
+    "reb": 1.3,
+    "ast": 0.9,
+    "fg_pct": 48.9,
+    "tp_pct": 28.6,
+    "ft_pct": 87.5,
+    "base": {
+     "as_of": "2026-12-21",
+     "source": "ACB",
+     "gp": 8,
+     "official": false
+    }
+   },
+   "missed": {
+    "count": 1,
+    "team": "Joventut Badalona",
+    "from": "2026-12-20",
+    "to": "2026-12-20"
+   }
+  },
+  {
+   "name": "Kamaka Hepa",
+   "league": "aba",
+   "league_name": "ABA League",
+   "team": "Cibona",
+   "team_logo": "https://media.api-sports.io/basketball/teams/410.png",
+   "last": {
+    "player": "Kamaka Hepa",
+    "date": "2026-12-21",
+    "league": "hrv",
+    "league_name": "Croatian League",
+    "team": "Cibona",
+    "team_logo": "https://media.api-sports.io/basketball/teams/410.png",
+    "opponent": "Alkar",
+    "where": "vs",
+    "result": "W",
+    "score": "71–70",
+    "final": true,
+    "status_text": "Final",
+    "dnp": false,
+    "min": "20:09",
+    "pts": 6,
+    "reb": 4,
+    "ast": 1,
+    "stl": null,
+    "blk": null,
+    "fgm": 2,
+    "fga": 7,
+    "tpm": 1,
+    "tpa": 2,
+    "ftm": 1,
+    "fta": 2,
+    "game": "hrv-514089.json",
+    "box": "data/box/hrv-514089.json",
+    "feed_name": "K. Hepa"
+   },
+   "games": 1,
+   "averages": {
+    "gp": 11,
+    "tracked_gp": 0,
+    "since": null,
+    "min": 20.0,
+    "pts": 6.4,
+    "reb": 3.9,
+    "ast": 0.5,
+    "fg_pct": 50.0,
+    "tp_pct": 36.0,
+    "ft_pct": 78.9,
+    "base": {
+     "as_of": "2026-12-21",
+     "source": "ABA League",
+     "gp": 11,
+     "official": false
+    }
+   },
+   "missed": null
+  },
+  {
+   "name": "Kihei Clark",
+   "league": "bbl",
+   "league_name": "BBL",
+   "team": "Vechta",
+   "team_logo": "https://media.api-sports.io/basketball/teams/534.png",
+   "last": {
+    "player": "Kihei Clark",
+    "date": "2026-12-20",
+    "league": "bbl",
+    "league_name": "BBL",
+    "team": "Vechta",
+    "team_logo": "https://media.api-sports.io/basketball/teams/534.png",
+    "opponent": "Alba Berlin",
+    "where": "@",
+    "result": "L",
+    "score": "88–102",
+    "final": true,
+    "status_text": "Final",
+    "dnp": false,
+    "min": "16:31",
+    "pts": 0,
+    "reb": 0,
+    "ast": 5,
+    "stl": null,
+    "blk": null,
+    "fgm": 0,
+    "fga": 3,
+    "tpm": 0,
+    "tpa": 1,
+    "ftm": 0,
+    "fta": 0,
+    "game": "bbl-509385.json",
+    "box": "data/box/bbl-509385.json",
+    "feed_name": "K. Clark"
+   },
+   "games": 1,
+   "averages": {
+    "gp": 6,
+    "tracked_gp": 0,
+    "since": null,
+    "min": 13.6,
+    "pts": 3.5,
+    "reb": 0.3,
+    "ast": 3.2,
+    "fg_pct": 28.6,
+    "tp_pct": 33.3,
+    "ft_pct": 70.0,
+    "base": {
+     "as_of": "2026-12-21",
+     "source": "BBL",
+     "gp": 6,
+     "official": false
+    }
+   },
+   "missed": null
+  },
+  {
+   "name": "Mikh McKinney",
+   "league": "lnbp",
+   "league_name": "LNBP",
+   "team": "Dorados de Chihuahua",
+   "team_logo": null,
+   "last": null,
+   "games": 0,
+   "averages": {
+    "gp": 30,
+    "tracked_gp": 0,
+    "since": null,
+    "min": 24.4,
+    "pts": 11.6,
+    "reb": 2.1,
+    "ast": 3.3,
+    "fg_pct": 45.9,
+    "tp_pct": 39.4,
+    "ft_pct": 82.1,
+    "base": {
+     "as_of": "2026-10-24",
+     "source": "LNBP",
+     "gp": 30,
+     "official": false
+    }
+   },
+   "missed": null
+  }
+ ],
+ "games": [
+  {
+   "player": "Kamaka Hepa",
+   "date": "2026-12-21",
+   "league": "hrv",
+   "league_name": "Croatian League",
+   "team": "Cibona",
+   "team_logo": "https://media.api-sports.io/basketball/teams/410.png",
+   "opponent": "Alkar",
+   "where": "vs",
+   "result": "W",
+   "score": "71–70",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "20:09",
+   "pts": 6,
+   "reb": 4,
+   "ast": 1,
+   "stl": null,
+   "blk": null,
+   "fgm": 2,
+   "fga": 7,
+   "tpm": 1,
+   "tpa": 2,
+   "ftm": 1,
+   "fta": 2,
+   "game": "hrv-514089.json",
+   "box": "data/box/hrv-514089.json",
+   "feed_name": "K. Hepa"
+  },
+  {
+   "player": "Kihei Clark",
+   "date": "2026-12-20",
+   "league": "bbl",
+   "league_name": "BBL",
+   "team": "Vechta",
+   "team_logo": "https://media.api-sports.io/basketball/teams/534.png",
+   "opponent": "Alba Berlin",
+   "where": "@",
+   "result": "L",
+   "score": "88–102",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "16:31",
+   "pts": 0,
+   "reb": 0,
+   "ast": 5,
+   "stl": null,
+   "blk": null,
+   "fgm": 0,
+   "fga": 3,
+   "tpm": 0,
+   "tpa": 1,
+   "ftm": 0,
+   "fta": 0,
+   "game": "bbl-509385.json",
+   "box": "data/box/bbl-509385.json",
+   "feed_name": "K. Clark"
+  }
+ ],
+ "team_games": {
+  "acb|Joventut Badalona": {
+   "acb-513099.json": {
+    "date": "2026-12-20",
+    "listed": []
+   }
+  },
+  "acb|Unicaja": {
+   "acb-513099.json": {
+    "date": "2026-12-20",
+    "listed": []
+   }
+  },
+  "bbl|Vechta": {
+   "bbl-509385.json": {
+    "date": "2026-12-20",
+    "listed": [
+     "Kihei Clark"
+    ]
+   }
+  },
+  "bbl|Alba Berlin": {
+   "bbl-509385.json": {
+    "date": "2026-12-20",
+    "listed": []
+   }
+  },
+  "hrv|Alkar": {
+   "hrv-514089.json": {
+    "date": "2026-12-21",
+    "listed": []
+   }
+  },
+  "hrv|Cibona": {
+   "hrv-514089.json": {
+    "date": "2026-12-21",
+    "listed": [
+     "Kamaka Hepa"
+    ]
+   }
+  }
+ },
+ "team_logos": {
+  "acb|Joventut Badalona": "https://media.api-sports.io/basketball/teams/2334.png",
+  "acb|Unicaja": "https://media.api-sports.io/basketball/teams/2340.png",
+  "bbl|Vechta": "https://media.api-sports.io/basketball/teams/534.png",
+  "bbl|Alba Berlin": "https://media.api-sports.io/basketball/teams/519.png",
+  "hrv|Alkar": "https://media.api-sports.io/basketball/teams/409.png",
+  "hrv|Cibona": "https://media.api-sports.io/basketball/teams/410.png"
+ }
+}
