@@ -28,8 +28,9 @@ and the cards are replaced with the updated top 3.
 - **Run the data job now:** GitHub → Actions → "Update scores and cards" → Run workflow.
 - **Netlify credits:** every change to `main` (a published post, or a code change) rebuilds the
   site and uses 15 of the 300 free monthly credits. The data job never touches Netlify.
-  Saving a post as a **draft** (and uploading new photos) skips the rebuild and costs nothing;
-  see `netlify-ignore.sh`.
+  Saving a post as a **draft** (and uploading new photos) skips the rebuild and costs nothing,
+  and so do changes to the data scripts and their lists (`fetch_scores.py`, `ncaa.py`,
+  `pinoy_college.json`, `leagues.json` and the like), which only GitHub uses; see `netlify-ignore.sh`.
 - On GitHub, stats.nba.com is blocked, so the job uses NBA.com's live data (`HL_NBA_SOURCE=live`):
   NBA cards are worked out from the saved box scores. On this PC the usual stats source is used.
 - The API-Sports key is a GitHub secret called `APISPORTS_KEY` (Settings → Secrets → Actions).
@@ -87,7 +88,7 @@ box score. It runs automatically after the 2 PM cards, or double-click **`run_sc
 
 ## NCAA and Pinoy College (Filipino-heritage players in US college basketball)
 
-**`pinoy_college.json`** lists the Filipino-heritage NCAA Division I players and their schools.
+**`pinoy_college.json`** lists the Filipino-heritage NCAA players (Divisions I, II and III) and their schools.
 It drives two things:
 
 - The Scores section's **NCAA** tab shows only games of those schools, with box scores.
@@ -98,13 +99,16 @@ Data comes from **NCAA.com**, through the free ncaa-api mirror (https://ncaa-api
 no key, no daily limit worth worrying about). It's an unofficial, community-run mirror, so if
 NCAA games stop updating, that's the first thing to check. All of this is in `ncaa.py`.
 
-- **Add a player:** copy a line in `pinoy_college.json` and change the name and school. Write the
+- **Add a player:** copy a line in `pinoy_college.json` and change the name and school (and
+  `"division": "d2"` or `"d3"` for Division II or III; leave it out for Division I). Write the
   school as NCAA.com does ("Penn St.", "UNC Asheville", "Richmond"; "Penn State" works too).
   The name must match NCAA.com's box score; "Jr." or "II" can be left in or out. If NCAA.com
   spells someone differently, add `"other_names": ["..."]`.
 - **Whole season, automatically:** NCAA.com can look back to any date, so every run checks the
-  season's dates it hasn't finished yet. Any change to the player list makes it check the whole
-  season again (takes a minute or two), so a new player's earlier games are filled in too.
+  season's dates it hasn't finished yet. Adding or renaming a player makes it check the whole
+  season again (spread over a run or two), so a new player's earlier games are filled in too.
+  Only the new player's school's box scores are downloaded again.
+- Junior colleges (JUCO, e.g. Riverside City College) aren't on NCAA.com, so they can't be added.
 - NCAA.com only lists players who got on the court. A player who hasn't played (injured,
   redshirting, or listed at the wrong school) shows "Not in the box score of ..." on his card.
 - Box score files are kept two weeks like every league's; older games keep their stat line.

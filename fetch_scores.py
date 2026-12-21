@@ -214,8 +214,9 @@ def ncaa_games(days):
     which are a day behind Manila's, so the US day before each Manila day is checked too."""
     schools = ncaa.school_keys()
     found, seen = [], set()
-    for us_day in sorted({d - timedelta(days=1) for d in days} | set(days)):
-        for g in ncaa.scoreboard(us_day):
+    us_days = sorted({d - timedelta(days=1) for d in days} | set(days))
+    for us_day, div in ((d, v) for d in us_days for v in ncaa.divisions()):
+        for g in ncaa.scoreboard(us_day, div):
             tip = ncaa.tip_time(g)
             if g["gameID"] in seen or not tip or tip.date() not in days or not ncaa.is_ours(g, schools):
                 continue

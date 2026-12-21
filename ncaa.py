@@ -1,5 +1,5 @@
 """
-NCAA Division I men's basketball, for two parts of the website:
+NCAA men's basketball (Divisions I, II and III), for two parts of the website:
 
   - the Scores section's NCAA tab: only games of the schools in pinoy_college.json
   - the Pinoy College section: the Filipino-heritage players in pinoy_college.json, game by game,
@@ -35,12 +35,12 @@ MANILA = timezone(timedelta(hours=8))
 API = "https://ncaa-api.henrygd.me"
 LOGO = "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/{seo}.svg"
 LEAGUE_KEY = "ncaa"
-LEAGUE_NAME = "NCAA D1"
-# The mirror allows 5 requests a second; stay well under it.
-PAUSE_SECONDS = 0.35
-# Most past dates (US dates) the Pinoy College section checks in one run. The first run fills the
-# season so far; after that it's only the last day or two.
-BACKFILL_DATES_PER_RUN = 75
+DIVISIONS = ("d1", "d2", "d3")  # a player's "division" in pinoy_college.json; d1 if left out
+# The mirror is a free community service: go easy on it (about one request a second).
+PAUSE_SECONDS = 1.0
+# Most past dates (US dates) the Pinoy College section checks in one run. Filling a whole season
+# takes a few runs; after that it's only the last day or two.
+BACKFILL_DATES_PER_RUN = 30
 BOX_KEEP_DAYS = 14  # same as fetch_scores.py: older box score files are deleted, stat lines stay
 SUFFIXES = {"jr", "sr", "ii", "iii", "iv"}
 
@@ -89,6 +89,18 @@ def school_keys(players=None):
     return {school_key(p["school"]) for p in (players or load_players()) if p.get("school")}
 
 
+def division(player):
+    """'d2', 'D2', '2', 'II', 'Division 2' -> 'd2'. Left out -> 'd1'."""
+    text = str(player.get("division") or "1").lower().replace("division", "").replace(" ", "").lstrip("d")
+    return {"1": "d1", "i": "d1", "2": "d2", "ii": "d2", "3": "d3", "iii": "d3"}.get(text, "d1")
+
+
+def divisions(players=None):
+    """The divisions that have at least one of our players (each costs one scoreboard request a day)."""
+    found = {division(p) for p in (players or load_players())}
+    return [d for d in DIVISIONS if d in found]
+
+
 def is_ours(game, schools):
     """Is one of our schools playing in this scoreboard game?"""
     for side in ("home", "away"):
@@ -99,9 +111,9 @@ def is_ours(game, schools):
 
 
 # ---- Scoreboard ---------------------------------------------------------------
-def scoreboard(us_date):
-    """All Division I games on one US date (NCAA.com's own dates)."""
-    data = _get(f"/scoreboard/basketball-men/d1/{us_date:%Y/%m/%d}/all-conf")
+def scoreboard(us_date, div="d1"):
+    """All games of one division on one US date (NCAA.com's own dates)."""
+    data = _get(f"/scoreboard/basketball-men/{div}/{us_date:%Y/%m/%d}/all-conf")
     return [item["game"] for item in (data or {}).get("games", [])]
 
 
@@ -221,10 +233,17 @@ def update(quiet=False):
     team_games = previous.get("team_games", {})
     team_logos = previous.get("team_logos", {})
     checked = set(previous.get("checked_dates", []))
-    # A new or changed player means their earlier games were never looked for: check every date again.
-    player_list = sorted(f'{school_key(p["school"])}|{name_key(n)}' for p in players for n in [p["name"]] + p.get("other_names", []))
-    if previous.get("player_list") != player_list:
-        checked = set()
+    # A new or changed player means their earlier games were never looked for: check every date again,
+    # but only download box scores again for the schools of those players.
+    def keys(p):
+        return [f'{division(p)}|{school_key(p["school"])}|{name_key(n)}' for n in [p["name"]] + p.get("other_names", [])]
+    player_list = sorted(k for p in players for k in keys(p))
+    before = set(previous.get("player_list", []))  # the list whose whole season has been read
+    new_schools = {school_key(p["school"]) for p in players if not set(keys(p)) <= before}
+    # Finished games already read (older college.json files didn't keep this list: use the team games)
+    seen_games = set(previous.get("seen_games") or [g for games in team_games.values() for g in games])
+    if new_schools and previous.get("refilling") != player_list:
+        checked = set()  # start reading the season again (it may take a few runs)
 
     new_matches = []
 
@@ -256,13 +275,13 @@ def update(quiet=False):
     us_today = datetime.now(timezone(timedelta(hours=-5))).date()  # US Eastern, roughly
     keep_from = (datetime.now(MANILA).date() - timedelta(days=BOX_KEEP_DAYS)).isoformat()
     day, done_now, problems = season_start(), 0, []
-    while day < us_today and done_now < BACKFILL_DATES_PER_RUN:
+    while day < us_today and done_now < BACKFILL_DATES_PER_RUN and not problems:
         if day.isoformat() in checked:
             day += timedelta(days=1)
             continue
         try:
             all_final = True
-            for g in scoreboard(day):
+            for g in (g for div in divisions(players) for g in scoreboard(day, div)):
                 if not is_ours(g, schools):
                     continue
                 tip = tip_time(g)
@@ -274,6 +293,9 @@ def update(quiet=False):
                     continue
                 game_id = g["gameID"]
                 game_date = (tip.date() if tip else day).isoformat()
+                ours = {school_key(g[side]["names"].get(k, "")) for side in ("home", "away") for k in ("seo", "short")}
+                if f"{LEAGUE_KEY}-{game_id}.json" in seen_games and not (ours & new_schools):
+                    continue  # already read, and no new player there
                 path = _box_file(game_id)
                 if path.exists():
                     box_data = json.loads(path.read_text(encoding="utf-8"))
@@ -292,13 +314,15 @@ def update(quiet=False):
                         BOX_FOLDER.mkdir(parents=True, exist_ok=True)
                         path.write_text(json.dumps(box_data, ensure_ascii=False), encoding="utf-8")
                 take(box_data, game_id, game_date, path.exists())
+                seen_games.add(f"{LEAGUE_KEY}-{game_id}.json")
             if all_final:
                 checked.add(day.isoformat())
         except RuntimeError as problem:
-            problems.append(str(problem))
-            break  # the mirror isn't answering: try the rest next run
+            problems.append(str(problem))  # the mirror isn't answering: try the rest next run
+            continue
         done_now += 1
         day += timedelta(days=1)
+    season_read = day >= us_today and not problems
 
     # 2. Box scores saved by the Scores section (today's live and finished games)
     for path in BOX_FOLDER.glob(f"{LEAGUE_KEY}-*.json"):
@@ -320,7 +344,7 @@ def update(quiet=False):
         team = mine[0]["team"] if mine else p["school"]
         team_key = f"{LEAGUE_KEY}|{team}"
         roster.append({
-            "name": p["name"], "league": LEAGUE_KEY, "league_name": LEAGUE_NAME,
+            "name": p["name"], "league": LEAGUE_KEY, "league_name": f"NCAA {division(p).upper()}",
             "team": team, "team_logo": team_logos.get(team_key) or (mine[0]["team_logo"] if mine else None),
             "last": mine[0] if mine else None, "games": len([g for g in mine if not g["dnp"]]),
             "averages": pinoys.averages(mine),
@@ -331,7 +355,9 @@ def update(quiet=False):
     OUTPUT_FILE.write_text(json.dumps({
         "updated": datetime.now(MANILA).isoformat(timespec="minutes"),
         "players": roster, "games": games, "team_games": team_games, "team_logos": team_logos,
-        "player_list": player_list, "checked_dates": sorted(checked),
+        "player_list": player_list if season_read or not new_schools else sorted(before),
+        "refilling": None if season_read or not new_schools else player_list,
+        "checked_dates": sorted(checked), "seen_games": sorted(seen_games),
     }, ensure_ascii=False, indent=1), encoding="utf-8")
 
     if not quiet:

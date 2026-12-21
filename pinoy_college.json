@@ -1,5 +1,5 @@
 {
-  "_help": "Filipino-heritage players in US college basketball (NCAA Division I men's). The Scores section's NCAA tab shows only games of the schools listed here, so adding a player also adds his school. 'school' is the school as NCAA.com writes it, e.g. 'Penn St.', 'UNC Asheville', 'Richmond' ('Penn State' works too). 'name' must match NCAA.com's box score ('Jr.', 'II' and the like can be left in or out); if NCAA.com spells a player differently, add the other spelling in 'other_names', e.g. \"other_names\": [\"AJ Smith\"]. A new player's earlier games this season are filled in automatically on the next run. To add a player, copy a line and change it. To remove one, delete the line. After editing, double-click run_scores.bat (or wait for the next automatic run).",
+  "_help": "Filipino-heritage players in US college basketball (NCAA men's, Divisions I, II and III). The Scores section's NCAA tab shows only games of the schools listed here, so adding a player also adds his school. 'school' is the school as NCAA.com writes it, e.g. 'Penn St.', 'UNC Asheville', 'Richmond' ('Penn State' works too). 'name' must match NCAA.com's box score ('Jr.', 'II' and the like can be left in or out); if NCAA.com spells a player differently, add the other spelling in 'other_names', e.g. \"other_names\": [\"AJ Smith\"]. 'division' is d1, d2 or d3 (leave it out for Division I). A new player's earlier games this season are filled in automatically on the next run. To add a player, copy a line and change it. To remove one, delete the line. After editing, double-click run_scores.bat (or wait for the next automatic run).",
   "players": [
     {"name": "Aleksander Pachucki", "school": "Bucknell"},
     {"name": "Lino Mark",           "school": "Rutgers"},
@@ -16,6 +16,9 @@
     {"name": "Thomas Batties",      "school": "Harvard"},
     {"name": "Daniel Johnson",      "school": "Montana St."},
     {"name": "Uriah Tenette",       "school": "New Mexico"},
-    {"name": "Connor Sevilla",      "school": "UC Davis"}
+    {"name": "Connor Sevilla",      "school": "UC Davis"},
+    {"name": "Jacob Thompson",      "school": "Jefferson",  "division": "d2"},
+    {"name": "Caelum Harris",       "school": "Mars Hill",  "division": "d2"},
+    {"name": "Alex Konov",          "school": "Stockton",   "division": "d3"}
   ]
 }

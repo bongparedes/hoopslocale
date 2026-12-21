@@ -4,9 +4,12 @@
 #   exit 1 -> build as usual
 #
 # The build is skipped ONLY when every changed file is a column or Watch & Listen post that is a
-# draft now AND was a draft before (or is brand new), or a newly uploaded photo (it only shows up once
-# a post using it is published, which builds anyway). Publishing a draft, unpublishing or deleting a
-# post, replacing or deleting a photo, or any code change always builds.
+# draft now AND was a draft before (or is brand new), a newly uploaded photo (it only shows up once
+# a post using it is published, which builds anyway), or a file the Netlify build never uses: the
+# data scripts and their settings that run on GitHub (scores, box scores, Pinoy Imports, Pinoy
+# College, NBA cards), the PC's .bat files, and the README. Publishing a draft, unpublishing or
+# deleting a post, replacing or deleting a photo, or any change to the website or its page builder
+# always builds.
 
 OLD="${CACHED_COMMIT_REF:-}"   # the commit of the last build
 NEW="${COMMIT_REF:-HEAD}"      # the commit being built now
@@ -37,6 +40,12 @@ while IFS=$'	' read -r status f; do
       if [ "$status" = "A" ]; then continue; fi
       echo "Changed: $f (photo replaced or deleted): building."; exit 1 ;;
     website/columns/posts/*.md|website/media/posts/*.md) ;;
+    # Used only by the GitHub data job or this PC, never by the Netlify build (build_pages.py,
+    # embeds.py, requirements-site.txt, netlify.toml and website/ are NOT in this list):
+    fetch_scores.py|ncaa.py|pinoys.py|boxscores.py|card.py|make_cards.py|fetch_stats.py|deploy_preview.py|\
+    leagues.json|pinoy_imports.json|pinoy_college.json|requirements.txt|README.md|*.bat|*.vbs|\
+    .github/*|.gitignore|.gitattributes|fonts/*)
+      continue ;;
     *) echo "Changed: $f (not a post): building."; exit 1 ;;
   esac
   if ! is_draft "$NEW" "$f"; then
@@ -47,5 +56,5 @@ while IFS=$'	' read -r status f; do
   fi
 done <<< "$CHANGED"
 
-echo "Only drafts (and new photos) changed: skipping the build. No Netlify credits used."
+echo "Nothing the live site uses changed (only drafts, new photos or data scripts): skipping the build. No Netlify credits used."
 exit 0
