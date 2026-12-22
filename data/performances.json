@@ -1,37 +1,37 @@
 {
- "date": "2026-12-20",
- "date_label": "December 20, 2026",
+ "date": "2026-12-21",
+ "date_label": "December 21, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Giannis Antetokounmpo",
-   "team": "MIA",
-   "team_name": "Miami Heat",
-   "line": "33 PTS · 10 REB · 6 AST",
-   "game": "W 119–107 vs SAC",
-   "game_score": 34.6,
-   "image": "assets/cards/2026-12-20/1_giannis-antetokounmpo.png"
+   "player": "LaMelo Ball",
+   "team": "MIN",
+   "team_name": "Minnesota Timberwolves",
+   "line": "39 PTS · 4 REB · 7 AST",
+   "game": "L 113–119 vs PHX",
+   "game_score": 29.9,
+   "image": "assets/cards/2026-12-21/1_lamelo-ball.png"
   },
   {
    "rank": 2,
-   "player": "Devin Booker",
-   "team": "PHX",
-   "team_name": "Phoenix Suns",
-   "line": "35 PTS · 9 REB · 5 AST",
-   "game": "W 105–96 @ MEM",
-   "game_score": 29.6,
-   "image": "assets/cards/2026-12-20/2_devin-booker.png"
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "team_name": "Orlando Magic",
+   "line": "30 PTS · 2 REB · 2 AST",
+   "game": "W 136–103 vs SAC",
+   "game_score": 27.9,
+   "image": "assets/cards/2026-12-21/2_desmond-bane.png"
   },
   {
    "rank": 3,
-   "player": "Shai Gilgeous-Alexander",
-   "team": "OKC",
-   "team_name": "Oklahoma City Thunder",
-   "line": "34 PTS · 6 REB · 6 AST",
-   "game": "W 120–110 @ ATL",
-   "game_score": 28.6,
-   "image": "assets/cards/2026-12-20/3_shai-gilgeous-alexander.png"
+   "player": "Norman Powell",
+   "team": "CHI",
+   "team_name": "Chicago Bulls",
+   "line": "40 PTS · 2 REB · 3 AST",
+   "game": "L 122–128 @ MIA",
+   "game_score": 27.9,
+   "image": "assets/cards/2026-12-21/3_norman-powell.png"
   }
  ]
 }

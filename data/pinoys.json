@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:24+08:00",
+ "updated": "2026-12-22T21:37+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -9,46 +9,46 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/1109.png",
    "last": {
     "player": "Justin Gutang",
-    "date": "2026-12-20",
+    "date": "2026-12-22",
     "league": "kbl",
     "league_name": "KBL",
     "team": "Seoul Thunders",
     "team_logo": "https://media.api-sports.io/basketball/teams/1109.png",
-    "opponent": "Suwon KT",
+    "opponent": "Mobis Phoebus",
     "where": "vs",
     "result": "W",
-    "score": "82–76",
+    "score": "99–96",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "20:36",
-    "pts": 2,
-    "reb": 5,
-    "ast": 3,
+    "min": "30:55",
+    "pts": 7,
+    "reb": 9,
+    "ast": 2,
     "stl": null,
     "blk": null,
-    "fgm": 1,
+    "fgm": 2,
     "fga": 5,
-    "tpm": 0,
-    "tpa": 3,
-    "ftm": 0,
-    "fta": 0,
-    "game": "kbl-512146.json",
-    "box": "data/box/kbl-512146.json",
+    "tpm": 1,
+    "tpa": 1,
+    "ftm": 2,
+    "fta": 4,
+    "game": "kbl-512148.json",
+    "box": "data/box/kbl-512148.json",
     "feed_name": "Gutang Justin"
    },
-   "games": 10,
+   "games": 11,
    "averages": {
-    "gp": 22,
-    "tracked_gp": 0,
-    "since": null,
-    "min": 28.9,
-    "pts": 9.0,
-    "reb": 5.5,
-    "ast": 4.7,
-    "fg_pct": 49.4,
-    "tp_pct": 38.2,
-    "ft_pct": 61.5,
+    "gp": 23,
+    "tracked_gp": 1,
+    "since": "2026-12-22",
+    "min": 29.0,
+    "pts": 8.9,
+    "reb": 5.7,
+    "ast": 4.6,
+    "fg_pct": 49.0,
+    "tp_pct": 40.9,
+    "ft_pct": 61.0,
     "base": {
      "as_of": "2026-12-20",
      "source": "KBL",
@@ -113,7 +113,12 @@
      "official": false
     }
    },
-   "missed": null
+   "missed": {
+    "count": 1,
+    "team": "Mobis Phoebus",
+    "from": "2026-12-22",
+    "to": "2026-12-22"
+   }
   },
   {
    "name": "Ethan Alvano",
@@ -976,6 +981,36 @@
   }
  ],
  "games": [
+  {
+   "player": "Justin Gutang",
+   "date": "2026-12-22",
+   "league": "kbl",
+   "league_name": "KBL",
+   "team": "Seoul Thunders",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1109.png",
+   "opponent": "Mobis Phoebus",
+   "where": "vs",
+   "result": "W",
+   "score": "99–96",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "30:55",
+   "pts": 7,
+   "reb": 9,
+   "ast": 2,
+   "stl": null,
+   "blk": null,
+   "fgm": 2,
+   "fga": 5,
+   "tpm": 1,
+   "tpa": 1,
+   "ftm": 2,
+   "fta": 4,
+   "game": "kbl-512148.json",
+   "box": "data/box/kbl-512148.json",
+   "feed_name": "Gutang Justin"
+  },
   {
    "player": "Carl Tamayo",
    "date": "2026-12-21",
@@ -5311,6 +5346,12 @@
     "listed": [
      "Justin Gutang"
     ]
+   },
+   "kbl-512148.json": {
+    "date": "2026-12-22",
+    "listed": [
+     "Justin Gutang"
+    ]
    }
   },
   "kbl|Goyang Sono": {
@@ -5419,6 +5460,10 @@
     "listed": [
      "Gerry Abadiano"
     ]
+   },
+   "kbl-512148.json": {
+    "date": "2026-12-22",
+    "listed": []
    }
   },
   "kbl|Seoul Knights": {
