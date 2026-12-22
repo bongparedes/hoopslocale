@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+08:00",
+ "updated": "2026-12-23T04:41+08:00",
  "days": [
   "2026-12-20",
   "2026-12-21",
@@ -669,20 +669,20 @@
      "date": "2026-12-23",
      "time": "1:00 AM",
      "tip": "2026-12-23T01:00+08:00",
-     "status": "live",
-     "status_text": "In progress",
+     "status": "final",
+     "status_text": "Final",
      "round": "Round 19",
      "home": {
       "name": "Besiktas",
       "code": "BJK",
       "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png",
-      "score": 0
+      "score": 71
      },
      "away": {
       "name": "Fenerbahce",
       "code": "FBT",
       "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png",
-      "score": 0
+      "score": 90
      },
      "box": "data/box/euroleague-E2026_181.json"
     },
@@ -692,21 +692,22 @@
      "date": "2026-12-23",
      "time": "2:45 AM",
      "tip": "2026-12-23T02:45+08:00",
-     "status": "upcoming",
-     "status_text": "2:45 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 19",
      "home": {
       "name": "Hapoel TLV",
       "code": "HTA",
       "logo": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Partizan",
       "code": "PAR",
       "logo": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_182.json"
     },
     {
      "id": "E2026_184",
@@ -714,21 +715,22 @@
      "date": "2026-12-23",
      "time": "3:00 AM",
      "tip": "2026-12-23T03:00+08:00",
-     "status": "upcoming",
-     "status_text": "3:00 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 19",
      "home": {
       "name": "Bayern Munich",
       "code": "BAY",
       "logo": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Olympiacos",
       "code": "OLY",
       "logo": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_184.json"
     },
     {
      "id": "E2026_183",
@@ -736,21 +738,22 @@
      "date": "2026-12-23",
      "time": "3:00 AM",
      "tip": "2026-12-23T03:00+08:00",
-     "status": "upcoming",
-     "status_text": "3:00 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 19",
      "home": {
       "name": "LDLC ASVEL",
       "code": "ASV",
       "logo": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "FC Barcelona",
       "code": "BAR",
       "logo": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_183.json"
     },
     {
      "id": "E2026_185",
@@ -758,21 +761,22 @@
      "date": "2026-12-23",
      "time": "3:30 AM",
      "tip": "2026-12-23T03:30+08:00",
-     "status": "upcoming",
-     "status_text": "3:30 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 19",
      "home": {
       "name": "Virtus Bologna",
       "code": "VIR",
       "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Real Madrid",
       "code": "RMB",
       "logo": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_185.json"
     },
     {
      "id": "E2026_187",
@@ -1247,19 +1251,20 @@
      "date": "2026-12-23",
      "time": "4:00 AM",
      "tip": "2026-12-23T04:00+08:00",
-     "status": "scheduled",
-     "status_text": "4:00 AM PHT",
+     "status": "live",
+     "status_text": "1st 01:13",
      "round": "",
      "home": {
       "name": "Louisiana Tech",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/louisiana-tech.svg",
-      "score": null
+      "score": 27
      },
      "away": {
       "name": "Jackson St.",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/jackson-st.svg",
-      "score": null
-     }
+      "score": 19
+     },
+     "box": "data/box/ncaa-6655052.json"
     },
     {
      "id": "6655818",
@@ -1267,19 +1272,20 @@
      "date": "2026-12-23",
      "time": "4:00 AM",
      "tip": "2026-12-23T04:00+08:00",
-     "status": "scheduled",
-     "status_text": "4:00 AM PHT",
+     "status": "live",
+     "status_text": "1st 00:55",
      "round": "",
      "home": {
       "name": "Montana St.",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/montana-st.svg",
-      "score": null
+      "score": 57
      },
      "away": {
       "name": "Northwest (WA)",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/northwest-wa.svg",
-      "score": null
-     }
+      "score": 22
+     },
+     "box": "data/box/ncaa-6655818.json"
     },
     {
      "id": "6650139",
