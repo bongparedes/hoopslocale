@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:37+08:00",
+ "updated": "2026-12-23T02:34+08:00",
  "players": [
   {
    "name": "Jordan Clarkson",
@@ -1305,7 +1305,7 @@
    "ftm": 2,
    "fta": 2,
    "game": "nba-0022601215.json",
-   "box": "data/box/nba-0022601215.json",
+   "box": null,
    "feed_name": "Jalen Green"
   },
   {
