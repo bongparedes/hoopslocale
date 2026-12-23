@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:33+08:00",
+ "updated": "2026-12-24T02:29+08:00",
  "players": [
   {
    "name": "Jordan Clarkson",
@@ -1275,7 +1275,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "nba-0022601229.json",
-   "box": "data/box/nba-0022601229.json",
+   "box": null,
    "feed_name": "Ron Harper Jr."
   },
   {
@@ -1305,7 +1305,7 @@
    "ftm": 1,
    "fta": 1,
    "game": "nba-0022601230.json",
-   "box": "data/box/nba-0022601230.json",
+   "box": null,
    "feed_name": "Dylan Harper"
   },
   {

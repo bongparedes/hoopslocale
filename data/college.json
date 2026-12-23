@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:33+08:00",
+ "updated": "2026-12-24T02:29+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -2198,7 +2198,7 @@
    "ftm": 7,
    "fta": 8,
    "game": "ncaa-6650485.json",
-   "box": "data/box/ncaa-6650485.json",
+   "box": null,
    "feed_name": "Deuce Jones"
   },
   {
@@ -2228,7 +2228,7 @@
    "ftm": 6,
    "fta": 8,
    "game": "ncaa-6652405.json",
-   "box": "data/box/ncaa-6652405.json",
+   "box": null,
    "feed_name": "Bryce Quinet"
   },
   {
@@ -2258,7 +2258,7 @@
    "ftm": 1,
    "fta": 2,
    "game": "ncaa-6653334.json",
-   "box": "data/box/ncaa-6653334.json",
+   "box": null,
    "feed_name": "Andy Gemao"
   },
   {
@@ -2288,7 +2288,7 @@
    "ftm": 2,
    "fta": 2,
    "game": "ncaa-6653120.json",
-   "box": "data/box/ncaa-6653120.json",
+   "box": null,
    "feed_name": "Aleksander Pachucki"
   },
   {
