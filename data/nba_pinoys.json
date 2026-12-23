@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:42+08:00",
+ "updated": "2026-12-23T21:14+08:00",
  "players": [
   {
    "name": "Jordan Clarkson",
@@ -237,46 +237,46 @@
    "team_logo": "https://cdn.nba.com/logos/nba/1610612760/global/L/logo.svg",
    "last": {
     "player": "Jared McCain",
-    "date": "2026-12-21",
+    "date": "2026-12-23",
     "league": "nba",
     "league_name": "NBA",
     "team": "Oklahoma City Thunder",
     "team_logo": "https://cdn.nba.com/logos/nba/1610612760/global/L/logo.svg",
-    "opponent": "Atlanta Hawks",
-    "where": "@",
-    "result": "W",
-    "score": "120–110",
+    "opponent": "Detroit Pistons",
+    "where": "vs",
+    "result": "L",
+    "score": "117–127",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "30:27",
-    "pts": 25,
-    "reb": 2,
-    "ast": 1,
+    "min": "31:12",
+    "pts": 15,
+    "reb": 4,
+    "ast": 2,
     "stl": 0,
     "blk": 0,
-    "fgm": 8,
-    "fga": 12,
-    "tpm": 5,
+    "fgm": 3,
+    "fga": 11,
+    "tpm": 2,
     "tpa": 8,
-    "ftm": 4,
-    "fta": 6,
-    "game": "nba-0022600405.json",
-    "box": "data/box/nba-0022600405.json",
+    "ftm": 7,
+    "fta": 7,
+    "game": "nba-0022600421.json",
+    "box": "data/box/nba-0022600421.json",
     "feed_name": "Jared McCain"
    },
-   "games": 6,
+   "games": 7,
    "averages": {
-    "gp": 28,
-    "tracked_gp": 0,
-    "since": null,
-    "min": 28.6,
+    "gp": 29,
+    "tracked_gp": 1,
+    "since": "2026-12-23",
+    "min": 28.7,
     "pts": 15.3,
     "reb": 2.9,
     "ast": 1.7,
-    "fg_pct": 44.3,
-    "tp_pct": 35.1,
-    "ft_pct": 79.4,
+    "fg_pct": 43.7,
+    "tp_pct": 34.8,
+    "ft_pct": 80.1,
     "base": {
      "as_of": "2026-12-21",
      "source": "NBA.com",
@@ -288,6 +288,36 @@
   }
  ],
  "games": [
+  {
+   "player": "Jared McCain",
+   "date": "2026-12-23",
+   "league": "nba",
+   "league_name": "NBA",
+   "team": "Oklahoma City Thunder",
+   "team_logo": "https://cdn.nba.com/logos/nba/1610612760/global/L/logo.svg",
+   "opponent": "Detroit Pistons",
+   "where": "vs",
+   "result": "L",
+   "score": "117–127",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "31:12",
+   "pts": 15,
+   "reb": 4,
+   "ast": 2,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 3,
+   "fga": 11,
+   "tpm": 2,
+   "tpa": 8,
+   "ftm": 7,
+   "fta": 7,
+   "game": "nba-0022600421.json",
+   "box": "data/box/nba-0022600421.json",
+   "feed_name": "Jared McCain"
+  },
   {
    "player": "Jordan Clarkson",
    "date": "2026-12-22",
@@ -1522,6 +1552,10 @@
    "nba-0022600361.json": {
     "date": "2026-12-15",
     "listed": []
+   },
+   "nba-0022600422.json": {
+    "date": "2026-12-23",
+    "listed": []
    }
   },
   "nba|Cleveland Cavaliers": {
@@ -1946,6 +1980,12 @@
     "listed": [
      "Jared McCain"
     ]
+   },
+   "nba-0022600421.json": {
+    "date": "2026-12-23",
+    "listed": [
+     "Jared McCain"
+    ]
    }
   },
   "nba|Toronto Raptors": {
@@ -1976,6 +2016,10 @@
    "nba-0022600350.json": {
     "date": "2026-12-14",
     "listed": []
+   },
+   "nba-0022600420.json": {
+    "date": "2026-12-23",
+    "listed": []
    }
   },
   "nba|Detroit Pistons": {
@@ -2001,6 +2045,10 @@
    },
    "nba-0022600407.json": {
     "date": "2026-12-21",
+    "listed": []
+   },
+   "nba-0022600421.json": {
+    "date": "2026-12-23",
     "listed": []
    }
   },
@@ -2079,6 +2127,10 @@
    },
    "nba-0022601228.json": {
     "date": "2026-12-11",
+    "listed": []
+   },
+   "nba-0022600422.json": {
+    "date": "2026-12-23",
     "listed": []
    }
   },
@@ -2277,6 +2329,10 @@
    },
    "nba-0022600386.json": {
     "date": "2026-12-19",
+    "listed": []
+   },
+   "nba-0022600420.json": {
+    "date": "2026-12-23",
     "listed": []
    }
   },

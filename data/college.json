@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:42+08:00",
+ "updated": "2026-12-23T21:14+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -229,46 +229,46 @@
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/evansville.svg",
    "last": {
     "player": "Bryce Quinet",
-    "date": "2026-12-16",
+    "date": "2026-12-23",
     "league": "ncaa",
     "league_name": "NCAA",
     "team": "Evansville",
     "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/evansville.svg",
-    "opponent": "Drake",
-    "where": "vs",
+    "opponent": "Valparaiso",
+    "where": "@",
     "result": "L",
-    "score": "74–79",
+    "score": "75–82",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "39:06",
+    "min": "30:48",
     "pts": 22,
-    "reb": 0,
-    "ast": 8,
-    "stl": 0,
+    "reb": 1,
+    "ast": 6,
+    "stl": 1,
     "blk": 0,
-    "fgm": 6,
-    "fga": 17,
-    "tpm": 4,
-    "tpa": 10,
-    "ftm": 6,
-    "fta": 8,
-    "game": "ncaa-6653020.json",
-    "box": "data/box/ncaa-6653020.json",
+    "fgm": 7,
+    "fga": 15,
+    "tpm": 0,
+    "tpa": 2,
+    "ftm": 8,
+    "fta": 11,
+    "game": "ncaa-6653342.json",
+    "box": "data/box/ncaa-6653342.json",
     "feed_name": "Bryce Quinet"
    },
-   "games": 12,
+   "games": 13,
    "averages": {
-    "gp": 12,
-    "tracked_gp": 12,
+    "gp": 13,
+    "tracked_gp": 13,
     "since": "2026-11-03",
-    "min": 36.1,
-    "pts": 17.9,
-    "reb": 2.8,
+    "min": 35.7,
+    "pts": 18.2,
+    "reb": 2.7,
     "ast": 7.2,
-    "fg_pct": 42.4,
-    "tp_pct": 32.8,
-    "ft_pct": 71.6
+    "fg_pct": 42.8,
+    "tp_pct": 31.9,
+    "ft_pct": 71.8
    },
    "missed": null
   },
@@ -322,10 +322,10 @@
     "ft_pct": 75.0
    },
    "missed": {
-    "count": 2,
+    "count": 3,
     "team": "Penn St.",
     "from": "2026-12-17",
-    "to": "2026-12-20"
+    "to": "2026-12-23"
    }
   },
   {
@@ -541,23 +541,23 @@
     "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/louisiana-tech.svg",
     "opponent": "Jackson St.",
     "where": "vs",
-    "result": "",
-    "score": "27–19",
-    "final": false,
-    "status_text": "1st 01:13",
+    "result": "W",
+    "score": "65–52",
+    "final": true,
+    "status_text": "Final",
     "dnp": false,
-    "min": "2:00",
-    "pts": 0,
-    "reb": 0,
-    "ast": 1,
+    "min": "9:36",
+    "pts": 6,
+    "reb": 1,
+    "ast": 2,
     "stl": 1,
     "blk": 0,
     "fgm": 0,
-    "fga": 0,
+    "fga": 1,
     "tpm": 0,
     "tpa": 0,
-    "ftm": 0,
-    "fta": 0,
+    "ftm": 6,
+    "fta": 6,
     "game": "ncaa-6655052.json",
     "box": "data/box/ncaa-6655052.json",
     "feed_name": "James Sanderson"
@@ -567,13 +567,13 @@
     "gp": 8,
     "tracked_gp": 8,
     "since": "2026-11-06",
-    "min": 5.2,
-    "pts": 0.9,
-    "reb": 0.0,
-    "ast": 0.4,
-    "fg_pct": 30.0,
+    "min": 6.1,
+    "pts": 1.6,
+    "reb": 0.1,
+    "ast": 0.5,
+    "fg_pct": 27.3,
     "tp_pct": 0.0,
-    "ft_pct": 50.0
+    "ft_pct": 87.5
    },
    "missed": null
   },
@@ -585,45 +585,45 @@
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/harvard.svg",
    "last": {
     "player": "Thomas Batties",
-    "date": "2026-12-21",
+    "date": "2026-12-23",
     "league": "ncaa",
     "league_name": "NCAA",
     "team": "Harvard",
     "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/harvard.svg",
-    "opponent": "Northern Ky.",
-    "where": "vs",
+    "opponent": "Saint Mary's (CA)",
+    "where": "@",
     "result": "L",
-    "score": "58–66",
+    "score": "72–87",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "25:12",
+    "min": "21:12",
     "pts": 5,
-    "reb": 2,
+    "reb": 4,
     "ast": 1,
     "stl": 0,
     "blk": 0,
     "fgm": 2,
-    "fga": 5,
+    "fga": 8,
     "tpm": 1,
-    "tpa": 2,
+    "tpa": 3,
     "ftm": 0,
     "fta": 0,
-    "game": "ncaa-6654494.json",
-    "box": "data/box/ncaa-6654494.json",
+    "game": "ncaa-6653473.json",
+    "box": "data/box/ncaa-6653473.json",
     "feed_name": "Thomas Batties II"
    },
-   "games": 12,
+   "games": 13,
    "averages": {
-    "gp": 12,
-    "tracked_gp": 12,
+    "gp": 13,
+    "tracked_gp": 13,
     "since": "2026-11-03",
-    "min": 32.5,
-    "pts": 12.0,
+    "min": 31.6,
+    "pts": 11.5,
     "reb": 3.8,
     "ast": 2.2,
-    "fg_pct": 41.0,
-    "tp_pct": 22.7,
+    "fg_pct": 40.1,
+    "tp_pct": 23.2,
     "ft_pct": 78.9
    },
    "missed": null
@@ -638,10 +638,10 @@
    "games": 0,
    "averages": null,
    "missed": {
-    "count": 12,
+    "count": 13,
     "team": "Montana St.",
     "from": "2026-11-03",
-    "to": "2026-12-21"
+    "to": "2026-12-23"
    }
   },
   {
@@ -703,46 +703,46 @@
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uc-davis.svg",
    "last": {
     "player": "Connor Sevilla",
-    "date": "2026-12-18",
+    "date": "2026-12-23",
     "league": "ncaa",
     "league_name": "NCAA",
     "team": "UC Davis",
     "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uc-davis.svg",
-    "opponent": "Idaho St.",
-    "where": "vs",
-    "result": "W",
-    "score": "83–58",
+    "opponent": "Seattle U",
+    "where": "@",
+    "result": "L",
+    "score": "71–85",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "16:54",
-    "pts": 9,
-    "reb": 0,
+    "min": "35:30",
+    "pts": 7,
+    "reb": 2,
     "ast": 2,
     "stl": 0,
     "blk": 0,
-    "fgm": 3,
-    "fga": 7,
-    "tpm": 3,
-    "tpa": 5,
-    "ftm": 0,
-    "fta": 0,
-    "game": "ncaa-6650156.json",
-    "box": "data/box/ncaa-6650156.json",
+    "fgm": 2,
+    "fga": 8,
+    "tpm": 1,
+    "tpa": 7,
+    "ftm": 2,
+    "fta": 2,
+    "game": "ncaa-6653538.json",
+    "box": "data/box/ncaa-6653538.json",
     "feed_name": "Connor Sevilla"
    },
-   "games": 10,
+   "games": 11,
    "averages": {
-    "gp": 10,
-    "tracked_gp": 10,
+    "gp": 11,
+    "tracked_gp": 11,
     "since": "2026-11-03",
-    "min": 25.0,
-    "pts": 13.7,
-    "reb": 1.0,
-    "ast": 1.3,
-    "fg_pct": 41.1,
-    "tp_pct": 37.5,
-    "ft_pct": 90.5
+    "min": 25.9,
+    "pts": 13.1,
+    "reb": 1.1,
+    "ast": 1.4,
+    "fg_pct": 39.8,
+    "tp_pct": 34.9,
+    "ft_pct": 90.9
    },
    "missed": null
   },
@@ -912,6 +912,36 @@
  ],
  "games": [
   {
+   "player": "Thomas Batties",
+   "date": "2026-12-23",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Harvard",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/harvard.svg",
+   "opponent": "Saint Mary's (CA)",
+   "where": "@",
+   "result": "L",
+   "score": "72–87",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "21:12",
+   "pts": 5,
+   "reb": 4,
+   "ast": 1,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 2,
+   "fga": 8,
+   "tpm": 1,
+   "tpa": 3,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6653473.json",
+   "box": "data/box/ncaa-6653473.json",
+   "feed_name": "Thomas Batties II"
+  },
+  {
    "player": "James Sanderson",
    "date": "2026-12-23",
    "league": "ncaa",
@@ -920,26 +950,86 @@
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/louisiana-tech.svg",
    "opponent": "Jackson St.",
    "where": "vs",
-   "result": "",
-   "score": "27–19",
-   "final": false,
-   "status_text": "1st 01:13",
+   "result": "W",
+   "score": "65–52",
+   "final": true,
+   "status_text": "Final",
    "dnp": false,
-   "min": "2:00",
-   "pts": 0,
-   "reb": 0,
-   "ast": 1,
+   "min": "9:36",
+   "pts": 6,
+   "reb": 1,
+   "ast": 2,
    "stl": 1,
    "blk": 0,
    "fgm": 0,
-   "fga": 0,
+   "fga": 1,
    "tpm": 0,
    "tpa": 0,
-   "ftm": 0,
-   "fta": 0,
+   "ftm": 6,
+   "fta": 6,
    "game": "ncaa-6655052.json",
    "box": "data/box/ncaa-6655052.json",
    "feed_name": "James Sanderson"
+  },
+  {
+   "player": "Connor Sevilla",
+   "date": "2026-12-23",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "UC Davis",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uc-davis.svg",
+   "opponent": "Seattle U",
+   "where": "@",
+   "result": "L",
+   "score": "71–85",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "35:30",
+   "pts": 7,
+   "reb": 2,
+   "ast": 2,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 2,
+   "fga": 8,
+   "tpm": 1,
+   "tpa": 7,
+   "ftm": 2,
+   "fta": 2,
+   "game": "ncaa-6653538.json",
+   "box": "data/box/ncaa-6653538.json",
+   "feed_name": "Connor Sevilla"
+  },
+  {
+   "player": "Bryce Quinet",
+   "date": "2026-12-23",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Evansville",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/evansville.svg",
+   "opponent": "Valparaiso",
+   "where": "@",
+   "result": "L",
+   "score": "75–82",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "30:48",
+   "pts": 22,
+   "reb": 1,
+   "ast": 6,
+   "stl": 1,
+   "blk": 0,
+   "fgm": 7,
+   "fga": 15,
+   "tpm": 0,
+   "tpa": 2,
+   "ftm": 8,
+   "fta": 11,
+   "game": "ncaa-6653342.json",
+   "box": "data/box/ncaa-6653342.json",
+   "feed_name": "Bryce Quinet"
   },
   {
    "player": "Uriah Tenette",
@@ -6215,6 +6305,12 @@
     "listed": [
      "Thomas Batties"
     ]
+   },
+   "ncaa-6653473.json": {
+    "date": "2026-12-23",
+    "listed": [
+     "Thomas Batties"
+    ]
    }
   },
   "ncaa|UNC Asheville": {
@@ -6429,6 +6525,10 @@
    "ncaa-6653341.json": {
     "date": "2026-12-20",
     "listed": []
+   },
+   "ncaa-6650139.json": {
+    "date": "2026-12-23",
+    "listed": []
    }
   },
   "ncaa|Louisiana Tech": {
@@ -6498,6 +6598,12 @@
    },
    "ncaa-6654366.json": {
     "date": "2026-12-20",
+    "listed": [
+     "James Sanderson"
+    ]
+   },
+   "ncaa-6655052.json": {
+    "date": "2026-12-23",
     "listed": [
      "James Sanderson"
     ]
@@ -6572,6 +6678,12 @@
    },
    "ncaa-6653020.json": {
     "date": "2026-12-16",
+    "listed": [
+     "Bryce Quinet"
+    ]
+   },
+   "ncaa-6653342.json": {
+    "date": "2026-12-23",
     "listed": [
      "Bryce Quinet"
     ]
@@ -6799,6 +6911,12 @@
     "listed": [
      "Connor Sevilla"
     ]
+   },
+   "ncaa-6653538.json": {
+    "date": "2026-12-23",
+    "listed": [
+     "Connor Sevilla"
+    ]
    }
   },
   "ncaa|Montana St.": {
@@ -6848,6 +6966,10 @@
    },
    "ncaa-6650865.json": {
     "date": "2026-12-21",
+    "listed": []
+   },
+   "ncaa-6655818.json": {
+    "date": "2026-12-23",
     "listed": []
    }
   },
@@ -7256,7 +7378,8 @@
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "seen_games": [
   "ncaa-6648943.json",
@@ -7268,6 +7391,7 @@
   "ncaa-6649672.json",
   "ncaa-6649674.json",
   "ncaa-6650061.json",
+  "ncaa-6650139.json",
   "ncaa-6650156.json",
   "ncaa-6650209.json",
   "ncaa-6650485.json",
@@ -7345,9 +7469,12 @@
   "ncaa-6653337.json",
   "ncaa-6653339.json",
   "ncaa-6653341.json",
+  "ncaa-6653342.json",
   "ncaa-6653418.json",
   "ncaa-6653471.json",
+  "ncaa-6653473.json",
   "ncaa-6653477.json",
+  "ncaa-6653538.json",
   "ncaa-6653546.json",
   "ncaa-6653557.json",
   "ncaa-6653593.json",
@@ -7388,6 +7515,7 @@
   "ncaa-6655041.json",
   "ncaa-6655042.json",
   "ncaa-6655043.json",
+  "ncaa-6655052.json",
   "ncaa-6655080.json",
   "ncaa-6655082.json",
   "ncaa-6655120.json",
@@ -7426,6 +7554,7 @@
   "ncaa-6655815.json",
   "ncaa-6655816.json",
   "ncaa-6655817.json",
+  "ncaa-6655818.json",
   "ncaa-6655851.json",
   "ncaa-6655852.json",
   "ncaa-6655853.json",

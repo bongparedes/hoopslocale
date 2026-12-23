@@ -1,37 +1,37 @@
 {
- "date": "2026-12-21",
- "date_label": "December 21, 2026",
+ "date": "2026-12-22",
+ "date_label": "December 22, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "LaMelo Ball",
-   "team": "MIN",
-   "team_name": "Minnesota Timberwolves",
-   "line": "39 PTS · 4 REB · 7 AST",
-   "game": "L 113–119 vs PHX",
-   "game_score": 29.9,
-   "image": "assets/cards/2026-12-21/1_lamelo-ball.png"
+   "player": "Brandin Podziemski",
+   "team": "GSW",
+   "team_name": "Golden State Warriors",
+   "line": "29 PTS · 4 REB · 11 AST",
+   "game": "L 118–128 vs DAL",
+   "game_score": 31.9,
+   "image": "assets/cards/2026-12-22/1_brandin-podziemski.png"
   },
   {
    "rank": 2,
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "team_name": "Orlando Magic",
-   "line": "30 PTS · 2 REB · 2 AST",
-   "game": "W 136–103 vs SAC",
-   "game_score": 27.9,
-   "image": "assets/cards/2026-12-21/2_desmond-bane.png"
+   "player": "Immanuel Quickley",
+   "team": "TOR",
+   "team_name": "Toronto Raptors",
+   "line": "40 PTS · 3 REB · 6 AST",
+   "game": "L 102–109 @ WAS",
+   "game_score": 31.1,
+   "image": "assets/cards/2026-12-22/2_immanuel-quickley.png"
   },
   {
    "rank": 3,
-   "player": "Norman Powell",
-   "team": "CHI",
-   "team_name": "Chicago Bulls",
-   "line": "40 PTS · 2 REB · 3 AST",
-   "game": "L 122–128 @ MIA",
-   "game_score": 27.9,
-   "image": "assets/cards/2026-12-21/3_norman-powell.png"
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "team_name": "Dallas Mavericks",
+   "line": "29 PTS · 8 REB · 7 AST",
+   "game": "W 128–118 @ GSW",
+   "game_score": 26.4,
+   "image": "assets/cards/2026-12-22/3_cooper-flagg.png"
   }
  ]
 }
