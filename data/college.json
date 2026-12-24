@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:28+08:00",
+ "updated": "2026-12-24T21:24+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -118,23 +118,23 @@
     "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/georgetown.svg",
     "opponent": "UConn",
     "where": "@",
-    "result": "",
-    "score": "5–22",
-    "final": false,
-    "status_text": "1st 11:07",
+    "result": "L",
+    "score": "63–87",
+    "final": true,
+    "status_text": "Final",
     "dnp": false,
-    "min": "8:00",
-    "pts": 5,
+    "min": "37:42",
+    "pts": 18,
     "reb": 0,
-    "ast": 0,
-    "stl": 0,
+    "ast": 1,
+    "stl": 1,
     "blk": 0,
-    "fgm": 1,
-    "fga": 3,
-    "tpm": 1,
-    "tpa": 1,
-    "ftm": 2,
-    "fta": 2,
+    "fgm": 5,
+    "fga": 15,
+    "tpm": 2,
+    "tpa": 5,
+    "ftm": 6,
+    "fta": 8,
     "game": "ncaa-6651372.json",
     "box": "data/box/ncaa-6651372.json",
     "feed_name": "Jaland Lowe"
@@ -144,13 +144,13 @@
     "gp": 14,
     "tracked_gp": 14,
     "since": "2026-11-03",
-    "min": 33.4,
-    "pts": 16.3,
+    "min": 35.6,
+    "pts": 17.2,
     "reb": 3.1,
-    "ast": 6.8,
-    "fg_pct": 44.3,
-    "tp_pct": 35.7,
-    "ft_pct": 79.7
+    "ast": 6.9,
+    "fg_pct": 43.6,
+    "tp_pct": 35.1,
+    "ft_pct": 78.5
    },
    "missed": null
   },
@@ -164,10 +164,10 @@
    "games": 0,
    "averages": null,
    "missed": {
-    "count": 13,
+    "count": 14,
     "team": "Georgetown",
     "from": "2026-11-03",
-    "to": "2026-12-20"
+    "to": "2026-12-24"
    }
   },
   {
@@ -652,46 +652,46 @@
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/new-mexico.svg",
    "last": {
     "player": "Uriah Tenette",
-    "date": "2026-12-22",
+    "date": "2026-12-24",
     "league": "ncaa",
     "league_name": "NCAA",
     "team": "New Mexico",
     "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/new-mexico.svg",
-    "opponent": "Oregon St.",
-    "where": "vs",
+    "opponent": "Boise St.",
+    "where": "@",
     "result": "W",
-    "score": "83–79",
+    "score": "73–61",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "27:36",
-    "pts": 10,
-    "reb": 2,
-    "ast": 1,
-    "stl": 0,
+    "min": "25:36",
+    "pts": 9,
+    "reb": 4,
+    "ast": 3,
+    "stl": 1,
     "blk": 0,
-    "fgm": 4,
-    "fga": 12,
+    "fgm": 3,
+    "fga": 8,
     "tpm": 1,
     "tpa": 4,
-    "ftm": 1,
+    "ftm": 2,
     "fta": 2,
-    "game": "ncaa-6655214.json",
-    "box": "data/box/ncaa-6655214.json",
+    "game": "ncaa-6654901.json",
+    "box": "data/box/ncaa-6654901.json",
     "feed_name": "Uriah Tenette"
    },
-   "games": 12,
+   "games": 13,
    "averages": {
-    "gp": 12,
-    "tracked_gp": 12,
+    "gp": 13,
+    "tracked_gp": 13,
     "since": "2026-11-03",
-    "min": 29.7,
-    "pts": 13.2,
-    "reb": 2.7,
+    "min": 29.4,
+    "pts": 12.8,
+    "reb": 2.8,
     "ast": 2.9,
-    "fg_pct": 42.3,
+    "fg_pct": 42.0,
     "tp_pct": 25.9,
-    "ft_pct": 66.7
+    "ft_pct": 67.9
    },
    "missed": null
   },
@@ -912,6 +912,36 @@
  ],
  "games": [
   {
+   "player": "Uriah Tenette",
+   "date": "2026-12-24",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "New Mexico",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/new-mexico.svg",
+   "opponent": "Boise St.",
+   "where": "@",
+   "result": "W",
+   "score": "73–61",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "25:36",
+   "pts": 9,
+   "reb": 4,
+   "ast": 3,
+   "stl": 1,
+   "blk": 0,
+   "fgm": 3,
+   "fga": 8,
+   "tpm": 1,
+   "tpa": 4,
+   "ftm": 2,
+   "fta": 2,
+   "game": "ncaa-6654901.json",
+   "box": "data/box/ncaa-6654901.json",
+   "feed_name": "Uriah Tenette"
+  },
+  {
    "player": "Jaland Lowe",
    "date": "2026-12-24",
    "league": "ncaa",
@@ -920,23 +950,23 @@
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/georgetown.svg",
    "opponent": "UConn",
    "where": "@",
-   "result": "",
-   "score": "5–22",
-   "final": false,
-   "status_text": "1st 11:07",
+   "result": "L",
+   "score": "63–87",
+   "final": true,
+   "status_text": "Final",
    "dnp": false,
-   "min": "8:00",
-   "pts": 5,
+   "min": "37:42",
+   "pts": 18,
    "reb": 0,
-   "ast": 0,
-   "stl": 0,
+   "ast": 1,
+   "stl": 1,
    "blk": 0,
-   "fgm": 1,
-   "fga": 3,
-   "tpm": 1,
-   "tpa": 1,
-   "ftm": 2,
-   "fta": 2,
+   "fgm": 5,
+   "fga": 15,
+   "tpm": 2,
+   "tpa": 5,
+   "ftm": 6,
+   "fta": 8,
    "game": "ncaa-6651372.json",
    "box": "data/box/ncaa-6651372.json",
    "feed_name": "Jaland Lowe"
@@ -6175,6 +6205,12 @@
     "listed": [
      "Jaland Lowe"
     ]
+   },
+   "ncaa-6651372.json": {
+    "date": "2026-12-24",
+    "listed": [
+     "Jaland Lowe"
+    ]
    }
   },
   "ncaa|Bucknell": {
@@ -6788,6 +6824,12 @@
    },
    "ncaa-6655214.json": {
     "date": "2026-12-22",
+    "listed": [
+     "Uriah Tenette"
+    ]
+   },
+   "ncaa-6654901.json": {
+    "date": "2026-12-24",
     "listed": [
      "Uriah Tenette"
     ]
@@ -7409,7 +7451,8 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "seen_games": [
   "ncaa-6648943.json",
@@ -7436,6 +7479,7 @@
   "ncaa-6650997.json",
   "ncaa-6651225.json",
   "ncaa-6651356.json",
+  "ncaa-6651372.json",
   "ncaa-6651458.json",
   "ncaa-6651500.json",
   "ncaa-6651502.json",
@@ -7536,6 +7580,7 @@
   "ncaa-6654871.json",
   "ncaa-6654876.json",
   "ncaa-6654884.json",
+  "ncaa-6654901.json",
   "ncaa-6654944.json",
   "ncaa-6654968.json",
   "ncaa-6654970.json",

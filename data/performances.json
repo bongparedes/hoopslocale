@@ -1,37 +1,37 @@
 {
- "date": "2026-12-22",
- "date_label": "December 22, 2026",
+ "date": "2026-12-23",
+ "date_label": "December 23, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Brandin Podziemski",
-   "team": "GSW",
-   "team_name": "Golden State Warriors",
-   "line": "29 PTS · 4 REB · 11 AST",
-   "game": "L 118–128 vs DAL",
-   "game_score": 31.9,
-   "image": "assets/cards/2026-12-22/1_brandin-podziemski.png"
-  },
-  {
-   "rank": 2,
-   "player": "Immanuel Quickley",
-   "team": "TOR",
-   "team_name": "Toronto Raptors",
-   "line": "40 PTS · 3 REB · 6 AST",
-   "game": "L 102–109 @ WAS",
-   "game_score": 31.1,
-   "image": "assets/cards/2026-12-22/2_immanuel-quickley.png"
-  },
-  {
-   "rank": 3,
    "player": "Cooper Flagg",
    "team": "DAL",
    "team_name": "Dallas Mavericks",
-   "line": "29 PTS · 8 REB · 7 AST",
-   "game": "W 128–118 @ GSW",
-   "game_score": 26.4,
-   "image": "assets/cards/2026-12-22/3_cooper-flagg.png"
+   "line": "39 PTS · 7 REB · 15 AST",
+   "game": "W 117–111 @ SAC",
+   "game_score": 37.7,
+   "image": "assets/cards/2026-12-23/1_cooper-flagg.png"
+  },
+  {
+   "rank": 2,
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "team_name": "Denver Nuggets",
+   "line": "39 PTS · 7 REB · 7 AST",
+   "game": "W 132–110 @ LAL",
+   "game_score": 34.7,
+   "image": "assets/cards/2026-12-23/2_jamal-murray.png"
+  },
+  {
+   "rank": 3,
+   "player": "Aday Mara",
+   "team": "OKC",
+   "team_name": "Oklahoma City Thunder",
+   "line": "25 PTS · 7 REB · 7 AST",
+   "game": "W 108–98 @ NOP",
+   "game_score": 28.6,
+   "image": "assets/cards/2026-12-23/3_aday-mara.png"
   }
  ]
 }

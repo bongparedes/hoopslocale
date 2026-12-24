@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:28+08:00",
+ "updated": "2026-12-24T21:24+08:00",
  "players": [
   {
    "name": "Boogie Ellis",
@@ -7,8 +7,37 @@
    "league_name": "ACB",
    "team": "Joventut Badalona",
    "team_logo": "https://media.api-sports.io/basketball/teams/2334.png",
-   "last": null,
-   "games": 0,
+   "last": {
+    "player": "Boogie Ellis",
+    "date": "2026-12-24",
+    "league": "bcl",
+    "league_name": "Champions League",
+    "team": "Joventut Badalona",
+    "team_logo": "https://media.api-sports.io/basketball/teams/2334.png",
+    "opponent": "Bnei Herzliya",
+    "where": "@",
+    "result": "L",
+    "score": "98–106",
+    "final": true,
+    "status_text": "Final",
+    "dnp": false,
+    "min": "16:38",
+    "pts": 16,
+    "reb": 2,
+    "ast": 2,
+    "stl": null,
+    "blk": null,
+    "fgm": 5,
+    "fga": 9,
+    "tpm": 3,
+    "tpa": 4,
+    "ftm": 3,
+    "fta": 3,
+    "game": "bcl-503274.json",
+    "box": "data/box/bcl-503274.json",
+    "feed_name": "B. Ellis"
+   },
+   "games": 1,
    "averages": {
     "gp": 8,
     "tracked_gp": 0,
@@ -42,35 +71,35 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/410.png",
    "last": {
     "player": "Kamaka Hepa",
-    "date": "2026-12-21",
-    "league": "hrv",
-    "league_name": "Croatian League",
+    "date": "2026-12-24",
+    "league": "bcl",
+    "league_name": "Champions League",
     "team": "Cibona",
     "team_logo": "https://media.api-sports.io/basketball/teams/410.png",
-    "opponent": "Alkar",
-    "where": "vs",
-    "result": "W",
-    "score": "71–70",
+    "opponent": "Galatasaray",
+    "where": "@",
+    "result": "L",
+    "score": "56–85",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "20:09",
-    "pts": 6,
-    "reb": 4,
-    "ast": 1,
+    "min": "22:26",
+    "pts": 9,
+    "reb": 0,
+    "ast": 0,
     "stl": null,
     "blk": null,
-    "fgm": 2,
-    "fga": 7,
+    "fgm": 4,
+    "fga": 10,
     "tpm": 1,
-    "tpa": 2,
-    "ftm": 1,
-    "fta": 2,
-    "game": "hrv-514089.json",
-    "box": "data/box/hrv-514089.json",
+    "tpa": 5,
+    "ftm": 0,
+    "fta": 0,
+    "game": "bcl-503301.json",
+    "box": "data/box/bcl-503301.json",
     "feed_name": "K. Hepa"
    },
-   "games": 1,
+   "games": 2,
    "averages": {
     "gp": 11,
     "tracked_gp": 0,
@@ -99,35 +128,35 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/534.png",
    "last": {
     "player": "Kihei Clark",
-    "date": "2026-12-20",
-    "league": "bbl",
-    "league_name": "BBL",
+    "date": "2026-12-24",
+    "league": "bcl",
+    "league_name": "Champions League",
     "team": "Vechta",
     "team_logo": "https://media.api-sports.io/basketball/teams/534.png",
-    "opponent": "Alba Berlin",
-    "where": "@",
-    "result": "L",
-    "score": "88–102",
+    "opponent": "Spartak Subotica",
+    "where": "vs",
+    "result": "W",
+    "score": "100–91",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "16:31",
-    "pts": 0,
+    "min": "11:31",
+    "pts": 9,
     "reb": 0,
-    "ast": 5,
+    "ast": 1,
     "stl": null,
     "blk": null,
-    "fgm": 0,
-    "fga": 3,
-    "tpm": 0,
-    "tpa": 1,
-    "ftm": 0,
-    "fta": 0,
-    "game": "bbl-509385.json",
-    "box": "data/box/bbl-509385.json",
+    "fgm": 3,
+    "fga": 6,
+    "tpm": 1,
+    "tpa": 2,
+    "ftm": 2,
+    "fta": 2,
+    "game": "bcl-523232.json",
+    "box": "data/box/bcl-523232.json",
     "feed_name": "K. Clark"
    },
-   "games": 1,
+   "games": 2,
    "averages": {
     "gp": 6,
     "tracked_gp": 0,
@@ -178,6 +207,96 @@
   }
  ],
  "games": [
+  {
+   "player": "Kihei Clark",
+   "date": "2026-12-24",
+   "league": "bcl",
+   "league_name": "Champions League",
+   "team": "Vechta",
+   "team_logo": "https://media.api-sports.io/basketball/teams/534.png",
+   "opponent": "Spartak Subotica",
+   "where": "vs",
+   "result": "W",
+   "score": "100–91",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "11:31",
+   "pts": 9,
+   "reb": 0,
+   "ast": 1,
+   "stl": null,
+   "blk": null,
+   "fgm": 3,
+   "fga": 6,
+   "tpm": 1,
+   "tpa": 2,
+   "ftm": 2,
+   "fta": 2,
+   "game": "bcl-523232.json",
+   "box": "data/box/bcl-523232.json",
+   "feed_name": "K. Clark"
+  },
+  {
+   "player": "Kamaka Hepa",
+   "date": "2026-12-24",
+   "league": "bcl",
+   "league_name": "Champions League",
+   "team": "Cibona",
+   "team_logo": "https://media.api-sports.io/basketball/teams/410.png",
+   "opponent": "Galatasaray",
+   "where": "@",
+   "result": "L",
+   "score": "56–85",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "22:26",
+   "pts": 9,
+   "reb": 0,
+   "ast": 0,
+   "stl": null,
+   "blk": null,
+   "fgm": 4,
+   "fga": 10,
+   "tpm": 1,
+   "tpa": 5,
+   "ftm": 0,
+   "fta": 0,
+   "game": "bcl-503301.json",
+   "box": "data/box/bcl-503301.json",
+   "feed_name": "K. Hepa"
+  },
+  {
+   "player": "Boogie Ellis",
+   "date": "2026-12-24",
+   "league": "bcl",
+   "league_name": "Champions League",
+   "team": "Joventut Badalona",
+   "team_logo": "https://media.api-sports.io/basketball/teams/2334.png",
+   "opponent": "Bnei Herzliya",
+   "where": "@",
+   "result": "L",
+   "score": "98–106",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "16:38",
+   "pts": 16,
+   "reb": 2,
+   "ast": 2,
+   "stl": null,
+   "blk": null,
+   "fgm": 5,
+   "fga": 9,
+   "tpm": 3,
+   "tpa": 4,
+   "ftm": 3,
+   "fta": 3,
+   "game": "bcl-503274.json",
+   "box": "data/box/bcl-503274.json",
+   "feed_name": "B. Ellis"
+  },
   {
    "player": "Kamaka Hepa",
    "date": "2026-12-21",
@@ -279,6 +398,48 @@
      "Kamaka Hepa"
     ]
    }
+  },
+  "bcl|Cibona": {
+   "bcl-503301.json": {
+    "date": "2026-12-24",
+    "listed": [
+     "Kamaka Hepa"
+    ]
+   }
+  },
+  "bcl|Galatasaray": {
+   "bcl-503301.json": {
+    "date": "2026-12-24",
+    "listed": []
+   }
+  },
+  "bcl|Joventut Badalona": {
+   "bcl-503274.json": {
+    "date": "2026-12-24",
+    "listed": [
+     "Boogie Ellis"
+    ]
+   }
+  },
+  "bcl|Bnei Herzliya": {
+   "bcl-503274.json": {
+    "date": "2026-12-24",
+    "listed": []
+   }
+  },
+  "bcl|Spartak Subotica": {
+   "bcl-523232.json": {
+    "date": "2026-12-24",
+    "listed": []
+   }
+  },
+  "bcl|Vechta": {
+   "bcl-523232.json": {
+    "date": "2026-12-24",
+    "listed": [
+     "Kihei Clark"
+    ]
+   }
   }
  },
  "team_logos": {
@@ -287,6 +448,12 @@
   "bbl|Vechta": "https://media.api-sports.io/basketball/teams/534.png",
   "bbl|Alba Berlin": "https://media.api-sports.io/basketball/teams/519.png",
   "hrv|Alkar": "https://media.api-sports.io/basketball/teams/409.png",
-  "hrv|Cibona": "https://media.api-sports.io/basketball/teams/410.png"
+  "hrv|Cibona": "https://media.api-sports.io/basketball/teams/410.png",
+  "bcl|Cibona": "https://media.api-sports.io/basketball/teams/410.png",
+  "bcl|Galatasaray": "https://media.api-sports.io/basketball/teams/1271.png",
+  "bcl|Joventut Badalona": "https://media.api-sports.io/basketball/teams/2334.png",
+  "bcl|Bnei Herzliya": "https://media.api-sports.io/basketball/teams/1566.png",
+  "bcl|Spartak Subotica": "https://media.api-sports.io/basketball/teams/1670.png",
+  "bcl|Vechta": "https://media.api-sports.io/basketball/teams/534.png"
  }
 }

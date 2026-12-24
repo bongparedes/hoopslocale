@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:28+08:00",
+ "updated": "2026-12-24T21:24+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -128,46 +128,46 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/1111.png",
    "last": {
     "player": "Ethan Alvano",
-    "date": "2026-12-19",
+    "date": "2026-12-24",
     "league": "kbl",
     "league_name": "KBL",
     "team": "Wonju DB",
     "team_logo": "https://media.api-sports.io/basketball/teams/1111.png",
-    "opponent": "Seoul Knights",
+    "opponent": "KCC Egis",
     "where": "@",
     "result": "L",
-    "score": "83–85",
+    "score": "84–101",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "32:36",
-    "pts": 25,
-    "reb": 3,
-    "ast": 7,
+    "min": "32:54",
+    "pts": 15,
+    "reb": 7,
+    "ast": 5,
     "stl": null,
     "blk": null,
-    "fgm": 8,
-    "fga": 14,
-    "tpm": 4,
+    "fgm": 5,
+    "fga": 15,
+    "tpm": 1,
     "tpa": 6,
-    "ftm": 5,
+    "ftm": 4,
     "fta": 5,
-    "game": "kbl-512142.json",
-    "box": "data/box/kbl-512142.json",
+    "game": "kbl-512150.json",
+    "box": "data/box/kbl-512150.json",
     "feed_name": "Albano Ethan"
    },
-   "games": 9,
+   "games": 10,
    "averages": {
-    "gp": 22,
-    "tracked_gp": 0,
-    "since": null,
+    "gp": 23,
+    "tracked_gp": 1,
+    "since": "2026-12-24",
     "min": 33.9,
-    "pts": 18.2,
-    "reb": 4.0,
-    "ast": 7.2,
-    "fg_pct": 43.8,
-    "tp_pct": 25.2,
-    "ft_pct": 86.5,
+    "pts": 18.1,
+    "reb": 4.1,
+    "ast": 7.1,
+    "fg_pct": 43.3,
+    "tp_pct": 24.8,
+    "ft_pct": 86.2,
     "base": {
      "as_of": "2026-12-20",
      "source": "KBL",
@@ -232,10 +232,10 @@
     }
    },
    "missed": {
-    "count": 7,
+    "count": 8,
     "team": "Anyang JungKwanJang",
     "from": "2026-12-03",
-    "to": "2026-12-20"
+    "to": "2026-12-24"
    }
   },
   {
@@ -417,45 +417,45 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/3173.png",
    "last": {
     "player": "Migs Oczon",
-    "date": "2026-12-20",
+    "date": "2026-12-24",
     "league": "kbl",
     "league_name": "KBL",
     "team": "Suwon KT",
     "team_logo": "https://media.api-sports.io/basketball/teams/3173.png",
-    "opponent": "Seoul Thunders",
-    "where": "@",
+    "opponent": "Anyang JungKwanJang",
+    "where": "vs",
     "result": "L",
-    "score": "76–82",
+    "score": "70–85",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "26:33",
-    "pts": 15,
-    "reb": 5,
-    "ast": 4,
+    "min": "7:31",
+    "pts": 0,
+    "reb": 2,
+    "ast": 1,
     "stl": null,
     "blk": null,
-    "fgm": 5,
-    "fga": 10,
-    "tpm": 4,
-    "tpa": 7,
-    "ftm": 1,
-    "fta": 2,
-    "game": "kbl-512146.json",
-    "box": "data/box/kbl-512146.json",
+    "fgm": 0,
+    "fga": 3,
+    "tpm": 0,
+    "tpa": 2,
+    "ftm": 0,
+    "fta": 0,
+    "game": "kbl-512151.json",
+    "box": "data/box/kbl-512151.json",
     "feed_name": "Oczon Miguel"
    },
-   "games": 6,
+   "games": 7,
    "averages": {
-    "gp": 17,
-    "tracked_gp": 0,
-    "since": null,
-    "min": 25.0,
-    "pts": 12.0,
+    "gp": 18,
+    "tracked_gp": 1,
+    "since": "2026-12-24",
+    "min": 24.0,
+    "pts": 11.3,
     "reb": 2.5,
-    "ast": 2.6,
-    "fg_pct": 42.7,
-    "tp_pct": 34.7,
+    "ast": 2.5,
+    "fg_pct": 40.3,
+    "tp_pct": 32.8,
     "ft_pct": 73.9,
     "base": {
      "as_of": "2026-12-20",
@@ -981,6 +981,66 @@
   }
  ],
  "games": [
+  {
+   "player": "Migs Oczon",
+   "date": "2026-12-24",
+   "league": "kbl",
+   "league_name": "KBL",
+   "team": "Suwon KT",
+   "team_logo": "https://media.api-sports.io/basketball/teams/3173.png",
+   "opponent": "Anyang JungKwanJang",
+   "where": "vs",
+   "result": "L",
+   "score": "70–85",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "7:31",
+   "pts": 0,
+   "reb": 2,
+   "ast": 1,
+   "stl": null,
+   "blk": null,
+   "fgm": 0,
+   "fga": 3,
+   "tpm": 0,
+   "tpa": 2,
+   "ftm": 0,
+   "fta": 0,
+   "game": "kbl-512151.json",
+   "box": "data/box/kbl-512151.json",
+   "feed_name": "Oczon Miguel"
+  },
+  {
+   "player": "Ethan Alvano",
+   "date": "2026-12-24",
+   "league": "kbl",
+   "league_name": "KBL",
+   "team": "Wonju DB",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1111.png",
+   "opponent": "KCC Egis",
+   "where": "@",
+   "result": "L",
+   "score": "84–101",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "32:54",
+   "pts": 15,
+   "reb": 7,
+   "ast": 5,
+   "stl": null,
+   "blk": null,
+   "fgm": 5,
+   "fga": 15,
+   "tpm": 1,
+   "tpa": 6,
+   "ftm": 4,
+   "fta": 5,
+   "game": "kbl-512150.json",
+   "box": "data/box/kbl-512150.json",
+   "feed_name": "Albano Ethan"
+  },
   {
    "player": "SJ Belangel",
    "date": "2026-12-23",
@@ -5344,6 +5404,12 @@
     "listed": [
      "Migs Oczon"
     ]
+   },
+   "kbl-512151.json": {
+    "date": "2026-12-24",
+    "listed": [
+     "Migs Oczon"
+    ]
    }
   },
   "kbl|Seoul Thunders": {
@@ -5756,6 +5822,12 @@
     "listed": [
      "Ethan Alvano"
     ]
+   },
+   "kbl-512150.json": {
+    "date": "2026-12-24",
+    "listed": [
+     "Ethan Alvano"
+    ]
    }
   },
   "kbl|KCC Egis": {
@@ -5801,6 +5873,10 @@
    },
    "kbl-512147.json": {
     "date": "2026-12-21",
+    "listed": []
+   },
+   "kbl-512150.json": {
+    "date": "2026-12-24",
     "listed": []
    }
   },
@@ -5849,6 +5925,10 @@
    },
    "kbl-512144.json": {
     "date": "2026-12-20",
+    "listed": []
+   },
+   "kbl-512151.json": {
+    "date": "2026-12-24",
     "listed": []
    }
   },
