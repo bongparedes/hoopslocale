@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:28+08:00",
+ "updated": "2026-12-25T02:08+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -572,7 +572,7 @@
     "tp_pct": 33.3,
     "ft_pct": 46.5,
     "base": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-25",
      "source": "B.League",
      "gp": 24,
      "official": true
@@ -629,7 +629,7 @@
     "tp_pct": 0.0,
     "ft_pct": 57.4,
     "base": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-25",
      "source": "B.League",
      "gp": 16,
      "official": true
@@ -686,7 +686,7 @@
     "tp_pct": 0.0,
     "ft_pct": 57.1,
     "base": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-25",
      "source": "B.League",
      "gp": 22,
      "official": true
@@ -743,7 +743,7 @@
     "tp_pct": 0.0,
     "ft_pct": 29.4,
     "base": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-25",
      "source": "B.League",
      "gp": 22,
      "official": true
@@ -800,7 +800,7 @@
     "tp_pct": 30.6,
     "ft_pct": 67.3,
     "base": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-25",
      "source": "B.League",
      "gp": 25,
      "official": true
@@ -857,7 +857,7 @@
     "tp_pct": 34.9,
     "ft_pct": 91.9,
     "base": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-25",
      "source": "B.League",
      "gp": 20,
      "official": true
@@ -914,7 +914,7 @@
     "tp_pct": 41.6,
     "ft_pct": 81.4,
     "base": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-25",
      "source": "B.League",
      "gp": 25,
      "official": true
@@ -971,7 +971,7 @@
     "tp_pct": 34.8,
     "ft_pct": 74.0,
     "base": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-25",
      "source": "B.League",
      "gp": 25,
      "official": true
@@ -3078,7 +3078,7 @@
    "ftm": 4,
    "fta": 6,
    "game": "kbl-512128.json",
-   "box": "data/box/kbl-512128.json",
+   "box": null,
    "feed_name": "Belangel Samjosef"
   },
   {
@@ -3108,7 +3108,7 @@
    "ftm": 2,
    "fta": 2,
    "game": "kbl-512128.json",
-   "box": "data/box/kbl-512128.json",
+   "box": null,
    "feed_name": "Albano Ethan"
   },
   {

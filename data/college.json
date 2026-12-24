@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:29+08:00",
+ "updated": "2026-12-25T02:08+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -2138,7 +2138,7 @@
    "ftm": 7,
    "fta": 9,
    "game": "ncaa-6654040.json",
-   "box": "data/box/ncaa-6654040.json",
+   "box": null,
    "feed_name": "Lino Mark"
   },
   {
@@ -2168,7 +2168,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "ncaa-6655853.json",
-   "box": "data/box/ncaa-6655853.json",
+   "box": null,
    "feed_name": "James Sanderson"
   },
   {
@@ -2198,7 +2198,7 @@
    "ftm": 4,
    "fta": 5,
    "game": "ncaa-6653976.json",
-   "box": "data/box/ncaa-6653976.json",
+   "box": null,
    "feed_name": "Jaland Lowe"
   },
   {
@@ -2228,7 +2228,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "ncaa-6665410.json",
-   "box": "data/box/ncaa-6665410.json",
+   "box": null,
    "feed_name": "Caelum Harris"
   },
   {
