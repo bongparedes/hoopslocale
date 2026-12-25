@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:12+08:00",
+ "updated": "2026-12-25T23:30+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -561,20 +561,20 @@
    },
    "games": 11,
    "averages": {
-    "gp": 24,
+    "gp": 25,
     "tracked_gp": 0,
     "since": null,
     "min": 21.0,
-    "pts": 4.5,
-    "reb": 6.0,
-    "ast": 1.5,
-    "fg_pct": 52.4,
+    "pts": 4.6,
+    "reb": 5.9,
+    "ast": 1.6,
+    "fg_pct": 51.7,
     "tp_pct": 33.3,
-    "ft_pct": 46.5,
+    "ft_pct": 44.9,
     "base": {
      "as_of": "2026-12-25",
      "source": "B.League",
-     "gp": 24,
+     "gp": 25,
      "official": true
     }
    },
@@ -960,20 +960,20 @@
    },
    "games": 13,
    "averages": {
-    "gp": 25,
+    "gp": 26,
     "tracked_gp": 0,
     "since": null,
-    "min": 24.7,
-    "pts": 10.6,
-    "reb": 3.1,
-    "ast": 2.0,
-    "fg_pct": 43.4,
-    "tp_pct": 34.8,
-    "ft_pct": 74.0,
+    "min": 24.9,
+    "pts": 10.5,
+    "reb": 3.2,
+    "ast": 1.9,
+    "fg_pct": 43.2,
+    "tp_pct": 34.7,
+    "ft_pct": 75.0,
     "base": {
      "as_of": "2026-12-25",
      "source": "B.League",
-     "gp": 25,
+     "gp": 26,
      "official": true
     }
    },

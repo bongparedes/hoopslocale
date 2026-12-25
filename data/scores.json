@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:12+08:00",
+ "updated": "2026-12-25T23:30+08:00",
  "days": [
   "2026-12-22",
   "2026-12-23",
@@ -932,18 +932,18 @@
      "date": "2026-12-25",
      "time": "7:00 PM",
      "tip": "2026-12-25T19:00+08:00",
-     "status": "live",
-     "status_text": "Quarter 4",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "TNT Tropang 5G",
       "logo": "https://media.api-sports.io/basketball/teams/2776.png",
-      "score": 76
+      "score": 83
      },
      "away": {
       "name": "NLEX Road Warriors",
       "logo": "https://media.api-sports.io/basketball/teams/2771.png",
-      "score": 71
+      "score": 78
      }
     }
    ]
