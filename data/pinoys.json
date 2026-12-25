@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:30+08:00",
+ "updated": "2026-12-26T02:09+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -572,7 +572,7 @@
     "tp_pct": 33.3,
     "ft_pct": 44.9,
     "base": {
-     "as_of": "2026-12-25",
+     "as_of": "2026-12-26",
      "source": "B.League",
      "gp": 25,
      "official": true
@@ -629,7 +629,7 @@
     "tp_pct": 0.0,
     "ft_pct": 57.4,
     "base": {
-     "as_of": "2026-12-25",
+     "as_of": "2026-12-26",
      "source": "B.League",
      "gp": 16,
      "official": true
@@ -686,7 +686,7 @@
     "tp_pct": 0.0,
     "ft_pct": 57.1,
     "base": {
-     "as_of": "2026-12-25",
+     "as_of": "2026-12-26",
      "source": "B.League",
      "gp": 22,
      "official": true
@@ -743,7 +743,7 @@
     "tp_pct": 0.0,
     "ft_pct": 29.4,
     "base": {
-     "as_of": "2026-12-25",
+     "as_of": "2026-12-26",
      "source": "B.League",
      "gp": 22,
      "official": true
@@ -800,7 +800,7 @@
     "tp_pct": 30.6,
     "ft_pct": 67.3,
     "base": {
-     "as_of": "2026-12-25",
+     "as_of": "2026-12-26",
      "source": "B.League",
      "gp": 25,
      "official": true
@@ -857,7 +857,7 @@
     "tp_pct": 34.9,
     "ft_pct": 91.9,
     "base": {
-     "as_of": "2026-12-25",
+     "as_of": "2026-12-26",
      "source": "B.League",
      "gp": 20,
      "official": true
@@ -914,7 +914,7 @@
     "tp_pct": 41.6,
     "ft_pct": 81.4,
     "base": {
-     "as_of": "2026-12-25",
+     "as_of": "2026-12-26",
      "source": "B.League",
      "gp": 25,
      "official": true
@@ -971,7 +971,7 @@
     "tp_pct": 34.7,
     "ft_pct": 75.0,
     "base": {
-     "as_of": "2026-12-25",
+     "as_of": "2026-12-26",
      "source": "B.League",
      "gp": 26,
      "official": true
@@ -3168,7 +3168,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "bleague-504832.json",
-   "box": "data/box/bleague-504832.json",
+   "box": null,
    "feed_name": "M. Phillips"
   },
   {
@@ -3198,7 +3198,7 @@
    "ftm": 5,
    "fta": 9,
    "game": "bleague-504828.json",
-   "box": "data/box/bleague-504828.json",
+   "box": null,
    "feed_name": "Sotto Kai"
   },
   {
@@ -3228,7 +3228,7 @@
    "ftm": 2,
    "fta": 3,
    "game": "kbl-512129.json",
-   "box": "data/box/kbl-512129.json",
+   "box": null,
    "feed_name": "A. Tolentino"
   },
   {
@@ -3258,7 +3258,7 @@
    "ftm": 3,
    "fta": 4,
    "game": "bleague-504829.json",
-   "box": "data/box/bleague-504829.json",
+   "box": null,
    "feed_name": "A. Edu"
   },
   {
