@@ -1,37 +1,37 @@
 {
- "date": "2026-12-23",
- "date_label": "December 23, 2026",
- "complete": true,
+ "date": "2026-12-25",
+ "date_label": "December 25, 2026",
+ "complete": false,
  "cards": [
   {
    "rank": 1,
-   "player": "Cooper Flagg",
-   "team": "DAL",
-   "team_name": "Dallas Mavericks",
-   "line": "39 PTS · 7 REB · 15 AST",
-   "game": "W 117–111 @ SAC",
-   "game_score": 37.7,
-   "image": "assets/cards/2026-12-23/1_cooper-flagg.png"
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "team_name": "San Antonio Spurs",
+   "line": "41 PTS · 13 REB · 0 AST",
+   "game": "W 93–91 @ NYK",
+   "game_score": 29.9,
+   "image": "assets/cards/2026-12-25/1_victor-wembanyama.png"
   },
   {
    "rank": 2,
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "team_name": "Denver Nuggets",
-   "line": "39 PTS · 7 REB · 7 AST",
-   "game": "W 132–110 @ LAL",
-   "game_score": 34.7,
-   "image": "assets/cards/2026-12-23/2_jamal-murray.png"
+   "player": "Jalen Brunson",
+   "team": "NYK",
+   "team_name": "New York Knicks",
+   "line": "32 PTS · 7 REB · 5 AST",
+   "game": "L 91–93 vs SAS",
+   "game_score": 21.7,
+   "image": "assets/cards/2026-12-25/2_jalen-brunson.png"
   },
   {
    "rank": 3,
-   "player": "Aday Mara",
-   "team": "OKC",
-   "team_name": "Oklahoma City Thunder",
-   "line": "25 PTS · 7 REB · 7 AST",
-   "game": "W 108–98 @ NOP",
-   "game_score": 28.6,
-   "image": "assets/cards/2026-12-23/3_aday-mara.png"
+   "player": "Karl-Anthony Towns",
+   "team": "NYK",
+   "team_name": "New York Knicks",
+   "line": "15 PTS · 11 REB · 2 AST",
+   "game": "L 91–93 vs SAS",
+   "game_score": 13.9,
+   "image": "assets/cards/2026-12-25/3_karl-anthony-towns.png"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:09+08:00",
+ "updated": "2026-12-26T04:25+08:00",
  "days": [
   "2026-12-23",
   "2026-12-24",
@@ -450,20 +450,20 @@
      "date": "2026-12-26",
      "time": "1:00 AM",
      "tip": "2026-12-26T01:00+08:00",
-     "status": "live",
-     "status_text": "Q2 2:08",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "New York Knicks",
       "code": "NYK",
       "logo": "https://cdn.nba.com/logos/nba/1610612752/global/L/logo.svg",
-      "score": 35
+      "score": 91
      },
      "away": {
       "name": "San Antonio Spurs",
       "code": "SAS",
       "logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
-      "score": 47
+      "score": 93
      },
      "us_date": "2026-12-25",
      "box": "data/box/nba-0022600010.json"
@@ -474,22 +474,23 @@
      "date": "2026-12-26",
      "time": "3:30 AM",
      "tip": "2026-12-26T03:30+08:00",
-     "status": "upcoming",
-     "status_text": "3:30 AM PHT",
+     "status": "live",
+     "status_text": "Q2 8:11",
      "round": "",
      "home": {
       "name": "Boston Celtics",
       "code": "BOS",
       "logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg",
-      "score": null
+      "score": 40
      },
      "away": {
       "name": "Miami Heat",
       "code": "MIA",
       "logo": "https://cdn.nba.com/logos/nba/1610612748/global/L/logo.svg",
-      "score": null
+      "score": 27
      },
-     "us_date": "2026-12-25"
+     "us_date": "2026-12-25",
+     "box": "data/box/nba-0022600011.json"
     },
     {
      "id": "0022600012",
