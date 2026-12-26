@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:11+08:00",
+ "updated": "2026-12-27T03:17+08:00",
  "days": [
   "2026-12-24",
   "2026-12-25",
@@ -498,22 +498,23 @@
      "date": "2026-12-27",
      "time": "2:00 AM",
      "tip": "2026-12-27T02:00+08:00",
-     "status": "upcoming",
-     "status_text": "2:00 AM PHT",
+     "status": "live",
+     "status_text": "Half",
      "round": "",
      "home": {
       "name": "Washington Wizards",
       "code": "WAS",
       "logo": "https://cdn.nba.com/logos/nba/1610612764/global/L/logo.svg",
-      "score": null
+      "score": 64
      },
      "away": {
       "name": "Portland Trail Blazers",
       "code": "POR",
       "logo": "https://cdn.nba.com/logos/nba/1610612757/global/L/logo.svg",
-      "score": null
+      "score": 56
      },
-     "us_date": "2026-12-26"
+     "us_date": "2026-12-26",
+     "box": "data/box/nba-0022600438.json"
     },
     {
      "id": "0022600439",
