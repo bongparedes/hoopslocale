@@ -1,37 +1,37 @@
 {
  "date": "2026-12-25",
  "date_label": "December 25, 2026",
- "complete": false,
+ "complete": true,
  "cards": [
   {
    "rank": 1,
+   "player": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "team_name": "Oklahoma City Thunder",
+   "line": "38 PTS · 4 REB · 7 AST",
+   "game": "W 114–107 @ MIN",
+   "game_score": 33.7,
+   "image": "assets/cards/2026-12-25/1_shai-gilgeous-alexander.png"
+  },
+  {
+   "rank": 2,
    "player": "Victor Wembanyama",
    "team": "SAS",
    "team_name": "San Antonio Spurs",
    "line": "41 PTS · 13 REB · 0 AST",
    "game": "W 93–91 @ NYK",
    "game_score": 29.9,
-   "image": "assets/cards/2026-12-25/1_victor-wembanyama.png"
-  },
-  {
-   "rank": 2,
-   "player": "Jalen Brunson",
-   "team": "NYK",
-   "team_name": "New York Knicks",
-   "line": "32 PTS · 7 REB · 5 AST",
-   "game": "L 91–93 vs SAS",
-   "game_score": 21.7,
-   "image": "assets/cards/2026-12-25/2_jalen-brunson.png"
+   "image": "assets/cards/2026-12-25/2_victor-wembanyama.png"
   },
   {
    "rank": 3,
-   "player": "Karl-Anthony Towns",
-   "team": "NYK",
-   "team_name": "New York Knicks",
-   "line": "15 PTS · 11 REB · 2 AST",
-   "game": "L 91–93 vs SAS",
-   "game_score": 13.9,
-   "image": "assets/cards/2026-12-25/3_karl-anthony-towns.png"
+   "player": "Nikola Jokić",
+   "team": "DEN",
+   "team_name": "Denver Nuggets",
+   "line": "22 PTS · 14 REB · 14 AST",
+   "game": "W 116–108 @ GSW",
+   "game_score": 29.2,
+   "image": "assets/cards/2026-12-25/3_nikola-jokic.png"
   }
  ]
 }
