@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:43+08:00",
+ "updated": "2026-12-27T01:11+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -2078,7 +2078,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "ncaa-6653106.json",
-   "box": "data/box/ncaa-6653106.json",
+   "box": null,
    "feed_name": "Terrence Hill Jr."
   },
   {
@@ -2108,7 +2108,7 @@
    "ftm": 2,
    "fta": 3,
    "game": "ncaa-6655565.json",
-   "box": "data/box/ncaa-6655565.json",
+   "box": null,
    "feed_name": "Bryce Quinet"
   },
   {
