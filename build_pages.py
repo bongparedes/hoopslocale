@@ -5,6 +5,7 @@ Turns what you write in the online editor (/admin) into website pages.
 
 Columns
   Reads   website/columns/posts/*.md
+          website/series/<series>/*.md        (dated series, e.g. Pinoy Hoopers Abroad)
   Makes   website/columns/<name>/index.html   (one page per column)
           website/columns/index.html          (list of all columns)
           website/data/columns.json           (latest columns, for the homepage)
@@ -25,7 +26,7 @@ import os
 import re
 import shutil
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from urllib.parse import quote
@@ -39,6 +40,11 @@ PROJECT = Path(__file__).parent
 SITE = PROJECT / "website"
 POSTS = SITE / "columns" / "posts"
 OUT = SITE / "columns"
+# Dated series: issues share one name, and the title is made from it plus the publish date,
+# e.g. "Pinoy Hoopers Abroad: December 29, 2026". Folder in website/series -> name.
+SERIES = {"pinoy-hoopers-abroad": "Pinoy Hoopers Abroad"}
+SERIES_DIR = SITE / "series"
+MANILA = timezone(timedelta(hours=8))
 DATA = SITE / "data" / "columns.json"
 MEDIA_POSTS = SITE / "media" / "posts"
 MEDIA_OUT = SITE / "media"
@@ -49,6 +55,16 @@ HOMEPAGE_MEDIA_COUNT = 4
 # Set HL_PREVIEW_DRAFTS=1 to include drafts (marked "DRAFT PREVIEW") when checking on this PC.
 # Never set on Netlify, so drafts never go live.
 PREVIEW_DRAFTS = os.environ.get("HL_PREVIEW_DRAFTS") == "1"
+
+
+def parse_date(text):
+    """The editor saves dates the way its form shows them ("December 29, 2026 9:00 AM"); older posts use ISO."""
+    for style in ("%B %d, %Y %I:%M %p", "%B %d, %Y"):
+        try:
+            return datetime.strptime(text.strip(), style)
+        except ValueError:
+            pass
+    return datetime.fromisoformat(text.strip().replace("Z", "+00:00"))
 
 
 def read_post(path):
@@ -62,7 +78,7 @@ def read_post(path):
     meta["slug"] = path.stem
     when = meta.get("date")
     if isinstance(when, str):
-        when = datetime.fromisoformat(when.replace("Z", "+00:00"))
+        when = parse_date(when)
     elif isinstance(when, date) and not isinstance(when, datetime):
         when = datetime(when.year, when.month, when.day)
     meta["date"] = when or datetime.fromtimestamp(path.stat().st_mtime)
@@ -71,6 +87,28 @@ def read_post(path):
 
 def nice_date(when):
     return f"{when:%B} {when.day}, {when.year}"
+
+
+def read_series_post(path, name):
+    """An issue of a dated series: same as a column, but titled with the series name and its date."""
+    post = read_post(path)
+    if post["date"].tzinfo:
+        post["date"] = post["date"].astimezone(MANILA)
+    post["series"] = name
+    post["title"] = f"{name}: {nice_date(post['date'])}"
+    return post
+
+
+def homepage_picks(posts):
+    """The newest columns, with only the latest issue of each series so longer columns stay visible."""
+    picks, seen = [], set()
+    for post in posts:
+        if post.get("series"):
+            if post["series"] in seen:
+                continue
+            seen.add(post["series"])
+        picks.append(post)
+    return picks[:HOMEPAGE_COUNT]
 
 
 def credit_line(cover):
@@ -312,9 +350,12 @@ def build_media(problems):
 def main():
     POSTS.mkdir(parents=True, exist_ok=True)
     posts, problems = [], []
-    for path in sorted(POSTS.glob("*.md")):
+    sources = [(path, None) for path in sorted(POSTS.glob("*.md"))]
+    for folder, name in SERIES.items():
+        sources += [(path, name) for path in sorted((SERIES_DIR / folder).glob("*.md"))]
+    for path, series in sources:
         try:
-            post = read_post(path)
+            post = read_series_post(path, series) if series else read_post(path)
         except Exception as problem:
             problems.append(f"{path.name}: {problem}")
             continue
@@ -352,7 +393,7 @@ def main():
         {"title": p["title"], "url": f"/columns/{p['slug']}/", "date": nice_date(p["date"]),
          "author": p.get("author") or "Hoopslocale", "summary": p.get("summary") or "",
          "image": (p.get("cover") or {}).get("image"), "alt": (p.get("cover") or {}).get("alt") or ""}
-        for p in posts[:HOMEPAGE_COUNT]
+        for p in homepage_picks(posts)
     ], ensure_ascii=False, indent=1), encoding="utf-8")
 
     print(f"Built {len(posts)} column page(s) in {OUT}")

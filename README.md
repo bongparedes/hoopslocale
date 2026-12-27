@@ -179,6 +179,9 @@ averages, latest game and last few games, and opens the full box score on a tap.
 - **Columns** are saved in `website\columns\posts\`. Each cover photo has fields for its credit,
   licence and source link, shown under the photo. A YouTube, TikTok, Spotify or Apple Podcasts
   link on a line by itself inside a column becomes a player.
+- **Pinoy Hoopers Abroad** (weekly, every Tuesday) has its own form in the editor, with no title to
+  type: each issue is titled with its publish date. Saved in `website\series\pinoy-hoopers-abroad\`
+  and listed with the columns; the homepage shows only the latest issue.
 - **Watch & Listen** entries (TikToks, YouTube videos/Shorts/playlists, Spotify or Apple Podcasts
   episodes and shows, or an uploaded MP3/MP4) are saved in `website\media\posts\`. They appear on
   the `/media/` page (with Videos / Shorts & TikToks / Podcasts filters) and the newest 4 on the

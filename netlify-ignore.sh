@@ -39,7 +39,7 @@ while IFS=$'	' read -r status f; do
     website/images/uploads/*)
       if [ "$status" = "A" ]; then continue; fi
       echo "Changed: $f (photo replaced or deleted): building."; exit 1 ;;
-    website/columns/posts/*.md|website/media/posts/*.md) ;;
+    website/columns/posts/*.md|website/series/*/*.md|website/media/posts/*.md) ;;
     # Used only by the GitHub data job or this PC, never by the Netlify build (build_pages.py,
     # embeds.py, requirements-site.txt, netlify.toml and website/ are NOT in this list):
     fetch_scores.py|ncaa.py|pinoys.py|boxscores.py|card.py|make_cards.py|fetch_stats.py|deploy_preview.py|\
