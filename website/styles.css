@@ -234,9 +234,13 @@ a { color: inherit; }
 .bx-table tbody tr + tr { border-top: 1px solid #F6E3D8; }
 .bx-table tr.last-starter { border-bottom: 2px solid var(--soft-white); }
 .bx-table tfoot { border-top: 2px solid var(--orange); font-weight: 800; }
-.bx-name { display: block; font-weight: 700; }
+.bx-name { display: block; font-weight: 500; }
 .bx-meta { display: block; font-size: .7rem; color: var(--muted); font-weight: 600; }
 .bx-pts { font-weight: 900; color: var(--orange); }
+/* Filipino players: name and every stat in bold; everyone else in regular weight */
+.bx-team tbody .bx-pts { font-weight: 600; }
+.bx-team tbody .bx-pinoy td, .bx-team tbody .bx-pinoy .bx-name { font-weight: 900; }
+.bx-dnp .bx-pinoy { font-weight: 900; color: var(--ink); }
 .bx-linescore th[scope="row"] { font-weight: 800; }
 .bx-dnp { margin-top: 8px; font-size: .8rem; color: var(--muted); }
 .bx-credit { margin: 24px 24px 0; font-size: .75rem; color: var(--muted); }

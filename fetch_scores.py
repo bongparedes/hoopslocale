@@ -383,6 +383,44 @@ def update_box_scores(all_games, problems):
           + (f", {skipped} waiting for the next run" if skipped else ""))
 
 
+def mark_pinoys():
+    """Put "pinoy": true on our players (all four player files) in every saved box score, so the
+    website shows their names and stats in bold. Names are matched the same way as for the Pinoy
+    sections. In FIBA games, any listed player counts when he's on the Philippine team."""
+    lookup, everyone = {}, set()
+    for group in pinoys.GROUPS.values():
+        if group["players"].exists():
+            players, found = pinoys.load_players(group["players"])
+            for key, who in found.items():
+                lookup.setdefault(key, []).extend(who)
+            everyone.update(form for p in players for form in pinoys.name_forms(p))
+    college = ncaa.load_players()
+    in_college = ncaa._lookup(college)
+    everyone.update(pinoys._norm(n) for p in college for n in [p["name"]] + p.get("other_names", []))
+
+    def ours(league, team, name):
+        if league == ncaa.LEAGUE_KEY:
+            return (ncaa.school_key(team), ncaa.name_key(name)) in in_college
+        if league == "fiba":
+            return "philippines" in team.lower() and pinoys._norm(name) in everyone
+        return any(pinoys._team_ok(p, team) for p in lookup.get((league, pinoys._norm(name)), []))
+
+    marked = 0
+    for path in BOX_FOLDER.glob("*.json"):
+        text = path.read_text(encoding="utf-8")
+        box = json.loads(text)
+        for team in box["teams"]:
+            for player in team["players"]:
+                player.pop("pinoy", None)  # start clean, in case someone was taken off a list
+                if ours(path.name.split("-", 1)[0], team["name"], player["name"]):
+                    player["pinoy"] = True
+                    marked += 1
+        new = json.dumps(box, ensure_ascii=False)
+        if new != text:
+            path.write_text(new, encoding="utf-8")
+    print(f"  Box scores: {marked} line(s) of Filipino players marked in bold")
+
+
 def clean_old_box_scores(keep_days=14):
     """Delete box scores of games more than two weeks old so the folder doesn't grow forever.
     Uses the game date saved inside each file (file dates aren't reliable on GitHub's servers,
@@ -485,6 +523,12 @@ def main():
         ncaa.update()
     except Exception as problem:
         problems.append(f"Pinoy College: {problem}")
+
+    # After everything above has saved its box scores: mark our players in them (shown in bold)
+    try:
+        mark_pinoys()
+    except Exception as problem:
+        problems.append(f"Marking Filipino players in box scores: {problem}")
 
     for problem in problems:
         print(f"  Problem: {problem}")

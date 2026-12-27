@@ -17,8 +17,11 @@
     {"name": "Daniel Johnson",      "school": "Montana St."},
     {"name": "Uriah Tenette",       "school": "New Mexico"},
     {"name": "Connor Sevilla",      "school": "UC Davis"},
+    {"name": "Raymar Gonzales",     "school": "San Diego St."},
+    {"name": "Brayde Kuykendall",   "school": "Santa Clara"},
     {"name": "Jacob Thompson",      "school": "Jefferson",  "division": "d2"},
     {"name": "Caelum Harris",       "school": "Mars Hill",  "division": "d2"},
+    {"name": "Tyler Bailey",        "school": "Cal St. San Marcos", "division": "d2"},
     {"name": "Alex Konov",          "school": "Stockton",   "division": "d3"}
   ]
 }

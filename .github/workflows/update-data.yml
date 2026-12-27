@@ -2,6 +2,7 @@
 #
 # Makes last night's NBA cards, updates scores, box scores and the Pinoy sections, and publishes them
 # to the "gh-pages" branch, which GitHub Pages serves at https://bongparedes.github.io/hoopslocale/
+# It also marks the Filipino players in every box score, which the website shows in bold.
 # The website (on Netlify) reads its live data from there, so these updates use no Netlify credits.
 #
 # Runs at 2 PM, 4 PM, 8 PM and 11 PM Manila time. To run it now: GitHub -> Actions ->

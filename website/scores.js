@@ -96,8 +96,13 @@
     const hasStarters = t.players.some(p => p.starter);
     const played = t.players.filter(p => !p.dnp);
     const dnp = t.players.filter(p => p.dnp);
+    // p.pinoy (set by fetch_scores.py): Filipino imports and Filipino-heritage players, shown in bold
+    const rowClass = (p, i) => [
+      hasStarters && p.starter && !(t.players[i + 1] || {}).starter && 'last-starter',
+      p.pinoy && 'bx-pinoy',
+    ].filter(Boolean).join(' ');
     const row = (p, i) => `
-      <tr${hasStarters && p.starter && !(t.players[i + 1] || {}).starter ? ' class="last-starter"' : ''}>
+      <tr class="${rowClass(p, i)}">
         <th scope="row"><span class="bx-name">${esc(p.name)}</span>${p.num || p.pos ? `<span class="bx-meta">${esc([p.num && '#' + p.num, p.pos].filter(Boolean).join(' · '))}</span>` : ''}</th>
         ${cols.map(c => `<td${c === 'pts' ? ' class="bx-pts"' : ''}>${esc(COLS[c][1](p))}</td>`).join('')}
       </tr>`;
@@ -112,7 +117,7 @@
             <tfoot><tr><th scope="row">Team</th>${cols.map(c => `<td${c === 'pts' ? ' class="bx-pts"' : ''}>${esc(COLS[c][1](totals))}</td>`).join('')}</tr></tfoot>
           </table>
         </div>
-        ${dnp.length ? `<p class="bx-dnp"><b>Did not play:</b> ${dnp.map(p => esc(p.name)).join(', ')}</p>` : ''}
+        ${dnp.length ? `<p class="bx-dnp"><b>Did not play:</b> ${dnp.map(p => p.pinoy ? `<strong class="bx-pinoy">${esc(p.name)}</strong>` : esc(p.name)).join(', ')}</p>` : ''}
       </section>`;
   }
 
