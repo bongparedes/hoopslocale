@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:07+08:00",
+ "updated": "2026-12-28T00:59+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -305,7 +305,7 @@
     "ftm": 0,
     "fta": 0,
     "game": "ncaa-6653337.json",
-    "box": "data/box/ncaa-6653337.json",
+    "box": null,
     "feed_name": "Andy Gemao"
    },
    "games": 6,
@@ -747,6 +747,113 @@
    "missed": null
   },
   {
+   "name": "Raymar Gonzales",
+   "league": "ncaa",
+   "league_name": "NCAA D1",
+   "team": "San Diego St.",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/san-diego-st.svg",
+   "last": {
+    "player": "Raymar Gonzales",
+    "date": "2026-11-19",
+    "league": "ncaa",
+    "league_name": "NCAA",
+    "team": "San Diego St.",
+    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/san-diego-st.svg",
+    "opponent": "Texas Southern",
+    "where": "vs",
+    "result": "W",
+    "score": "97–51",
+    "final": true,
+    "status_text": "Final",
+    "dnp": false,
+    "min": "3:06",
+    "pts": 0,
+    "reb": 0,
+    "ast": 0,
+    "stl": 1,
+    "blk": 0,
+    "fgm": 0,
+    "fga": 2,
+    "tpm": 0,
+    "tpa": 2,
+    "ftm": 0,
+    "fta": 0,
+    "game": "ncaa-6652064.json",
+    "box": null,
+    "feed_name": "Raymar Gonzales"
+   },
+   "games": 2,
+   "averages": {
+    "gp": 2,
+    "tracked_gp": 2,
+    "since": "2026-11-04",
+    "min": 2.1,
+    "pts": 0.0,
+    "reb": 0.0,
+    "ast": 0.0,
+    "fg_pct": 0.0,
+    "tp_pct": 0.0,
+    "ft_pct": null
+   },
+   "missed": {
+    "count": 3,
+    "team": "San Diego St.",
+    "from": "2026-11-25",
+    "to": "2026-11-28"
+   }
+  },
+  {
+   "name": "Brayde Kuykendall",
+   "league": "ncaa",
+   "league_name": "NCAA D1",
+   "team": "Santa Clara",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/santa-clara.svg",
+   "last": {
+    "player": "Brayde Kuykendall",
+    "date": "2026-11-29",
+    "league": "ncaa",
+    "league_name": "NCAA",
+    "team": "Santa Clara",
+    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/santa-clara.svg",
+    "opponent": "Utah Tech",
+    "where": "vs",
+    "result": "W",
+    "score": "79–52",
+    "final": true,
+    "status_text": "Final",
+    "dnp": false,
+    "min": "2:24",
+    "pts": 2,
+    "reb": 2,
+    "ast": 0,
+    "stl": 0,
+    "blk": 0,
+    "fgm": 1,
+    "fga": 2,
+    "tpm": 0,
+    "tpa": 1,
+    "ftm": 0,
+    "fta": 0,
+    "game": "ncaa-6655264.json",
+    "box": null,
+    "feed_name": "Brayde Kuykendall"
+   },
+   "games": 4,
+   "averages": {
+    "gp": 4,
+    "tracked_gp": 4,
+    "since": "2026-11-03",
+    "min": 2.6,
+    "pts": 2.0,
+    "reb": 0.8,
+    "ast": 0.2,
+    "fg_pct": 66.7,
+    "tp_pct": 0.0,
+    "ft_pct": 100.0
+   },
+   "missed": null
+  },
+  {
    "name": "Jacob Thompson",
    "league": "ncaa",
    "league_name": "NCAA D2",
@@ -850,6 +957,57 @@
     "fg_pct": 48.9,
     "tp_pct": 40.0,
     "ft_pct": 70.0
+   },
+   "missed": null
+  },
+  {
+   "name": "Tyler Bailey",
+   "league": "ncaa",
+   "league_name": "NCAA D2",
+   "team": "Cal St. San Marcos",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/cal-st-san-marcos.svg",
+   "last": {
+    "player": "Tyler Bailey",
+    "date": "2026-11-29",
+    "league": "ncaa",
+    "league_name": "NCAA",
+    "team": "Cal St. San Marcos",
+    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/cal-st-san-marcos.svg",
+    "opponent": "Grace (CA)",
+    "where": "vs",
+    "result": "W",
+    "score": "60–53",
+    "final": true,
+    "status_text": "Final",
+    "dnp": false,
+    "min": "1:42",
+    "pts": 0,
+    "reb": 0,
+    "ast": 0,
+    "stl": 0,
+    "blk": 0,
+    "fgm": 0,
+    "fga": 2,
+    "tpm": 0,
+    "tpa": 1,
+    "ftm": 0,
+    "fta": 0,
+    "game": "ncaa-6677422.json",
+    "box": null,
+    "feed_name": "Tyler Bailey"
+   },
+   "games": 4,
+   "averages": {
+    "gp": 4,
+    "tracked_gp": 4,
+    "since": "2026-11-03",
+    "min": 4.9,
+    "pts": 1.2,
+    "reb": 0.8,
+    "ast": 0.0,
+    "fg_pct": 40.0,
+    "tp_pct": 50.0,
+    "ft_pct": null
    },
    "missed": null
   },
@@ -1838,7 +1996,7 @@
    "ftm": 1,
    "fta": 2,
    "game": "ncaa-6653471.json",
-   "box": "data/box/ncaa-6653471.json",
+   "box": null,
    "feed_name": "Uriah Tenette"
   },
   {
@@ -1868,7 +2026,7 @@
    "ftm": 8,
    "fta": 11,
    "game": "ncaa-6655495.json",
-   "box": "data/box/ncaa-6655495.json",
+   "box": null,
    "feed_name": "Lino Mark"
   },
   {
@@ -1898,7 +2056,7 @@
    "ftm": 1,
    "fta": 1,
    "game": "ncaa-6651640.json",
-   "box": "data/box/ncaa-6651640.json",
+   "box": null,
    "feed_name": "Jaland Lowe"
   },
   {
@@ -1928,7 +2086,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "ncaa-6651514.json",
-   "box": "data/box/ncaa-6651514.json",
+   "box": null,
    "feed_name": "JJ Mandaquit"
   },
   {
@@ -1958,7 +2116,7 @@
    "ftm": 3,
    "fta": 4,
    "game": "ncaa-6652426.json",
-   "box": "data/box/ncaa-6652426.json",
+   "box": null,
    "feed_name": "Deuce Jones"
   },
   {
@@ -1988,7 +2146,7 @@
    "ftm": 0,
    "fta": 1,
    "game": "ncaa-6676156.json",
-   "box": "data/box/ncaa-6676156.json",
+   "box": null,
    "feed_name": "Caelum Harris"
   },
   {
@@ -2018,7 +2176,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "ncaa-6653337.json",
-   "box": "data/box/ncaa-6653337.json",
+   "box": null,
    "feed_name": "Andy Gemao"
   },
   {
@@ -2048,7 +2206,7 @@
    "ftm": 3,
    "fta": 4,
    "game": "ncaa-6653557.json",
-   "box": "data/box/ncaa-6653557.json",
+   "box": null,
    "feed_name": "Aiden Argabright"
   },
   {
@@ -3102,6 +3260,36 @@
    "feed_name": "Uriah Tenette"
   },
   {
+   "player": "Tyler Bailey",
+   "date": "2026-11-29",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Cal St. San Marcos",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/cal-st-san-marcos.svg",
+   "opponent": "Grace (CA)",
+   "where": "vs",
+   "result": "W",
+   "score": "60–53",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "1:42",
+   "pts": 0,
+   "reb": 0,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 0,
+   "fga": 2,
+   "tpm": 0,
+   "tpa": 1,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6677422.json",
+   "box": null,
+   "feed_name": "Tyler Bailey"
+  },
+  {
    "player": "Thomas Batties",
    "date": "2026-11-29",
    "league": "ncaa",
@@ -3160,6 +3348,36 @@
    "game": "ncaa-6675616.json",
    "box": null,
    "feed_name": "Caelum Harris"
+  },
+  {
+   "player": "Brayde Kuykendall",
+   "date": "2026-11-29",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Santa Clara",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/santa-clara.svg",
+   "opponent": "Utah Tech",
+   "where": "vs",
+   "result": "W",
+   "score": "79–52",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "2:24",
+   "pts": 2,
+   "reb": 2,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 1,
+   "fga": 2,
+   "tpm": 0,
+   "tpa": 1,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6655264.json",
+   "box": null,
+   "feed_name": "Brayde Kuykendall"
   },
   {
    "player": "Aleksander Pachucki",
@@ -3432,6 +3650,36 @@
    "feed_name": "Uriah Tenette"
   },
   {
+   "player": "Tyler Bailey",
+   "date": "2026-11-26",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Cal St. San Marcos",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/cal-st-san-marcos.svg",
+   "opponent": "Cal Poly Humboldt",
+   "where": "@",
+   "result": "L",
+   "score": "76–84",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "5:42",
+   "pts": 3,
+   "reb": 0,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 1,
+   "fga": 2,
+   "tpm": 1,
+   "tpa": 1,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6677185.json",
+   "box": null,
+   "feed_name": "Tyler Bailey"
+  },
+  {
    "player": "JJ Mandaquit",
    "date": "2026-11-26",
    "league": "ncaa",
@@ -3702,6 +3950,36 @@
    "feed_name": "Bryce Quinet"
   },
   {
+   "player": "Brayde Kuykendall",
+   "date": "2026-11-25",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Santa Clara",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/santa-clara.svg",
+   "opponent": "Nevada",
+   "where": "@",
+   "result": "L",
+   "score": "66–85",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "4:00",
+   "pts": 4,
+   "reb": 1,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 0,
+   "fga": 0,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 4,
+   "fta": 4,
+   "game": "ncaa-6651209.json",
+   "box": null,
+   "feed_name": "Brayde Kuykendall"
+  },
+  {
    "player": "Aleksander Pachucki",
    "date": "2026-11-25",
    "league": "ncaa",
@@ -3880,6 +4158,36 @@
    "game": "ncaa-6651612.json",
    "box": null,
    "feed_name": "Uriah Tenette"
+  },
+  {
+   "player": "Tyler Bailey",
+   "date": "2026-11-22",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Cal St. San Marcos",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/cal-st-san-marcos.svg",
+   "opponent": "Point Loma",
+   "where": "vs",
+   "result": "L",
+   "score": "73–92",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "1:48",
+   "pts": 2,
+   "reb": 1,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 1,
+   "fga": 1,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6674881.json",
+   "box": null,
+   "feed_name": "Tyler Bailey"
   },
   {
    "player": "Jaland Lowe",
@@ -4150,6 +4458,36 @@
    "game": "ncaa-6655965.json",
    "box": null,
    "feed_name": "Thomas Batties II"
+  },
+  {
+   "player": "Raymar Gonzales",
+   "date": "2026-11-19",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "San Diego St.",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/san-diego-st.svg",
+   "opponent": "Texas Southern",
+   "where": "vs",
+   "result": "W",
+   "score": "97–51",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "3:06",
+   "pts": 0,
+   "reb": 0,
+   "ast": 0,
+   "stl": 1,
+   "blk": 0,
+   "fgm": 0,
+   "fga": 2,
+   "tpm": 0,
+   "tpa": 2,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6652064.json",
+   "box": null,
+   "feed_name": "Raymar Gonzales"
   },
   {
    "player": "Lino Mark",
@@ -5712,6 +6050,36 @@
    "feed_name": "Aiden Argabright"
   },
   {
+   "player": "Brayde Kuykendall",
+   "date": "2026-11-05",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Santa Clara",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/santa-clara.svg",
+   "opponent": "Milwaukee",
+   "where": "vs",
+   "result": "W",
+   "score": "95–72",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "2:30",
+   "pts": 0,
+   "reb": 0,
+   "ast": 1,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 0,
+   "fga": 0,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6651772.json",
+   "box": null,
+   "feed_name": "Brayde Kuykendall"
+  },
+  {
    "player": "Terrence Hill Jr.",
    "date": "2026-11-04",
    "league": "ncaa",
@@ -5742,6 +6110,36 @@
    "feed_name": "Terrence Hill Jr."
   },
   {
+   "player": "Raymar Gonzales",
+   "date": "2026-11-04",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "San Diego St.",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/san-diego-st.svg",
+   "opponent": "Cal St. Fullerton",
+   "where": "vs",
+   "result": "W",
+   "score": "102–78",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "1:12",
+   "pts": 0,
+   "reb": 0,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 0,
+   "fga": 0,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6649117.json",
+   "box": null,
+   "feed_name": "Raymar Gonzales"
+  },
+  {
    "player": "Uriah Tenette",
    "date": "2026-11-03",
    "league": "ncaa",
@@ -5770,6 +6168,36 @@
    "game": "ncaa-6655204.json",
    "box": null,
    "feed_name": "Uriah Tenette"
+  },
+  {
+   "player": "Tyler Bailey",
+   "date": "2026-11-03",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Cal St. San Marcos",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/cal-st-san-marcos.svg",
+   "opponent": "Cal Poly",
+   "where": "@",
+   "result": "L",
+   "score": "62–78",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "10:18",
+   "pts": 0,
+   "reb": 2,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 0,
+   "fga": 0,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6651276.json",
+   "box": null,
+   "feed_name": "Tyler Bailey"
   },
   {
    "player": "Thomas Batties",
@@ -5950,6 +6378,36 @@
    "game": "ncaa-6656078.json",
    "box": null,
    "feed_name": "Bryce Quinet"
+  },
+  {
+   "player": "Brayde Kuykendall",
+   "date": "2026-11-03",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "Santa Clara",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/santa-clara.svg",
+   "opponent": "Towson",
+   "where": "vs",
+   "result": "W",
+   "score": "89–70",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "1:24",
+   "pts": 2,
+   "reb": 0,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 1,
+   "fga": 1,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6652633.json",
+   "box": null,
+   "feed_name": "Brayde Kuykendall"
   },
   {
    "player": "Andy Gemao",
@@ -7356,6 +7814,128 @@
     "date": "2026-12-22",
     "listed": []
    }
+  },
+  "ncaa|Santa Clara": {
+   "ncaa-6652633.json": {
+    "date": "2026-11-03",
+    "listed": [
+     "Brayde Kuykendall"
+    ]
+   },
+   "ncaa-6651772.json": {
+    "date": "2026-11-05",
+    "listed": [
+     "Brayde Kuykendall"
+    ]
+   },
+   "ncaa-6655260.json": {
+    "date": "2026-11-08",
+    "listed": []
+   },
+   "ncaa-6655262.json": {
+    "date": "2026-11-12",
+    "listed": []
+   },
+   "ncaa-6655209.json": {
+    "date": "2026-11-15",
+    "listed": []
+   },
+   "ncaa-6654482.json": {
+    "date": "2026-11-20",
+    "listed": []
+   },
+   "ncaa-6652515.json": {
+    "date": "2026-11-24",
+    "listed": []
+   },
+   "ncaa-6651209.json": {
+    "date": "2026-11-25",
+    "listed": [
+     "Brayde Kuykendall"
+    ]
+   },
+   "ncaa-6655264.json": {
+    "date": "2026-11-29",
+    "listed": [
+     "Brayde Kuykendall"
+    ]
+   }
+  },
+  "ncaa|Cal St. San Marcos": {
+   "ncaa-6651276.json": {
+    "date": "2026-11-03",
+    "listed": [
+     "Tyler Bailey"
+    ]
+   },
+   "ncaa-6663502.json": {
+    "date": "2026-11-10",
+    "listed": []
+   },
+   "ncaa-6677420.json": {
+    "date": "2026-11-14",
+    "listed": []
+   },
+   "ncaa-6677421.json": {
+    "date": "2026-11-15",
+    "listed": []
+   },
+   "ncaa-6674881.json": {
+    "date": "2026-11-22",
+    "listed": [
+     "Tyler Bailey"
+    ]
+   },
+   "ncaa-6677185.json": {
+    "date": "2026-11-26",
+    "listed": [
+     "Tyler Bailey"
+    ]
+   },
+   "ncaa-6677422.json": {
+    "date": "2026-11-29",
+    "listed": [
+     "Tyler Bailey"
+    ]
+   }
+  },
+  "ncaa|San Diego St.": {
+   "ncaa-6649117.json": {
+    "date": "2026-11-04",
+    "listed": [
+     "Raymar Gonzales"
+    ]
+   },
+   "ncaa-6652058.json": {
+    "date": "2026-11-08",
+    "listed": []
+   },
+   "ncaa-6652060.json": {
+    "date": "2026-11-12",
+    "listed": []
+   },
+   "ncaa-6652062.json": {
+    "date": "2026-11-16",
+    "listed": []
+   },
+   "ncaa-6652064.json": {
+    "date": "2026-11-19",
+    "listed": [
+     "Raymar Gonzales"
+    ]
+   },
+   "ncaa-6652066.json": {
+    "date": "2026-11-25",
+    "listed": []
+   },
+   "ncaa-6664123.json": {
+    "date": "2026-11-27",
+    "listed": []
+   },
+   "ncaa-6664121.json": {
+    "date": "2026-11-28",
+    "listed": []
+   }
   }
  },
  "team_logos": {
@@ -7376,7 +7956,10 @@
   "ncaa|Rutgers": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/rutgers.svg",
   "ncaa|Jefferson": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/philadelphia-u.svg",
   "ncaa|Mars Hill": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/mars-hill.svg",
-  "ncaa|Stockton": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/richard-stockton.svg"
+  "ncaa|Stockton": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/richard-stockton.svg",
+  "ncaa|Santa Clara": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/santa-clara.svg",
+  "ncaa|Cal St. San Marcos": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/cal-st-san-marcos.svg",
+  "ncaa|San Diego St.": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/san-diego-st.svg"
  },
  "player_list": [
   "d1|arizona|jj mandaquit",
@@ -7399,7 +7982,30 @@
   "d2|mars-hill|caelum harris",
   "d3|stockton|alex konov"
  ],
- "refilling": null,
+ "refilling": [
+  "d1|arizona|jj mandaquit",
+  "d1|bucknell|aleksander pachucki",
+  "d1|evansville|bryce quinet",
+  "d1|georgetown|jaland lowe",
+  "d1|georgetown|vyctorious miller",
+  "d1|harvard|thomas batties",
+  "d1|louisiana-tech|james sanderson",
+  "d1|montana-st|daniel johnson",
+  "d1|new-mexico|uriah tenette",
+  "d1|penn-st|andy gemao",
+  "d1|richmond|aiden argabright",
+  "d1|rutgers|lino mark",
+  "d1|san-diego-st|raymar gonzales",
+  "d1|santa-clara|brayde kuykendall",
+  "d1|tennessee|terrence hill",
+  "d1|uab|deuce jones",
+  "d1|uc-davis|connor sevilla",
+  "d1|unc-asheville|sage tolentino",
+  "d2|cal-st-san-marcos|tyler bailey",
+  "d2|jefferson|jacob thompson",
+  "d2|mars-hill|caelum harris",
+  "d3|stockton|alex konov"
+ ],
  "checked_dates": [
   "2026-11-01",
   "2026-11-02",
@@ -7430,37 +8036,13 @@
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30",
-  "2026-12-01",
-  "2026-12-02",
-  "2026-12-03",
-  "2026-12-04",
-  "2026-12-05",
-  "2026-12-06",
-  "2026-12-07",
-  "2026-12-08",
-  "2026-12-09",
-  "2026-12-10",
-  "2026-12-11",
-  "2026-12-13",
-  "2026-12-14",
-  "2026-12-15",
-  "2026-12-16",
-  "2026-12-17",
-  "2026-12-18",
-  "2026-12-19",
-  "2026-12-20",
-  "2026-12-21",
-  "2026-12-22",
-  "2026-12-23",
-  "2026-12-24",
-  "2026-12-25",
-  "2026-12-26"
+  "2026-11-30"
  ],
  "seen_games": [
   "ncaa-6648943.json",
   "ncaa-6649021.json",
   "ncaa-6649057.json",
+  "ncaa-6649117.json",
   "ncaa-6649390.json",
   "ncaa-6649536.json",
   "ncaa-6649641.json",
@@ -7480,7 +8062,9 @@
   "ncaa-6650931.json",
   "ncaa-6650979.json",
   "ncaa-6650997.json",
+  "ncaa-6651209.json",
   "ncaa-6651225.json",
+  "ncaa-6651276.json",
   "ncaa-6651356.json",
   "ncaa-6651372.json",
   "ncaa-6651458.json",
@@ -7496,7 +8080,13 @@
   "ncaa-6651518.json",
   "ncaa-6651612.json",
   "ncaa-6651640.json",
+  "ncaa-6651772.json",
   "ncaa-6651990.json",
+  "ncaa-6652058.json",
+  "ncaa-6652060.json",
+  "ncaa-6652062.json",
+  "ncaa-6652064.json",
+  "ncaa-6652066.json",
   "ncaa-6652071.json",
   "ncaa-6652118.json",
   "ncaa-6652120.json",
@@ -7516,8 +8106,10 @@
   "ncaa-6652426.json",
   "ncaa-6652427.json",
   "ncaa-6652428.json",
+  "ncaa-6652515.json",
   "ncaa-6652592.json",
   "ncaa-6652612.json",
+  "ncaa-6652633.json",
   "ncaa-6652734.json",
   "ncaa-6652746.json",
   "ncaa-6652759.json",
@@ -7575,6 +8167,7 @@
   "ncaa-6654366.json",
   "ncaa-6654380.json",
   "ncaa-6654463.json",
+  "ncaa-6654482.json",
   "ncaa-6654494.json",
   "ncaa-6654618.json",
   "ncaa-6654772.json",
@@ -7609,6 +8202,9 @@
   "ncaa-6655212.json",
   "ncaa-6655213.json",
   "ncaa-6655214.json",
+  "ncaa-6655260.json",
+  "ncaa-6655262.json",
+  "ncaa-6655264.json",
   "ncaa-6655267.json",
   "ncaa-6655275.json",
   "ncaa-6655314.json",
@@ -7652,9 +8248,12 @@
   "ncaa-6662821.json",
   "ncaa-6662825.json",
   "ncaa-6663037.json",
+  "ncaa-6663502.json",
   "ncaa-6663509.json",
   "ncaa-6663518.json",
   "ncaa-6664119.json",
+  "ncaa-6664121.json",
+  "ncaa-6664123.json",
   "ncaa-6664124.json",
   "ncaa-6664647.json",
   "ncaa-6664648.json",
@@ -7672,6 +8271,7 @@
   "ncaa-6673066.json",
   "ncaa-6673709.json",
   "ncaa-6674355.json",
+  "ncaa-6674881.json",
   "ncaa-6675616.json",
   "ncaa-6675618.json",
   "ncaa-6675619.json",
@@ -7689,6 +8289,10 @@
   "ncaa-6676987.json",
   "ncaa-6676988.json",
   "ncaa-6677087.json",
+  "ncaa-6677185.json",
+  "ncaa-6677420.json",
+  "ncaa-6677421.json",
+  "ncaa-6677422.json",
   "ncaa-6678204.json",
   "ncaa-6679558.json"
  ]
