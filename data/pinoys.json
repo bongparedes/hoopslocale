@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:17+08:00",
+ "updated": "2026-12-27T20:48+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -9,46 +9,46 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/1109.png",
    "last": {
     "player": "Justin Gutang",
-    "date": "2026-12-25",
+    "date": "2026-12-27",
     "league": "kbl",
     "league_name": "KBL",
     "team": "Seoul Thunders",
     "team_logo": "https://media.api-sports.io/basketball/teams/1109.png",
-    "opponent": "Seoul Knights",
+    "opponent": "KoGas",
     "where": "@",
-    "result": "W",
-    "score": "95–94",
+    "result": "L",
+    "score": "63–75",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "11:52",
-    "pts": 4,
-    "reb": 2,
-    "ast": 1,
+    "min": "19:40",
+    "pts": 2,
+    "reb": 3,
+    "ast": 0,
     "stl": null,
     "blk": null,
-    "fgm": 2,
-    "fga": 4,
+    "fgm": 1,
+    "fga": 3,
     "tpm": 0,
-    "tpa": 2,
+    "tpa": 0,
     "ftm": 0,
     "fta": 0,
-    "game": "kbl-512154.json",
-    "box": "data/box/kbl-512154.json",
+    "game": "kbl-512157.json",
+    "box": "data/box/kbl-512157.json",
     "feed_name": "Gutang Justin"
    },
-   "games": 12,
+   "games": 13,
    "averages": {
-    "gp": 24,
-    "tracked_gp": 2,
+    "gp": 25,
+    "tracked_gp": 3,
     "since": "2026-12-22",
-    "min": 28.3,
-    "pts": 8.7,
-    "reb": 5.5,
-    "ast": 4.4,
-    "fg_pct": 49.0,
-    "tp_pct": 37.8,
-    "ft_pct": 60.5,
+    "min": 27.9,
+    "pts": 8.4,
+    "reb": 5.4,
+    "ast": 4.3,
+    "fg_pct": 48.5,
+    "tp_pct": 37.6,
+    "ft_pct": 60.1,
     "base": {
      "as_of": "2026-12-20",
      "source": "KBL",
@@ -66,41 +66,41 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/1107.png",
    "last": {
     "player": "Gerry Abadiano",
-    "date": "2026-12-19",
+    "date": "2026-12-27",
     "league": "kbl",
     "league_name": "KBL",
     "team": "Mobis Phoebus",
     "team_logo": "https://media.api-sports.io/basketball/teams/1107.png",
-    "opponent": "KCC Egis",
+    "opponent": "Seoul Knights",
     "where": "@",
     "result": "W",
-    "score": "96–80",
+    "score": "86–79",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "0:58",
-    "pts": 2,
+    "min": "michuljeon",
+    "pts": 0,
     "reb": 0,
-    "ast": 1,
+    "ast": 0,
     "stl": null,
     "blk": null,
-    "fgm": 1,
-    "fga": 1,
+    "fgm": 0,
+    "fga": 0,
     "tpm": 0,
     "tpa": 0,
     "ftm": 0,
     "fta": 0,
-    "game": "kbl-512141.json",
-    "box": "data/box/kbl-512141.json",
+    "game": "kbl-512158.json",
+    "box": "data/box/kbl-512158.json",
     "feed_name": "G. Abadiano"
    },
-   "games": 8,
+   "games": 9,
    "averages": {
-    "gp": 20,
-    "tracked_gp": 0,
-    "since": null,
-    "min": 11.7,
-    "pts": 3.5,
+    "gp": 21,
+    "tracked_gp": 1,
+    "since": "2026-12-27",
+    "min": 11.1,
+    "pts": 3.3,
     "reb": 0.8,
     "ast": 0.9,
     "fg_pct": 40.0,
@@ -113,12 +113,7 @@
      "official": false
     }
    },
-   "missed": {
-    "count": 2,
-    "team": "Mobis Phoebus",
-    "from": "2026-12-22",
-    "to": "2026-12-25"
-   }
+   "missed": null
   },
   {
    "name": "Ethan Alvano",
@@ -246,46 +241,46 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/1108.png",
    "last": {
     "player": "Arvin Tolentino",
-    "date": "2026-12-25",
+    "date": "2026-12-27",
     "league": "kbl",
     "league_name": "KBL",
     "team": "Seoul Knights",
     "team_logo": "https://media.api-sports.io/basketball/teams/1108.png",
-    "opponent": "Seoul Thunders",
+    "opponent": "Mobis Phoebus",
     "where": "vs",
     "result": "L",
-    "score": "94–95",
+    "score": "79–86",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "15:43",
-    "pts": 4,
-    "reb": 1,
+    "min": "26:01",
+    "pts": 7,
+    "reb": 5,
     "ast": 1,
     "stl": null,
     "blk": null,
     "fgm": 2,
-    "fga": 4,
-    "tpm": 0,
-    "tpa": 2,
-    "ftm": 0,
-    "fta": 0,
-    "game": "kbl-512154.json",
-    "box": "data/box/kbl-512154.json",
+    "fga": 8,
+    "tpm": 1,
+    "tpa": 4,
+    "ftm": 2,
+    "fta": 2,
+    "game": "kbl-512158.json",
+    "box": "data/box/kbl-512158.json",
     "feed_name": "A. Tolentino"
    },
-   "games": 6,
+   "games": 7,
    "averages": {
-    "gp": 9,
-    "tracked_gp": 1,
+    "gp": 10,
+    "tracked_gp": 2,
     "since": "2026-12-25",
-    "min": 13.6,
+    "min": 14.8,
     "pts": 7.2,
-    "reb": 1.2,
+    "reb": 1.6,
     "ast": 0.5,
-    "fg_pct": 47.7,
-    "tp_pct": 39.8,
-    "ft_pct": 85.7,
+    "fg_pct": 44.6,
+    "tp_pct": 39.2,
+    "ft_pct": 88.6,
     "base": {
      "as_of": "2026-12-20",
      "source": "KBL",
@@ -303,46 +298,46 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/1106.png",
    "last": {
     "player": "Carl Tamayo",
-    "date": "2026-12-25",
+    "date": "2026-12-27",
     "league": "kbl",
     "league_name": "KBL",
     "team": "LG Sakers",
     "team_logo": "https://media.api-sports.io/basketball/teams/1106.png",
-    "opponent": "KoGas",
+    "opponent": "Goyang Sono",
     "where": "vs",
     "result": "L",
-    "score": "72–77",
+    "score": "66–80",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "13:59",
-    "pts": 2,
-    "reb": 0,
-    "ast": 1,
+    "min": "29:00",
+    "pts": 10,
+    "reb": 5,
+    "ast": 4,
     "stl": null,
     "blk": null,
-    "fgm": 0,
-    "fga": 5,
+    "fgm": 5,
+    "fga": 12,
     "tpm": 0,
-    "tpa": 2,
-    "ftm": 2,
-    "fta": 2,
-    "game": "kbl-512153.json",
-    "box": "data/box/kbl-512153.json",
+    "tpa": 0,
+    "ftm": 0,
+    "fta": 0,
+    "game": "kbl-512159.json",
+    "box": "data/box/kbl-512159.json",
     "feed_name": "Tamayo Carl"
    },
-   "games": 8,
+   "games": 9,
    "averages": {
-    "gp": 18,
-    "tracked_gp": 2,
+    "gp": 19,
+    "tracked_gp": 3,
     "since": "2026-12-21",
-    "min": 22.2,
+    "min": 22.5,
     "pts": 9.8,
-    "reb": 3.2,
-    "ast": 1.6,
-    "fg_pct": 43.2,
-    "tp_pct": 34.2,
-    "ft_pct": 55.6,
+    "reb": 3.3,
+    "ast": 1.7,
+    "fg_pct": 43.3,
+    "tp_pct": 34.1,
+    "ft_pct": 57.9,
     "base": {
      "as_of": "2026-12-20",
      "source": "KBL",
@@ -360,46 +355,46 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/1103.png",
    "last": {
     "player": "Kevin Quiambao",
-    "date": "2026-12-25",
+    "date": "2026-12-27",
     "league": "kbl",
     "league_name": "KBL",
     "team": "Goyang Sono",
     "team_logo": "https://media.api-sports.io/basketball/teams/1103.png",
-    "opponent": "Mobis Phoebus",
-    "where": "vs",
+    "opponent": "LG Sakers",
+    "where": "@",
     "result": "W",
-    "score": "80–73",
+    "score": "80–66",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "37:43",
-    "pts": 21,
-    "reb": 5,
-    "ast": 2,
+    "min": "35:59",
+    "pts": 8,
+    "reb": 11,
+    "ast": 1,
     "stl": null,
     "blk": null,
-    "fgm": 7,
-    "fga": 15,
-    "tpm": 3,
-    "tpa": 6,
-    "ftm": 4,
-    "fta": 4,
-    "game": "kbl-512152.json",
-    "box": "data/box/kbl-512152.json",
+    "fgm": 4,
+    "fga": 6,
+    "tpm": 0,
+    "tpa": 2,
+    "ftm": 0,
+    "fta": 0,
+    "game": "kbl-512159.json",
+    "box": "data/box/kbl-512159.json",
     "feed_name": "K. Quiambao"
    },
-   "games": 10,
+   "games": 11,
    "averages": {
-    "gp": 23,
-    "tracked_gp": 2,
+    "gp": 24,
+    "tracked_gp": 3,
     "since": "2026-12-23",
-    "min": 35.7,
-    "pts": 13.4,
-    "reb": 5.7,
-    "ast": 3.4,
-    "fg_pct": 40.2,
-    "tp_pct": 33.8,
-    "ft_pct": 75.8,
+    "min": 35.8,
+    "pts": 13.1,
+    "reb": 5.9,
+    "ast": 3.3,
+    "fg_pct": 41.0,
+    "tp_pct": 34.0,
+    "ft_pct": 76.4,
     "base": {
      "as_of": "2026-12-20",
      "source": "KBL",
@@ -521,7 +516,12 @@
      "official": false
     }
    },
-   "missed": null
+   "missed": {
+    "count": 1,
+    "team": "KoGas",
+    "from": "2026-12-27",
+    "to": "2026-12-27"
+   }
   },
   {
    "name": "AJ Edu",
@@ -531,50 +531,50 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/2975.png",
    "last": {
     "player": "AJ Edu",
-    "date": "2026-12-25",
+    "date": "2026-12-27",
     "league": "bleague",
     "league_name": "B.Premier",
     "team": "Gunma",
     "team_logo": "https://media.api-sports.io/basketball/teams/2975.png",
     "opponent": "Levanga Hokkaido",
     "where": "@",
-    "result": "L",
-    "score": "81–83",
+    "result": "W",
+    "score": "107–95",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "20:25",
-    "pts": 6,
-    "reb": 3,
-    "ast": 2,
+    "min": "21:56",
+    "pts": 8,
+    "reb": 4,
+    "ast": 1,
     "stl": null,
     "blk": null,
-    "fgm": 2,
-    "fga": 5,
+    "fgm": 4,
+    "fga": 6,
     "tpm": 0,
-    "tpa": 0,
-    "ftm": 2,
-    "fta": 6,
-    "game": "bleague-504892.json",
-    "box": "data/box/bleague-504892.json",
+    "tpa": 1,
+    "ftm": 0,
+    "fta": 0,
+    "game": "bleague-504909.json",
+    "box": "data/box/bleague-504909.json",
     "feed_name": "A. Edu"
    },
-   "games": 11,
+   "games": 12,
    "averages": {
-    "gp": 25,
+    "gp": 26,
     "tracked_gp": 0,
     "since": null,
     "min": 21.0,
-    "pts": 4.6,
-    "reb": 5.9,
-    "ast": 1.6,
-    "fg_pct": 51.7,
-    "tp_pct": 33.3,
+    "pts": 4.7,
+    "reb": 5.8,
+    "ast": 1.5,
+    "fg_pct": 52.6,
+    "tp_pct": 25.0,
     "ft_pct": 44.9,
     "base": {
      "as_of": "2026-12-27",
      "source": "B.League",
-     "gp": 25,
+     "gp": 26,
      "official": true
     }
    },
@@ -636,10 +636,10 @@
     }
    },
    "missed": {
-    "count": 1,
+    "count": 2,
     "team": "Altiri Chiba",
     "from": "2026-12-26",
-    "to": "2026-12-26"
+    "to": "2026-12-27"
    }
   },
   {
@@ -650,22 +650,22 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/752.png",
    "last": {
     "player": "Quentin Millora-Brown",
-    "date": "2026-12-19",
+    "date": "2026-12-27",
     "league": "bleague",
     "league_name": "B.Premier",
     "team": "Diamond Dolphins",
     "team_logo": "https://media.api-sports.io/basketball/teams/752.png",
-    "opponent": "NeoPhoenix",
-    "where": "@",
+    "opponent": "Osaka",
+    "where": "vs",
     "result": "W",
-    "score": "96–87",
+    "score": "81–71",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "19:50",
+    "min": "8:44",
     "pts": 2,
-    "reb": 4,
-    "ast": 1,
+    "reb": 2,
+    "ast": 0,
     "stl": null,
     "blk": null,
     "fgm": 0,
@@ -674,26 +674,26 @@
     "tpa": 0,
     "ftm": 2,
     "fta": 2,
-    "game": "bleague-504874.json",
-    "box": "data/box/bleague-504874.json",
+    "game": "bleague-504910.json",
+    "box": "data/box/bleague-504910.json",
     "feed_name": "Q. Millora-Brown"
    },
-   "games": 11,
+   "games": 12,
    "averages": {
-    "gp": 23,
+    "gp": 24,
     "tracked_gp": 0,
     "since": null,
-    "min": 14.4,
+    "min": 14.2,
     "pts": 3.2,
-    "reb": 4.1,
-    "ast": 0.7,
+    "reb": 4.0,
+    "ast": 0.6,
     "fg_pct": 55.4,
     "tp_pct": 0.0,
-    "ft_pct": 57.1,
+    "ft_pct": 60.9,
     "base": {
      "as_of": "2026-12-27",
      "source": "B.League",
-     "gp": 23,
+     "gp": 24,
      "official": true
     }
    },
@@ -707,50 +707,50 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/754.png",
    "last": {
     "player": "Mike Phillips",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "league": "bleague",
     "league_name": "B.Premier",
     "team": "Kyoto",
     "team_logo": "https://media.api-sports.io/basketball/teams/754.png",
     "opponent": "Ryukyu",
     "where": "vs",
-    "result": "W",
-    "score": "74–70",
+    "result": "L",
+    "score": "70–73",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "17:00",
-    "pts": 4,
-    "reb": 7,
+    "min": "14:01",
+    "pts": 2,
+    "reb": 2,
     "ast": 1,
     "stl": null,
     "blk": null,
-    "fgm": 2,
-    "fga": 9,
+    "fgm": 1,
+    "fga": 4,
     "tpm": 0,
     "tpa": 0,
     "ftm": 0,
-    "fta": 2,
-    "game": "bleague-504901.json",
-    "box": "data/box/bleague-504901.json",
+    "fta": 0,
+    "game": "bleague-504914.json",
+    "box": "data/box/bleague-504914.json",
     "feed_name": "M. Phillips"
    },
-   "games": 10,
+   "games": 11,
    "averages": {
-    "gp": 23,
+    "gp": 24,
     "tracked_gp": 0,
     "since": null,
     "min": 13.0,
-    "pts": 5.4,
+    "pts": 5.3,
     "reb": 4.0,
     "ast": 0.4,
-    "fg_pct": 49.1,
+    "fg_pct": 48.3,
     "tp_pct": 0.0,
     "ft_pct": 27.8,
     "base": {
      "as_of": "2026-12-27",
      "source": "B.League",
-     "gp": 23,
+     "gp": 24,
      "official": true
     }
    },
@@ -764,50 +764,50 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/763.png",
    "last": {
     "player": "Thirdy Ravena",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "league": "bleague",
     "league_name": "B.Premier",
     "team": "Toyama",
     "team_logo": "https://media.api-sports.io/basketball/teams/763.png",
     "opponent": "Akita",
     "where": "@",
-    "result": "L",
-    "score": "85–99",
+    "result": "W",
+    "score": "79–69",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "27:55",
-    "pts": 16,
-    "reb": 4,
-    "ast": 2,
+    "min": "23:19",
+    "pts": 9,
+    "reb": 1,
+    "ast": 0,
     "stl": null,
     "blk": null,
-    "fgm": 6,
-    "fga": 11,
+    "fgm": 3,
+    "fga": 10,
     "tpm": 2,
     "tpa": 5,
-    "ftm": 2,
-    "fta": 4,
-    "game": "bleague-504899.json",
-    "box": "data/box/bleague-504899.json",
+    "ftm": 1,
+    "fta": 2,
+    "game": "bleague-504912.json",
+    "box": "data/box/bleague-504912.json",
     "feed_name": "T. Ravena"
    },
-   "games": 12,
+   "games": 13,
    "averages": {
-    "gp": 26,
+    "gp": 27,
     "tracked_gp": 0,
     "since": null,
-    "min": 24.7,
+    "min": 24.6,
     "pts": 9.7,
-    "reb": 3.4,
-    "ast": 2.7,
-    "fg_pct": 42.9,
-    "tp_pct": 31.1,
-    "ft_pct": 66.1,
+    "reb": 3.3,
+    "ast": 2.6,
+    "fg_pct": 42.3,
+    "tp_pct": 31.6,
+    "ft_pct": 65.6,
     "base": {
      "as_of": "2026-12-27",
      "source": "B.League",
-     "gp": 26,
+     "gp": 27,
      "official": true
     }
    },
@@ -821,50 +821,50 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/758.png",
    "last": {
     "player": "Kiefer Ravena",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "league": "bleague",
     "league_name": "B.Premier",
     "team": "Ryukyu",
     "team_logo": "https://media.api-sports.io/basketball/teams/758.png",
     "opponent": "Kyoto",
     "where": "@",
-    "result": "L",
-    "score": "70–74",
+    "result": "W",
+    "score": "73–70",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "14:03",
+    "min": "7:24",
     "pts": 5,
     "reb": 1,
     "ast": 1,
     "stl": null,
     "blk": null,
-    "fgm": 2,
-    "fga": 7,
+    "fgm": 1,
+    "fga": 3,
     "tpm": 1,
-    "tpa": 5,
-    "ftm": 0,
-    "fta": 0,
-    "game": "bleague-504901.json",
-    "box": "data/box/bleague-504901.json",
+    "tpa": 3,
+    "ftm": 2,
+    "fta": 2,
+    "game": "bleague-504914.json",
+    "box": "data/box/bleague-504914.json",
     "feed_name": "K. Ravena"
    },
-   "games": 7,
+   "games": 8,
    "averages": {
-    "gp": 21,
+    "gp": 22,
     "tracked_gp": 0,
     "since": null,
-    "min": 20.0,
-    "pts": 10.4,
-    "reb": 2.0,
-    "ast": 3.5,
+    "min": 19.4,
+    "pts": 10.1,
+    "reb": 1.9,
+    "ast": 3.4,
     "fg_pct": 35.4,
     "tp_pct": 34.3,
-    "ft_pct": 91.9,
+    "ft_pct": 92.3,
     "base": {
      "as_of": "2026-12-27",
      "source": "B.League",
-     "gp": 21,
+     "gp": 22,
      "official": true
     }
    },
@@ -878,7 +878,7 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/3061.png",
    "last": {
     "player": "Ray Parks",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "league": "bleague",
     "league_name": "B.Premier",
     "team": "Ibaraki Robots",
@@ -886,42 +886,42 @@
     "opponent": "Tokyo Sunrockers",
     "where": "@",
     "result": "L",
-    "score": "81–91",
+    "score": "74–101",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "19:05",
-    "pts": 3,
+    "min": "23:21",
+    "pts": 6,
     "reb": 2,
     "ast": 0,
     "stl": null,
     "blk": null,
-    "fgm": 1,
-    "fga": 4,
-    "tpm": 1,
-    "tpa": 4,
+    "fgm": 2,
+    "fga": 6,
+    "tpm": 2,
+    "tpa": 5,
     "ftm": 0,
     "fta": 0,
-    "game": "bleague-504904.json",
-    "box": "data/box/bleague-504904.json",
+    "game": "bleague-504906.json",
+    "box": "data/box/bleague-504906.json",
     "feed_name": "B. Parks"
    },
-   "games": 11,
+   "games": 12,
    "averages": {
-    "gp": 26,
+    "gp": 27,
     "tracked_gp": 0,
     "since": null,
-    "min": 18.9,
-    "pts": 7.7,
+    "min": 19.1,
+    "pts": 7.6,
     "reb": 2.2,
-    "ast": 1.1,
-    "fg_pct": 46.6,
-    "tp_pct": 41.0,
+    "ast": 1.0,
+    "fg_pct": 46.0,
+    "tp_pct": 40.9,
     "ft_pct": 81.4,
     "base": {
      "as_of": "2026-12-27",
      "source": "B.League",
-     "gp": 26,
+     "gp": 27,
      "official": true
     }
    },
@@ -935,50 +935,50 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/7905.png",
    "last": {
     "player": "Dwight Ramos",
-    "date": "2026-12-25",
+    "date": "2026-12-27",
     "league": "bleague",
     "league_name": "B.Premier",
     "team": "Levanga Hokkaido",
     "team_logo": "https://media.api-sports.io/basketball/teams/7905.png",
     "opponent": "Gunma",
     "where": "vs",
-    "result": "W",
-    "score": "83–81",
+    "result": "L",
+    "score": "95–107",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "29:47",
-    "pts": 9,
+    "min": "22:30",
+    "pts": 8,
     "reb": 5,
-    "ast": 1,
+    "ast": 2,
     "stl": null,
     "blk": null,
-    "fgm": 3,
-    "fga": 8,
-    "tpm": 1,
-    "tpa": 3,
-    "ftm": 2,
-    "fta": 2,
-    "game": "bleague-504892.json",
-    "box": "data/box/bleague-504892.json",
+    "fgm": 4,
+    "fga": 13,
+    "tpm": 0,
+    "tpa": 2,
+    "ftm": 0,
+    "fta": 0,
+    "game": "bleague-504909.json",
+    "box": "data/box/bleague-504909.json",
     "feed_name": "Ramos Dwight"
    },
-   "games": 13,
+   "games": 14,
    "averages": {
-    "gp": 26,
+    "gp": 27,
     "tracked_gp": 0,
     "since": null,
-    "min": 24.9,
-    "pts": 10.5,
-    "reb": 3.2,
+    "min": 24.8,
+    "pts": 10.4,
+    "reb": 3.3,
     "ast": 1.9,
-    "fg_pct": 43.2,
-    "tp_pct": 34.7,
+    "fg_pct": 42.5,
+    "tp_pct": 34.0,
     "ft_pct": 75.0,
     "base": {
      "as_of": "2026-12-27",
      "source": "B.League",
-     "gp": 26,
+     "gp": 27,
      "official": true
     }
    },
@@ -986,6 +986,366 @@
   }
  ],
  "games": [
+  {
+   "player": "Thirdy Ravena",
+   "date": "2026-12-27",
+   "league": "bleague",
+   "league_name": "B.Premier",
+   "team": "Toyama",
+   "team_logo": "https://media.api-sports.io/basketball/teams/763.png",
+   "opponent": "Akita",
+   "where": "@",
+   "result": "W",
+   "score": "79–69",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "23:19",
+   "pts": 9,
+   "reb": 1,
+   "ast": 0,
+   "stl": null,
+   "blk": null,
+   "fgm": 3,
+   "fga": 10,
+   "tpm": 2,
+   "tpa": 5,
+   "ftm": 1,
+   "fta": 2,
+   "game": "bleague-504912.json",
+   "box": "data/box/bleague-504912.json",
+   "feed_name": "T. Ravena"
+  },
+  {
+   "player": "Ray Parks",
+   "date": "2026-12-27",
+   "league": "bleague",
+   "league_name": "B.Premier",
+   "team": "Ibaraki Robots",
+   "team_logo": "https://media.api-sports.io/basketball/teams/3061.png",
+   "opponent": "Tokyo Sunrockers",
+   "where": "@",
+   "result": "L",
+   "score": "74–101",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "23:21",
+   "pts": 6,
+   "reb": 2,
+   "ast": 0,
+   "stl": null,
+   "blk": null,
+   "fgm": 2,
+   "fga": 6,
+   "tpm": 2,
+   "tpa": 5,
+   "ftm": 0,
+   "fta": 0,
+   "game": "bleague-504906.json",
+   "box": "data/box/bleague-504906.json",
+   "feed_name": "B. Parks"
+  },
+  {
+   "player": "Quentin Millora-Brown",
+   "date": "2026-12-27",
+   "league": "bleague",
+   "league_name": "B.Premier",
+   "team": "Diamond Dolphins",
+   "team_logo": "https://media.api-sports.io/basketball/teams/752.png",
+   "opponent": "Osaka",
+   "where": "vs",
+   "result": "W",
+   "score": "81–71",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "8:44",
+   "pts": 2,
+   "reb": 2,
+   "ast": 0,
+   "stl": null,
+   "blk": null,
+   "fgm": 0,
+   "fga": 0,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 2,
+   "fta": 2,
+   "game": "bleague-504910.json",
+   "box": "data/box/bleague-504910.json",
+   "feed_name": "Q. Millora-Brown"
+  },
+  {
+   "player": "Mike Phillips",
+   "date": "2026-12-27",
+   "league": "bleague",
+   "league_name": "B.Premier",
+   "team": "Kyoto",
+   "team_logo": "https://media.api-sports.io/basketball/teams/754.png",
+   "opponent": "Ryukyu",
+   "where": "vs",
+   "result": "L",
+   "score": "70–73",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "14:01",
+   "pts": 2,
+   "reb": 2,
+   "ast": 1,
+   "stl": null,
+   "blk": null,
+   "fgm": 1,
+   "fga": 4,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "game": "bleague-504914.json",
+   "box": "data/box/bleague-504914.json",
+   "feed_name": "M. Phillips"
+  },
+  {
+   "player": "Kiefer Ravena",
+   "date": "2026-12-27",
+   "league": "bleague",
+   "league_name": "B.Premier",
+   "team": "Ryukyu",
+   "team_logo": "https://media.api-sports.io/basketball/teams/758.png",
+   "opponent": "Kyoto",
+   "where": "@",
+   "result": "W",
+   "score": "73–70",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "7:24",
+   "pts": 5,
+   "reb": 1,
+   "ast": 1,
+   "stl": null,
+   "blk": null,
+   "fgm": 1,
+   "fga": 3,
+   "tpm": 1,
+   "tpa": 3,
+   "ftm": 2,
+   "fta": 2,
+   "game": "bleague-504914.json",
+   "box": "data/box/bleague-504914.json",
+   "feed_name": "K. Ravena"
+  },
+  {
+   "player": "Kevin Quiambao",
+   "date": "2026-12-27",
+   "league": "kbl",
+   "league_name": "KBL",
+   "team": "Goyang Sono",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1103.png",
+   "opponent": "LG Sakers",
+   "where": "@",
+   "result": "W",
+   "score": "80–66",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "35:59",
+   "pts": 8,
+   "reb": 11,
+   "ast": 1,
+   "stl": null,
+   "blk": null,
+   "fgm": 4,
+   "fga": 6,
+   "tpm": 0,
+   "tpa": 2,
+   "ftm": 0,
+   "fta": 0,
+   "game": "kbl-512159.json",
+   "box": "data/box/kbl-512159.json",
+   "feed_name": "K. Quiambao"
+  },
+  {
+   "player": "Justin Gutang",
+   "date": "2026-12-27",
+   "league": "kbl",
+   "league_name": "KBL",
+   "team": "Seoul Thunders",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1109.png",
+   "opponent": "KoGas",
+   "where": "@",
+   "result": "L",
+   "score": "63–75",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "19:40",
+   "pts": 2,
+   "reb": 3,
+   "ast": 0,
+   "stl": null,
+   "blk": null,
+   "fgm": 1,
+   "fga": 3,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "game": "kbl-512157.json",
+   "box": "data/box/kbl-512157.json",
+   "feed_name": "Gutang Justin"
+  },
+  {
+   "player": "Gerry Abadiano",
+   "date": "2026-12-27",
+   "league": "kbl",
+   "league_name": "KBL",
+   "team": "Mobis Phoebus",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1107.png",
+   "opponent": "Seoul Knights",
+   "where": "@",
+   "result": "W",
+   "score": "86–79",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "michuljeon",
+   "pts": 0,
+   "reb": 0,
+   "ast": 0,
+   "stl": null,
+   "blk": null,
+   "fgm": 0,
+   "fga": 0,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "game": "kbl-512158.json",
+   "box": "data/box/kbl-512158.json",
+   "feed_name": "G. Abadiano"
+  },
+  {
+   "player": "Dwight Ramos",
+   "date": "2026-12-27",
+   "league": "bleague",
+   "league_name": "B.Premier",
+   "team": "Levanga Hokkaido",
+   "team_logo": "https://media.api-sports.io/basketball/teams/7905.png",
+   "opponent": "Gunma",
+   "where": "vs",
+   "result": "L",
+   "score": "95–107",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "22:30",
+   "pts": 8,
+   "reb": 5,
+   "ast": 2,
+   "stl": null,
+   "blk": null,
+   "fgm": 4,
+   "fga": 13,
+   "tpm": 0,
+   "tpa": 2,
+   "ftm": 0,
+   "fta": 0,
+   "game": "bleague-504909.json",
+   "box": "data/box/bleague-504909.json",
+   "feed_name": "Ramos Dwight"
+  },
+  {
+   "player": "Carl Tamayo",
+   "date": "2026-12-27",
+   "league": "kbl",
+   "league_name": "KBL",
+   "team": "LG Sakers",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1106.png",
+   "opponent": "Goyang Sono",
+   "where": "vs",
+   "result": "L",
+   "score": "66–80",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "29:00",
+   "pts": 10,
+   "reb": 5,
+   "ast": 4,
+   "stl": null,
+   "blk": null,
+   "fgm": 5,
+   "fga": 12,
+   "tpm": 0,
+   "tpa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "game": "kbl-512159.json",
+   "box": "data/box/kbl-512159.json",
+   "feed_name": "Tamayo Carl"
+  },
+  {
+   "player": "Arvin Tolentino",
+   "date": "2026-12-27",
+   "league": "kbl",
+   "league_name": "KBL",
+   "team": "Seoul Knights",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1108.png",
+   "opponent": "Mobis Phoebus",
+   "where": "vs",
+   "result": "L",
+   "score": "79–86",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "26:01",
+   "pts": 7,
+   "reb": 5,
+   "ast": 1,
+   "stl": null,
+   "blk": null,
+   "fgm": 2,
+   "fga": 8,
+   "tpm": 1,
+   "tpa": 4,
+   "ftm": 2,
+   "fta": 2,
+   "game": "kbl-512158.json",
+   "box": "data/box/kbl-512158.json",
+   "feed_name": "A. Tolentino"
+  },
+  {
+   "player": "AJ Edu",
+   "date": "2026-12-27",
+   "league": "bleague",
+   "league_name": "B.Premier",
+   "team": "Gunma",
+   "team_logo": "https://media.api-sports.io/basketball/teams/2975.png",
+   "opponent": "Levanga Hokkaido",
+   "where": "@",
+   "result": "W",
+   "score": "107–95",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "21:56",
+   "pts": 8,
+   "reb": 4,
+   "ast": 1,
+   "stl": null,
+   "blk": null,
+   "fgm": 4,
+   "fga": 6,
+   "tpm": 0,
+   "tpa": 1,
+   "ftm": 0,
+   "fta": 0,
+   "game": "bleague-504909.json",
+   "box": "data/box/bleague-504909.json",
+   "feed_name": "A. Edu"
+  },
   {
    "player": "Thirdy Ravena",
    "date": "2026-12-26",
@@ -5885,6 +6245,12 @@
     "listed": [
      "Justin Gutang"
     ]
+   },
+   "kbl-512157.json": {
+    "date": "2026-12-27",
+    "listed": [
+     "Justin Gutang"
+    ]
    }
   },
   "kbl|Goyang Sono": {
@@ -5944,6 +6310,12 @@
    },
    "kbl-512152.json": {
     "date": "2026-12-25",
+    "listed": [
+     "Kevin Quiambao"
+    ]
+   },
+   "kbl-512159.json": {
+    "date": "2026-12-27",
     "listed": [
      "Kevin Quiambao"
     ]
@@ -6013,6 +6385,12 @@
    "kbl-512152.json": {
     "date": "2026-12-25",
     "listed": []
+   },
+   "kbl-512158.json": {
+    "date": "2026-12-27",
+    "listed": [
+     "Gerry Abadiano"
+    ]
    }
   },
   "kbl|Seoul Knights": {
@@ -6076,6 +6454,12 @@
    },
    "kbl-512154.json": {
     "date": "2026-12-25",
+    "listed": [
+     "Arvin Tolentino"
+    ]
+   },
+   "kbl-512158.json": {
+    "date": "2026-12-27",
     "listed": [
      "Arvin Tolentino"
     ]
@@ -6145,6 +6529,12 @@
     "listed": [
      "Carl Tamayo"
     ]
+   },
+   "kbl-512159.json": {
+    "date": "2026-12-27",
+    "listed": [
+     "Carl Tamayo"
+    ]
    }
   },
   "kbl|KoGas": {
@@ -6201,6 +6591,10 @@
     "listed": [
      "SJ Belangel"
     ]
+   },
+   "kbl-512157.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "kbl|Wonju DB": {
@@ -6451,6 +6845,10 @@
    "bleague-504898.json": {
     "date": "2026-12-26",
     "listed": []
+   },
+   "bleague-504911.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "bleague|Brave Thunders": {
@@ -6496,6 +6894,10 @@
    },
    "bleague-504902.json": {
     "date": "2026-12-26",
+    "listed": []
+   },
+   "bleague-504913.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -6562,6 +6964,12 @@
    },
    "bleague-504874.json": {
     "date": "2026-12-19",
+    "listed": [
+     "Quentin Millora-Brown"
+    ]
+   },
+   "bleague-504910.json": {
+    "date": "2026-12-27",
     "listed": [
      "Quentin Millora-Brown"
     ]
@@ -6633,6 +7041,12 @@
     "listed": [
      "AJ Edu"
     ]
+   },
+   "bleague-504909.json": {
+    "date": "2026-12-27",
+    "listed": [
+     "AJ Edu"
+    ]
    }
   },
   "bleague|Ryukyu": {
@@ -6686,6 +7100,12 @@
    },
    "bleague-504901.json": {
     "date": "2026-12-26",
+    "listed": [
+     "Kiefer Ravena"
+    ]
+   },
+   "bleague-504914.json": {
+    "date": "2026-12-27",
     "listed": [
      "Kiefer Ravena"
     ]
@@ -6757,6 +7177,12 @@
     "listed": [
      "Ray Parks"
     ]
+   },
+   "bleague-504906.json": {
+    "date": "2026-12-27",
+    "listed": [
+     "Ray Parks"
+    ]
    }
   },
   "bleague|Sendai": {
@@ -6798,6 +7224,10 @@
    },
    "bleague-504900.json": {
     "date": "2026-12-26",
+    "listed": []
+   },
+   "bleague-504917.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -6848,6 +7278,10 @@
    },
    "bleague-504896.json": {
     "date": "2026-12-26",
+    "listed": []
+   },
+   "bleague-504907.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -6923,6 +7357,12 @@
     "listed": [
      "Thirdy Ravena"
     ]
+   },
+   "bleague-504912.json": {
+    "date": "2026-12-27",
+    "listed": [
+     "Thirdy Ravena"
+    ]
    }
   },
   "bleague|Shimane": {
@@ -6976,6 +7416,10 @@
    },
    "bleague-504894.json": {
     "date": "2026-12-26",
+    "listed": []
+   },
+   "bleague-504905.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -7057,6 +7501,12 @@
     "listed": [
      "Dwight Ramos"
     ]
+   },
+   "bleague-504909.json": {
+    "date": "2026-12-27",
+    "listed": [
+     "Dwight Ramos"
+    ]
    }
   },
   "bleague|Kyoto": {
@@ -7127,6 +7577,12 @@
     "listed": [
      "Mike Phillips"
     ]
+   },
+   "bleague-504914.json": {
+    "date": "2026-12-27",
+    "listed": [
+     "Mike Phillips"
+    ]
    }
   },
   "bleague|Shinshu": {
@@ -7168,6 +7624,10 @@
    },
    "bleague-504896.json": {
     "date": "2026-12-26",
+    "listed": []
+   },
+   "bleague-504907.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -7215,6 +7675,10 @@
    "bleague-504903.json": {
     "date": "2026-12-26",
     "listed": []
+   },
+   "bleague-504915.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "bleague|Tokyo Sunrockers": {
@@ -7260,6 +7724,10 @@
    },
    "bleague-504904.json": {
     "date": "2026-12-26",
+    "listed": []
+   },
+   "bleague-504906.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -7311,6 +7779,10 @@
    "bleague-504893.json": {
     "date": "2026-12-25",
     "listed": []
+   },
+   "bleague-504916.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "bleague|Osaka": {
@@ -7352,6 +7824,10 @@
    },
    "bleague-504880.json": {
     "date": "2026-12-20",
+    "listed": []
+   },
+   "bleague-504910.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -7407,6 +7883,10 @@
    "bleague-504902.json": {
     "date": "2026-12-26",
     "listed": []
+   },
+   "bleague-504913.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "bleague|Akita": {
@@ -7452,6 +7932,10 @@
    },
    "bleague-504899.json": {
     "date": "2026-12-26",
+    "listed": []
+   },
+   "bleague-504912.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -7503,6 +7987,10 @@
    "bleague-504898.json": {
     "date": "2026-12-26",
     "listed": []
+   },
+   "bleague-504911.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "bleague|Hiroshima D.": {
@@ -7548,6 +8036,10 @@
    },
    "bleague-504883.json": {
     "date": "2026-12-20",
+    "listed": []
+   },
+   "bleague-504908.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -7599,6 +8091,10 @@
    "bleague-504903.json": {
     "date": "2026-12-26",
     "listed": []
+   },
+   "bleague-504915.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "bleague|Utsunomiya Brex": {
@@ -7644,6 +8140,10 @@
    },
    "bleague-504893.json": {
     "date": "2026-12-25",
+    "listed": []
+   },
+   "bleague-504916.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -7695,6 +8195,10 @@
    "bleague-504900.json": {
     "date": "2026-12-26",
     "listed": []
+   },
+   "bleague-504917.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "bleague|Shiga": {
@@ -7732,6 +8236,10 @@
    },
    "bleague-504885.json": {
     "date": "2026-12-20",
+    "listed": []
+   },
+   "bleague-504908.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -7778,6 +8286,10 @@
    },
    "bleague-504894.json": {
     "date": "2026-12-26",
+    "listed": []
+   },
+   "bleague-504905.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   }

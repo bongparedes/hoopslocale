@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:17+08:00",
+ "updated": "2026-12-27T20:48+08:00",
  "players": [
   {
    "name": "Jordan Clarkson",
@@ -66,46 +66,46 @@
    "team_logo": "https://cdn.nba.com/logos/nba/1610612740/global/L/logo.svg",
    "last": {
     "player": "Jalen Green",
-    "date": "2026-12-24",
+    "date": "2026-12-27",
     "league": "nba",
     "league_name": "NBA",
     "team": "New Orleans Pelicans",
     "team_logo": "https://cdn.nba.com/logos/nba/1610612740/global/L/logo.svg",
-    "opponent": "Oklahoma City Thunder",
-    "where": "vs",
+    "opponent": "Brooklyn Nets",
+    "where": "@",
     "result": "L",
-    "score": "98–108",
+    "score": "110–113",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "34:53",
-    "pts": 19,
-    "reb": 0,
-    "ast": 1,
+    "min": "19:12",
+    "pts": 11,
+    "reb": 1,
+    "ast": 0,
     "stl": 0,
     "blk": 0,
-    "fgm": 8,
-    "fga": 21,
-    "tpm": 2,
-    "tpa": 8,
-    "ftm": 1,
-    "fta": 1,
-    "game": "nba-0022600433.json",
-    "box": "data/box/nba-0022600433.json",
+    "fgm": 3,
+    "fga": 8,
+    "tpm": 1,
+    "tpa": 2,
+    "ftm": 4,
+    "fta": 4,
+    "game": "nba-0022600441.json",
+    "box": "data/box/nba-0022600441.json",
     "feed_name": "Jalen Green"
    },
-   "games": 9,
+   "games": 10,
    "averages": {
-    "gp": 29,
-    "tracked_gp": 2,
+    "gp": 30,
+    "tracked_gp": 3,
     "since": "2026-12-22",
-    "min": 28.6,
-    "pts": 14.1,
-    "reb": 3.6,
-    "ast": 3.2,
-    "fg_pct": 41.3,
-    "tp_pct": 30.0,
-    "ft_pct": 72.6,
+    "min": 28.3,
+    "pts": 14.0,
+    "reb": 3.5,
+    "ast": 3.1,
+    "fg_pct": 41.2,
+    "tp_pct": 30.2,
+    "ft_pct": 73.5,
     "base": {
      "as_of": "2026-12-21",
      "source": "NBA.com",
@@ -288,6 +288,36 @@
   }
  ],
  "games": [
+  {
+   "player": "Jalen Green",
+   "date": "2026-12-27",
+   "league": "nba",
+   "league_name": "NBA",
+   "team": "New Orleans Pelicans",
+   "team_logo": "https://cdn.nba.com/logos/nba/1610612740/global/L/logo.svg",
+   "opponent": "Brooklyn Nets",
+   "where": "@",
+   "result": "L",
+   "score": "110–113",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "19:12",
+   "pts": 11,
+   "reb": 1,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 3,
+   "fga": 8,
+   "tpm": 1,
+   "tpa": 2,
+   "ftm": 4,
+   "fta": 4,
+   "game": "nba-0022600441.json",
+   "box": "data/box/nba-0022600441.json",
+   "feed_name": "Jalen Green"
+  },
   {
    "player": "Ron Harper Jr.",
    "date": "2026-12-26",
@@ -1706,6 +1736,10 @@
    "nba-0022600424.json": {
     "date": "2026-12-24",
     "listed": []
+   },
+   "nba-0022600442.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "nba|Atlanta Hawks": {
@@ -1735,6 +1769,10 @@
    },
    "nba-0022600423.json": {
     "date": "2026-12-24",
+    "listed": []
+   },
+   "nba-0022600439.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -1811,6 +1849,10 @@
    },
    "nba-0022600434.json": {
     "date": "2026-12-24",
+    "listed": []
+   },
+   "nba-0022600444.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -1948,6 +1990,12 @@
     "listed": [
      "Jalen Green"
     ]
+   },
+   "nba-0022600441.json": {
+    "date": "2026-12-27",
+    "listed": [
+     "Jalen Green"
+    ]
    }
   },
   "nba|Los Angeles Lakers": {
@@ -2082,6 +2130,10 @@
    "nba-0022600431.json": {
     "date": "2026-12-24",
     "listed": []
+   },
+   "nba-0022600445.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "nba|Houston Rockets": {
@@ -2153,6 +2205,10 @@
    },
    "nba-0022600427.json": {
     "date": "2026-12-24",
+    "listed": []
+   },
+   "nba-0022600441.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -2230,6 +2286,10 @@
    "nba-0022600429.json": {
     "date": "2026-12-24",
     "listed": []
+   },
+   "nba-0022600440.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "nba|LA Clippers": {
@@ -2263,6 +2323,10 @@
    },
    "nba-0022600437.json": {
     "date": "2026-12-24",
+    "listed": []
+   },
+   "nba-0022600445.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -2301,6 +2365,10 @@
    },
    "nba-0022600424.json": {
     "date": "2026-12-24",
+    "listed": []
+   },
+   "nba-0022600439.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -2396,6 +2464,10 @@
    "nba-0022600431.json": {
     "date": "2026-12-24",
     "listed": []
+   },
+   "nba-0022600442.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "nba|Detroit Pistons": {
@@ -2429,6 +2501,10 @@
    },
    "nba-0022600423.json": {
     "date": "2026-12-24",
+    "listed": []
+   },
+   "nba-0022600443.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -2528,6 +2604,10 @@
    "nba-0022600436.json": {
     "date": "2026-12-24",
     "listed": []
+   },
+   "nba-0022600444.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "nba|Denver Nuggets": {
@@ -2599,6 +2679,10 @@
    },
    "nba-0022600434.json": {
     "date": "2026-12-24",
+    "listed": []
+   },
+   "nba-0022600440.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -2728,6 +2812,10 @@
    "nba-0022600428.json": {
     "date": "2026-12-24",
     "listed": []
+   },
+   "nba-0022600443.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "nba|Washington Wizards": {
@@ -2765,6 +2853,10 @@
    },
    "nba-0022600425.json": {
     "date": "2026-12-24",
+    "listed": []
+   },
+   "nba-0022600438.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   },
@@ -2851,6 +2943,10 @@
    },
    "nba-0022600426.json": {
     "date": "2026-12-24",
+    "listed": []
+   },
+   "nba-0022600438.json": {
+    "date": "2026-12-27",
     "listed": []
    }
   }

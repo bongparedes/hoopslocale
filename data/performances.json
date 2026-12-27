@@ -1,37 +1,37 @@
 {
- "date": "2026-12-25",
- "date_label": "December 25, 2026",
+ "date": "2026-12-26",
+ "date_label": "December 26, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Shai Gilgeous-Alexander",
-   "team": "OKC",
-   "team_name": "Oklahoma City Thunder",
-   "line": "38 PTS · 4 REB · 7 AST",
-   "game": "W 114–107 @ MIN",
-   "game_score": 33.7,
-   "image": "assets/cards/2026-12-25/1_shai-gilgeous-alexander.png"
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "team_name": "Dallas Mavericks",
+   "line": "41 PTS · 7 REB · 15 AST",
+   "game": "W 117–109 vs PHX",
+   "game_score": 37.6,
+   "image": "assets/cards/2026-12-26/1_cooper-flagg.png"
   },
   {
    "rank": 2,
-   "player": "Victor Wembanyama",
-   "team": "SAS",
-   "team_name": "San Antonio Spurs",
-   "line": "41 PTS · 13 REB · 0 AST",
-   "game": "W 93–91 @ NYK",
-   "game_score": 29.9,
-   "image": "assets/cards/2026-12-25/2_victor-wembanyama.png"
+   "player": "Dyson Daniels",
+   "team": "ATL",
+   "team_name": "Atlanta Hawks",
+   "line": "22 PTS · 14 REB · 4 AST",
+   "game": "L 107–111 vs CHA",
+   "game_score": 25.4,
+   "image": "assets/cards/2026-12-26/2_dyson-daniels.png"
   },
   {
    "rank": 3,
-   "player": "Nikola Jokić",
-   "team": "DEN",
-   "team_name": "Denver Nuggets",
-   "line": "22 PTS · 14 REB · 14 AST",
-   "game": "W 116–108 @ GSW",
-   "game_score": 29.2,
-   "image": "assets/cards/2026-12-25/3_nikola-jokic.png"
+   "player": "Cam Spencer",
+   "team": "MEM",
+   "team_name": "Memphis Grizzlies",
+   "line": "20 PTS · 4 REB · 11 AST",
+   "game": "W 122–100 @ LAC",
+   "game_score": 24.9,
+   "image": "assets/cards/2026-12-26/3_cam-spencer.png"
   }
  ]
 }
