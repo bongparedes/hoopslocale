@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:48+08:00",
+ "updated": "2026-12-27T23:07+08:00",
  "players": [
   {
    "name": "Boogie Ellis",
@@ -57,10 +57,10 @@
     }
    },
    "missed": {
-    "count": 1,
+    "count": 2,
     "team": "Joventut Badalona",
     "from": "2026-12-20",
-    "to": "2026-12-20"
+    "to": "2026-12-27"
    }
   },
   {
@@ -78,19 +78,19 @@
     "team_logo": "https://media.api-sports.io/basketball/teams/410.png",
     "opponent": "KK Krka Novo mesto",
     "where": "@",
-    "result": "",
-    "score": "50–50",
-    "final": false,
-    "status_text": "Halftime",
+    "result": "W",
+    "score": "93–86",
+    "final": true,
+    "status_text": "Final",
     "dnp": false,
-    "min": "06:10",
+    "min": "21:25",
     "pts": 2,
     "reb": 1,
-    "ast": 0,
+    "ast": 2,
     "stl": null,
     "blk": null,
     "fgm": 0,
-    "fga": 0,
+    "fga": 1,
     "tpm": 0,
     "tpa": 0,
     "ftm": 2,
@@ -104,11 +104,11 @@
     "gp": 12,
     "tracked_gp": 1,
     "since": "2026-12-27",
-    "min": 18.8,
+    "min": 20.1,
     "pts": 6.0,
     "reb": 3.7,
-    "ast": 0.5,
-    "fg_pct": 50.0,
+    "ast": 0.6,
+    "fg_pct": 45.8,
     "tp_pct": 36.0,
     "ft_pct": 80.7,
     "base": {
@@ -246,19 +246,19 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/410.png",
    "opponent": "KK Krka Novo mesto",
    "where": "@",
-   "result": "",
-   "score": "50–50",
-   "final": false,
-   "status_text": "Halftime",
+   "result": "W",
+   "score": "93–86",
+   "final": true,
+   "status_text": "Final",
    "dnp": false,
-   "min": "06:10",
+   "min": "21:25",
    "pts": 2,
    "reb": 1,
-   "ast": 0,
+   "ast": 2,
    "stl": null,
    "blk": null,
    "fgm": 0,
-   "fga": 0,
+   "fga": 1,
    "tpm": 0,
    "tpa": 0,
    "ftm": 2,
@@ -423,6 +423,10 @@
    "acb-513099.json": {
     "date": "2026-12-20",
     "listed": []
+   },
+   "acb-513108.json": {
+    "date": "2026-12-27",
+    "listed": []
    }
   },
   "acb|Unicaja": {
@@ -509,6 +513,26 @@
   },
   "bbl|Bonn": {
    "bbl-509392.json": {
+    "date": "2026-12-27",
+    "listed": []
+   }
+  },
+  "aba|Cibona": {
+   "aba-517740.json": {
+    "date": "2026-12-27",
+    "listed": [
+     "Kamaka Hepa"
+    ]
+   }
+  },
+  "aba|KK Krka Novo mesto": {
+   "aba-517740.json": {
+    "date": "2026-12-27",
+    "listed": []
+   }
+  },
+  "acb|Manresa": {
+   "acb-513108.json": {
     "date": "2026-12-27",
     "listed": []
    }
