@@ -302,7 +302,10 @@ def fiba_label(game_league, tip):
 def apisports_games(key, apisports_leagues, days):
     """One API-Sports request per day returns every basketball game; keep the ones we follow."""
     found = {lg["key"]: [] for lg in apisports_leagues}
-    for day in days:
+    # The free plan's "tomorrow" goes by UTC, 8 hours behind Manila. Between midnight and 8 AM
+    # Manila time our tomorrow is one day too far, and asking for it is refused: skip it then.
+    last_allowed = datetime.now(timezone.utc).date() + timedelta(days=1)
+    for day in (d for d in days if d <= last_allowed):
         for g in ask_apisports(key, "games", {"date": day.isoformat(), "timezone": "Asia/Manila"}):
             for league in apisports_leagues:
                 if not league_matches(league, g["league"], g.get("country")):
@@ -329,6 +332,17 @@ def apisports_games(key, apisports_leagues, days):
                 found[league["key"]].append(game)
                 break
     return found
+
+
+def last_published(league_key, days):
+    """This league's games from the last scores.json, so its tab isn't emptied when a source fails."""
+    try:
+        saved = json.loads(OUTPUT_FILE.read_text(encoding="utf-8"))["leagues"]
+    except (OSError, ValueError, KeyError):
+        return []
+    wanted = {d.isoformat() for d in days}
+    return [{**{k: v for k, v in g.items() if k != "box"}, "_fetch": None}
+            for lg in saved if lg["key"] == league_key for g in lg["games"] if g["date"] in wanted]
 
 
 def find_leagues(key, words):
@@ -483,7 +497,9 @@ def main():
                 apisports_days = days[DAYS_BACK - APISPORTS_DAYS_BACK:]
                 results.update(apisports_games(key, apisports_leagues, apisports_days))
             except RuntimeError as problem:
-                problems.append(f"API-Sports: {problem}")
+                problems.append(f"API-Sports: {problem} (keeping the last published games)")
+                for lg in apisports_leagues:
+                    results[lg["key"]] = last_published(lg["key"], days)
 
     all_games = [g for lg in leagues for g in results[lg["key"]]]
     if not args.no_box:

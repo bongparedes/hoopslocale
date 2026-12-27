@@ -5,7 +5,8 @@
 # It also marks the Filipino players in every box score, which the website shows in bold.
 # The website (on Netlify) reads its live data from there, so these updates use no Netlify credits.
 #
-# Runs at 2 PM, 4 PM, 8 PM and 11 PM Manila time. To run it now: GitHub -> Actions ->
+# Runs at 2 PM, 4 PM, 8 PM and 11 PM Manila time (GitHub sometimes starts it hours late; runs after
+# midnight are fine too). To run it now: GitHub -> Actions ->
 # "Update scores and cards" -> Run workflow.
 # Needs the API-Sports key saved as a repository secret called APISPORTS_KEY.
 
