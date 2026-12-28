@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:39+08:00",
+ "updated": "2026-12-29T05:52+08:00",
  "players": [
   {
    "name": "Boogie Ellis",
@@ -78,19 +78,19 @@
     "team_logo": "https://media.api-sports.io/basketball/teams/410.png",
     "opponent": "Zabok",
     "where": "@",
-    "result": "",
-    "score": "59–43",
-    "final": false,
-    "status_text": "Quarter 3",
+    "result": "W",
+    "score": "87–61",
+    "final": true,
+    "status_text": "Final",
     "dnp": false,
-    "min": "17:23",
-    "pts": 3,
-    "reb": 2,
+    "min": "18:43",
+    "pts": 5,
+    "reb": 3,
     "ast": 2,
     "stl": null,
     "blk": null,
-    "fgm": 1,
-    "fga": 5,
+    "fgm": 2,
+    "fga": 6,
     "tpm": 1,
     "tpa": 4,
     "ftm": 0,
@@ -216,19 +216,19 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/410.png",
    "opponent": "Zabok",
    "where": "@",
-   "result": "",
-   "score": "59–43",
-   "final": false,
-   "status_text": "Quarter 3",
+   "result": "W",
+   "score": "87–61",
+   "final": true,
+   "status_text": "Final",
    "dnp": false,
-   "min": "17:23",
-   "pts": 3,
-   "reb": 2,
+   "min": "18:43",
+   "pts": 5,
+   "reb": 3,
    "ast": 2,
    "stl": null,
    "blk": null,
-   "fgm": 1,
-   "fga": 5,
+   "fgm": 2,
+   "fga": 6,
    "tpm": 1,
    "tpa": 4,
    "ftm": 0,
@@ -497,6 +497,12 @@
     "listed": [
      "Kamaka Hepa"
     ]
+   },
+   "hrv-514090.json": {
+    "date": "2026-12-29",
+    "listed": [
+     "Kamaka Hepa"
+    ]
    }
   },
   "bcl|Cibona": {
@@ -564,6 +570,12 @@
   "acb|Manresa": {
    "acb-513108.json": {
     "date": "2026-12-27",
+    "listed": []
+   }
+  },
+  "hrv|Zabok": {
+   "hrv-514090.json": {
+    "date": "2026-12-29",
     "listed": []
    }
   }
