@@ -1,37 +1,37 @@
 {
- "date": "2026-12-26",
- "date_label": "December 26, 2026",
+ "date": "2026-12-27",
+ "date_label": "December 27, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Cooper Flagg",
-   "team": "DAL",
-   "team_name": "Dallas Mavericks",
-   "line": "41 PTS · 7 REB · 15 AST",
-   "game": "W 117–109 vs PHX",
-   "game_score": 37.6,
-   "image": "assets/cards/2026-12-26/1_cooper-flagg.png"
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "team_name": "Philadelphia 76ers",
+   "line": "39 PTS · 5 REB · 8 AST",
+   "game": "W 119–117 @ LAC",
+   "game_score": 35.8,
+   "image": "assets/cards/2026-12-27/1_tyrese-maxey.png"
   },
   {
    "rank": 2,
-   "player": "Dyson Daniels",
-   "team": "ATL",
-   "team_name": "Atlanta Hawks",
-   "line": "22 PTS · 14 REB · 4 AST",
-   "game": "L 107–111 vs CHA",
-   "game_score": 25.4,
-   "image": "assets/cards/2026-12-26/2_dyson-daniels.png"
+   "player": "Austin Reaves",
+   "team": "LAL",
+   "team_name": "Los Angeles Lakers",
+   "line": "40 PTS · 3 REB · 9 AST",
+   "game": "W 110–98 vs MEM",
+   "game_score": 32.2,
+   "image": "assets/cards/2026-12-27/2_austin-reaves.png"
   },
   {
    "rank": 3,
-   "player": "Cam Spencer",
-   "team": "MEM",
-   "team_name": "Memphis Grizzlies",
-   "line": "20 PTS · 4 REB · 11 AST",
-   "game": "W 122–100 @ LAC",
-   "game_score": 24.9,
-   "image": "assets/cards/2026-12-26/3_cam-spencer.png"
+   "player": "Alperen Sengun",
+   "team": "HOU",
+   "team_name": "Houston Rockets",
+   "line": "36 PTS · 18 REB · 4 AST",
+   "game": "L 102–119 vs OKC",
+   "game_score": 30.1,
+   "image": "assets/cards/2026-12-27/3_alperen-sengun.png"
   }
  ]
 }
