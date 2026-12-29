@@ -1,37 +1,37 @@
 {
- "date": "2026-12-27",
- "date_label": "December 27, 2026",
+ "date": "2026-12-28",
+ "date_label": "December 28, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Tyrese Maxey",
-   "team": "PHI",
-   "team_name": "Philadelphia 76ers",
-   "line": "39 PTS · 5 REB · 8 AST",
-   "game": "W 119–117 @ LAC",
-   "game_score": 35.8,
-   "image": "assets/cards/2026-12-27/1_tyrese-maxey.png"
+   "player": "Brandon Williams",
+   "team": "GSW",
+   "team_name": "Golden State Warriors",
+   "line": "34 PTS · 5 REB · 5 AST",
+   "game": "L 107–110 @ PHX",
+   "game_score": 28.5,
+   "image": "assets/cards/2026-12-28/1_brandon-williams.png"
   },
   {
    "rank": 2,
-   "player": "Austin Reaves",
-   "team": "LAL",
-   "team_name": "Los Angeles Lakers",
-   "line": "40 PTS · 3 REB · 9 AST",
-   "game": "W 110–98 vs MEM",
-   "game_score": 32.2,
-   "image": "assets/cards/2026-12-27/2_austin-reaves.png"
+   "player": "Devin Booker",
+   "team": "PHX",
+   "team_name": "Phoenix Suns",
+   "line": "32 PTS · 1 REB · 4 AST",
+   "game": "W 110–107 vs GSW",
+   "game_score": 24.6,
+   "image": "assets/cards/2026-12-28/2_devin-booker.png"
   },
   {
    "rank": 3,
-   "player": "Alperen Sengun",
-   "team": "HOU",
-   "team_name": "Houston Rockets",
-   "line": "36 PTS · 18 REB · 4 AST",
-   "game": "L 102–119 vs OKC",
-   "game_score": 30.1,
-   "image": "assets/cards/2026-12-27/3_alperen-sengun.png"
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "team_name": "Minnesota Timberwolves",
+   "line": "17 PTS · 20 REB · 6 AST",
+   "game": "W 113–101 @ DEN",
+   "game_score": 23.3,
+   "image": "assets/cards/2026-12-28/3_rudy-gobert.png"
   }
  ]
 }
