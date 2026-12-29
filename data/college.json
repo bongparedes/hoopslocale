@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:28+08:00",
+ "updated": "2026-12-30T05:45+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -469,10 +469,10 @@
    "games": 0,
    "averages": null,
    "missed": {
-    "count": 15,
+    "count": 16,
     "team": "UNC Asheville",
     "from": "2026-11-03",
-    "to": "2026-12-22"
+    "to": "2026-12-30"
    }
   },
   {
@@ -592,23 +592,23 @@
     "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/harvard.svg",
     "opponent": "Bryant",
     "where": "@",
-    "result": "",
-    "score": "27–19",
-    "final": false,
-    "status_text": "1st 07:02",
+    "result": "W",
+    "score": "75–51",
+    "final": true,
+    "status_text": "Final",
     "dnp": false,
-    "min": "7:00",
-    "pts": 14,
-    "reb": 0,
-    "ast": 0,
+    "min": "26:42",
+    "pts": 24,
+    "reb": 1,
+    "ast": 1,
     "stl": 0,
-    "blk": 0,
-    "fgm": 5,
-    "fga": 6,
-    "tpm": 3,
-    "tpa": 3,
-    "ftm": 1,
-    "fta": 1,
+    "blk": 1,
+    "fgm": 9,
+    "fga": 15,
+    "tpm": 4,
+    "tpa": 5,
+    "ftm": 2,
+    "fta": 2,
     "game": "ncaa-6655446.json",
     "box": "data/box/ncaa-6655446.json",
     "feed_name": "Thomas Batties II"
@@ -618,13 +618,13 @@
     "gp": 14,
     "tracked_gp": 14,
     "since": "2026-11-03",
-    "min": 29.9,
-    "pts": 11.6,
-    "reb": 3.5,
-    "ast": 2.0,
-    "fg_pct": 41.8,
-    "tp_pct": 26.4,
-    "ft_pct": 80.0
+    "min": 31.3,
+    "pts": 12.4,
+    "reb": 3.6,
+    "ast": 2.1,
+    "fg_pct": 42.0,
+    "tp_pct": 27.0,
+    "ft_pct": 81.0
    },
    "missed": null
   },
@@ -1083,23 +1083,23 @@
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/harvard.svg",
    "opponent": "Bryant",
    "where": "@",
-   "result": "",
-   "score": "27–19",
-   "final": false,
-   "status_text": "1st 07:02",
+   "result": "W",
+   "score": "75–51",
+   "final": true,
+   "status_text": "Final",
    "dnp": false,
-   "min": "7:00",
-   "pts": 14,
-   "reb": 0,
-   "ast": 0,
+   "min": "26:42",
+   "pts": 24,
+   "reb": 1,
+   "ast": 1,
    "stl": 0,
-   "blk": 0,
-   "fgm": 5,
-   "fga": 6,
-   "tpm": 3,
-   "tpa": 3,
-   "ftm": 1,
-   "fta": 1,
+   "blk": 1,
+   "fgm": 9,
+   "fga": 15,
+   "tpm": 4,
+   "tpa": 5,
+   "ftm": 2,
+   "fta": 2,
    "game": "ncaa-6655446.json",
    "box": "data/box/ncaa-6655446.json",
    "feed_name": "Thomas Batties II"
@@ -7110,6 +7110,12 @@
     "listed": [
      "Thomas Batties"
     ]
+   },
+   "ncaa-6655446.json": {
+    "date": "2026-12-30",
+    "listed": [
+     "Thomas Batties"
+    ]
    }
   },
   "ncaa|UNC Asheville": {
@@ -7171,6 +7177,10 @@
    },
    "ncaa-6652428.json": {
     "date": "2026-12-22",
+    "listed": []
+   },
+   "ncaa-6655142.json": {
+    "date": "2026-12-30",
     "listed": []
    }
   },
