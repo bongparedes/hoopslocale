@@ -1,137 +1,17 @@
 {
- "updated": "2026-12-29T22:39+08:00",
+ "updated": "2026-12-30T00:15+08:00",
  "days": [
-  "2026-12-26",
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "leagues": [
   {
    "key": "nba",
    "name": "NBA",
    "games": [
-    {
-     "id": "0022600010",
-     "league": "nba",
-     "date": "2026-12-26",
-     "time": "1:00 AM",
-     "tip": "2026-12-26T01:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "New York Knicks",
-      "code": "NYK",
-      "logo": "https://cdn.nba.com/logos/nba/1610612752/global/L/logo.svg",
-      "score": 91
-     },
-     "away": {
-      "name": "San Antonio Spurs",
-      "code": "SAS",
-      "logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
-      "score": 93
-     },
-     "us_date": "2026-12-25",
-     "box": "data/box/nba-0022600010.json"
-    },
-    {
-     "id": "0022600011",
-     "league": "nba",
-     "date": "2026-12-26",
-     "time": "3:30 AM",
-     "tip": "2026-12-26T03:30+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Boston Celtics",
-      "code": "BOS",
-      "logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg",
-      "score": 131
-     },
-     "away": {
-      "name": "Miami Heat",
-      "code": "MIA",
-      "logo": "https://cdn.nba.com/logos/nba/1610612748/global/L/logo.svg",
-      "score": 85
-     },
-     "us_date": "2026-12-25",
-     "box": "data/box/nba-0022600011.json"
-    },
-    {
-     "id": "0022600012",
-     "league": "nba",
-     "date": "2026-12-26",
-     "time": "6:00 AM",
-     "tip": "2026-12-26T06:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Los Angeles Lakers",
-      "code": "LAL",
-      "logo": "https://cdn.nba.com/logos/nba/1610612747/global/L/logo.svg",
-      "score": 104
-     },
-     "away": {
-      "name": "Philadelphia 76ers",
-      "code": "PHI",
-      "logo": "https://cdn.nba.com/logos/nba/1610612755/global/L/logo.svg",
-      "score": 126
-     },
-     "us_date": "2026-12-25",
-     "box": "data/box/nba-0022600012.json"
-    },
-    {
-     "id": "0022600013",
-     "league": "nba",
-     "date": "2026-12-26",
-     "time": "9:00 AM",
-     "tip": "2026-12-26T09:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Minnesota Timberwolves",
-      "code": "MIN",
-      "logo": "https://cdn.nba.com/logos/nba/1610612750/global/L/logo.svg",
-      "score": 107
-     },
-     "away": {
-      "name": "Oklahoma City Thunder",
-      "code": "OKC",
-      "logo": "https://cdn.nba.com/logos/nba/1610612760/global/L/logo.svg",
-      "score": 114
-     },
-     "us_date": "2026-12-25",
-     "box": "data/box/nba-0022600013.json"
-    },
-    {
-     "id": "0022600014",
-     "league": "nba",
-     "date": "2026-12-26",
-     "time": "11:30 AM",
-     "tip": "2026-12-26T11:30+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Golden State Warriors",
-      "code": "GSW",
-      "logo": "https://cdn.nba.com/logos/nba/1610612744/global/L/logo.svg",
-      "score": 108
-     },
-     "away": {
-      "name": "Denver Nuggets",
-      "code": "DEN",
-      "logo": "https://cdn.nba.com/logos/nba/1610612743/global/L/logo.svg",
-      "score": 116
-     },
-     "us_date": "2026-12-25",
-     "box": "data/box/nba-0022600014.json"
-    },
     {
      "id": "0022600438",
      "league": "nba",
@@ -823,6 +703,116 @@
       "logo": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png",
       "score": null
      }
+    },
+    {
+     "id": "E2026_197",
+     "league": "euroleague",
+     "date": "2026-12-31",
+     "time": "1:30 AM",
+     "tip": "2026-12-31T01:30+08:00",
+     "status": "upcoming",
+     "status_text": "1:30 AM PHT",
+     "round": "Round 20",
+     "home": {
+      "name": "Anadolu Efes",
+      "code": "EFS",
+      "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png",
+      "score": null
+     },
+     "away": {
+      "name": "FC Barcelona",
+      "code": "BAR",
+      "logo": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png",
+      "score": null
+     }
+    },
+    {
+     "id": "E2026_198",
+     "league": "euroleague",
+     "date": "2026-12-31",
+     "time": "3:00 AM",
+     "tip": "2026-12-31T03:00+08:00",
+     "status": "upcoming",
+     "status_text": "3:00 AM PHT",
+     "round": "Round 20",
+     "home": {
+      "name": "Bayern Munich",
+      "code": "BAY",
+      "logo": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png",
+      "score": null
+     },
+     "away": {
+      "name": "Besiktas",
+      "code": "BJK",
+      "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png",
+      "score": null
+     }
+    },
+    {
+     "id": "E2026_196",
+     "league": "euroleague",
+     "date": "2026-12-31",
+     "time": "3:00 AM",
+     "tip": "2026-12-31T03:00+08:00",
+     "status": "upcoming",
+     "status_text": "3:00 AM PHT",
+     "round": "Round 20",
+     "home": {
+      "name": "LDLC ASVEL",
+      "code": "ASV",
+      "logo": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png",
+      "score": null
+     },
+     "away": {
+      "name": "Olympiacos",
+      "code": "OLY",
+      "logo": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png",
+      "score": null
+     }
+    },
+    {
+     "id": "E2026_199",
+     "league": "euroleague",
+     "date": "2026-12-31",
+     "time": "3:30 AM",
+     "tip": "2026-12-31T03:30+08:00",
+     "status": "upcoming",
+     "status_text": "3:30 AM PHT",
+     "round": "Round 20",
+     "home": {
+      "name": "Virtus Bologna",
+      "code": "VIR",
+      "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png",
+      "score": null
+     },
+     "away": {
+      "name": "Milan",
+      "code": "MIL",
+      "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png",
+      "score": null
+     }
+    },
+    {
+     "id": "E2026_200",
+     "league": "euroleague",
+     "date": "2026-12-31",
+     "time": "3:45 AM",
+     "tip": "2026-12-31T03:45+08:00",
+     "status": "upcoming",
+     "status_text": "3:45 AM PHT",
+     "round": "Round 20",
+     "home": {
+      "name": "Paris",
+      "code": "PBB",
+      "logo": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png",
+      "score": null
+     },
+     "away": {
+      "name": "Crvena Zvezda",
+      "code": "CZV",
+      "logo": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png",
+      "score": null
+     }
     }
    ]
   },
@@ -981,27 +971,6 @@
    "key": "kbl",
    "name": "KBL",
    "games": [
-    {
-     "id": "512160",
-     "league": "kbl",
-     "date": "2026-12-28",
-     "time": "6:00 PM",
-     "tip": "2026-12-28T18:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Wonju DB",
-      "logo": "https://media.api-sports.io/basketball/teams/1111.png",
-      "score": 75
-     },
-     "away": {
-      "name": "Suwon KT",
-      "logo": "https://media.api-sports.io/basketball/teams/3173.png",
-      "score": 104
-     },
-     "box": "data/box/kbl-512160.json"
-    },
     {
      "id": "512161",
      "league": "kbl",
@@ -1248,6 +1217,106 @@
      "away": {
       "name": "San Diego St.",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/san-diego-st.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6662759",
+     "league": "ncaa",
+     "date": "2026-12-31",
+     "time": "4:00 AM",
+     "tip": "2026-12-31T04:00+08:00",
+     "status": "scheduled",
+     "status_text": "4:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Jefferson",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/philadelphia-u.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Southern Conn. St.",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/southern-conn-st.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6653286",
+     "league": "ncaa",
+     "date": "2026-12-31",
+     "time": "8:00 AM",
+     "tip": "2026-12-31T08:00+08:00",
+     "status": "scheduled",
+     "status_text": "8:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Bucknell",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/bucknell.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Colgate",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/colgate.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6655156",
+     "league": "ncaa",
+     "date": "2026-12-31",
+     "time": "8:00 AM",
+     "tip": "2026-12-31T08:00+08:00",
+     "status": "scheduled",
+     "status_text": "8:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "George Mason",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/george-mason.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Richmond",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/richmond.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6655346",
+     "league": "ncaa",
+     "date": "2026-12-31",
+     "time": "8:30 AM",
+     "tip": "2026-12-31T08:30+08:00",
+     "status": "scheduled",
+     "status_text": "8:30 AM PHT",
+     "round": "",
+     "home": {
+      "name": "UAB",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uab.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Tulane",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/tulane.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6653782",
+     "league": "ncaa",
+     "date": "2026-12-31",
+     "time": "9:00 AM",
+     "tip": "2026-12-31T09:00+08:00",
+     "status": "scheduled",
+     "status_text": "9:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Georgetown",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/georgetown.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Xavier",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/xavier.svg",
       "score": null
      }
     }
