@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:47+08:00",
+ "updated": "2026-12-30T23:49+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -676,20 +676,20 @@
    },
    "games": 13,
    "averages": {
-    "gp": 24,
+    "gp": 25,
     "tracked_gp": 0,
     "since": null,
-    "min": 14.2,
+    "min": 13.9,
     "pts": 3.2,
     "reb": 4.0,
     "ast": 0.6,
-    "fg_pct": 55.4,
+    "fg_pct": 56.1,
     "tp_pct": 0.0,
-    "ft_pct": 60.9,
+    "ft_pct": 60.0,
     "base": {
      "as_of": "2026-12-30",
      "source": "B.League",
-     "gp": 24,
+     "gp": 25,
      "official": true
     }
    },
@@ -733,20 +733,20 @@
    },
    "games": 12,
    "averages": {
-    "gp": 24,
+    "gp": 25,
     "tracked_gp": 0,
     "since": null,
     "min": 13.0,
-    "pts": 5.3,
-    "reb": 4.0,
+    "pts": 5.0,
+    "reb": 3.9,
     "ast": 0.4,
-    "fg_pct": 48.3,
+    "fg_pct": 47.5,
     "tp_pct": 0.0,
     "ft_pct": 27.8,
     "base": {
      "as_of": "2026-12-30",
      "source": "B.League",
-     "gp": 24,
+     "gp": 25,
      "official": true
     }
    },
@@ -790,20 +790,20 @@
    },
    "games": 14,
    "averages": {
-    "gp": 27,
+    "gp": 28,
     "tracked_gp": 0,
     "since": null,
-    "min": 24.6,
-    "pts": 9.7,
+    "min": 24.9,
+    "pts": 9.5,
     "reb": 3.3,
     "ast": 2.6,
-    "fg_pct": 42.3,
-    "tp_pct": 31.6,
-    "ft_pct": 65.6,
+    "fg_pct": 41.8,
+    "tp_pct": 30.9,
+    "ft_pct": 64.6,
     "base": {
      "as_of": "2026-12-30",
      "source": "B.League",
-     "gp": 27,
+     "gp": 28,
      "official": true
     }
    },
@@ -847,20 +847,20 @@
    },
    "games": 9,
    "averages": {
-    "gp": 22,
+    "gp": 23,
     "tracked_gp": 0,
     "since": null,
-    "min": 19.4,
-    "pts": 10.1,
+    "min": 19.0,
+    "pts": 9.8,
     "reb": 1.9,
-    "ast": 3.4,
-    "fg_pct": 35.4,
+    "ast": 3.3,
+    "fg_pct": 35.1,
     "tp_pct": 34.3,
     "ft_pct": 92.3,
     "base": {
      "as_of": "2026-12-30",
      "source": "B.League",
-     "gp": 22,
+     "gp": 23,
      "official": true
     }
    },
@@ -961,20 +961,20 @@
    },
    "games": 15,
    "averages": {
-    "gp": 27,
+    "gp": 28,
     "tracked_gp": 0,
     "since": null,
     "min": 24.8,
-    "pts": 10.4,
+    "pts": 10.3,
     "reb": 3.3,
     "ast": 1.9,
-    "fg_pct": 42.5,
-    "tp_pct": 34.0,
+    "fg_pct": 42.2,
+    "tp_pct": 33.7,
     "ft_pct": 75.0,
     "base": {
      "as_of": "2026-12-30",
      "source": "B.League",
-     "gp": 27,
+     "gp": 28,
      "official": true
     }
    },

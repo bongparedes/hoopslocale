@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:47+08:00",
+ "updated": "2026-12-30T23:49+08:00",
  "days": [
   "2026-12-27",
   "2026-12-28",
@@ -1095,7 +1095,7 @@
      "time": "1:05 PM",
      "tip": "2026-12-30T13:05+08:00",
      "status": "final",
-     "status_text": "Final",
+     "status_text": "Final (OT)",
      "round": "",
      "home": {
       "name": "Ryukyu",
