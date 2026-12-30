@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:45+08:00",
+ "updated": "2026-12-30T21:47+08:00",
  "players": [
   {
    "name": "Jordan Clarkson",
@@ -123,46 +123,46 @@
    "team_logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
    "last": {
     "player": "Dylan Harper",
-    "date": "2026-12-28",
+    "date": "2026-12-30",
     "league": "nba",
     "league_name": "NBA",
     "team": "San Antonio Spurs",
     "team_logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
-    "opponent": "Atlanta Hawks",
-    "where": "vs",
+    "opponent": "Memphis Grizzlies",
+    "where": "@",
     "result": "W",
-    "score": "132–96",
+    "score": "123–104",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "27:41",
-    "pts": 26,
-    "reb": 4,
-    "ast": 8,
-    "stl": 3,
-    "blk": 0,
-    "fgm": 11,
-    "fga": 19,
-    "tpm": 4,
-    "tpa": 9,
+    "min": "33:20",
+    "pts": 20,
+    "reb": 6,
+    "ast": 6,
+    "stl": 0,
+    "blk": 2,
+    "fgm": 9,
+    "fga": 16,
+    "tpm": 2,
+    "tpa": 4,
     "ftm": 0,
-    "fta": 1,
-    "game": "nba-0022600453.json",
-    "box": "data/box/nba-0022600453.json",
+    "fta": 0,
+    "game": "nba-0022600466.json",
+    "box": "data/box/nba-0022600466.json",
     "feed_name": "Dylan Harper"
    },
-   "games": 9,
+   "games": 10,
    "averages": {
-    "gp": 27,
-    "tracked_gp": 4,
+    "gp": 28,
+    "tracked_gp": 5,
     "since": "2026-12-22",
-    "min": 30.6,
-    "pts": 19.0,
-    "reb": 4.9,
+    "min": 30.7,
+    "pts": 19.1,
+    "reb": 5.0,
     "ast": 4.8,
-    "fg_pct": 50.8,
-    "tp_pct": 29.0,
-    "ft_pct": 82.9,
+    "fg_pct": 51.0,
+    "tp_pct": 29.6,
+    "ft_pct": 82.2,
     "base": {
      "as_of": "2026-12-21",
      "source": "NBA.com",
@@ -237,46 +237,46 @@
    "team_logo": "https://cdn.nba.com/logos/nba/1610612760/global/L/logo.svg",
    "last": {
     "player": "Jared McCain",
-    "date": "2026-12-28",
+    "date": "2026-12-30",
     "league": "nba",
     "league_name": "NBA",
     "team": "Oklahoma City Thunder",
     "team_logo": "https://cdn.nba.com/logos/nba/1610612760/global/L/logo.svg",
-    "opponent": "Houston Rockets",
-    "where": "@",
+    "opponent": "Milwaukee Bucks",
+    "where": "vs",
     "result": "W",
-    "score": "119–102",
+    "score": "116–104",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "30:39",
-    "pts": 29,
-    "reb": 5,
-    "ast": 5,
+    "min": "31:55",
+    "pts": 16,
+    "reb": 1,
+    "ast": 2,
     "stl": 0,
     "blk": 0,
-    "fgm": 10,
-    "fga": 16,
-    "tpm": 5,
-    "tpa": 9,
-    "ftm": 4,
-    "fta": 7,
-    "game": "nba-0022600446.json",
-    "box": "data/box/nba-0022600446.json",
+    "fgm": 5,
+    "fga": 13,
+    "tpm": 3,
+    "tpa": 8,
+    "ftm": 3,
+    "fta": 3,
+    "game": "nba-0022600467.json",
+    "box": "data/box/nba-0022600467.json",
     "feed_name": "Jared McCain"
    },
-   "games": 10,
+   "games": 11,
    "averages": {
-    "gp": 32,
-    "tracked_gp": 4,
+    "gp": 33,
+    "tracked_gp": 5,
     "since": "2026-12-23",
-    "min": 29.1,
+    "min": 29.2,
     "pts": 16.4,
     "reb": 3.1,
     "ast": 1.8,
-    "fg_pct": 45.3,
+    "fg_pct": 45.2,
     "tp_pct": 36.3,
-    "ft_pct": 79.9,
+    "ft_pct": 80.4,
     "base": {
      "as_of": "2026-12-21",
      "source": "NBA.com",
@@ -288,6 +288,66 @@
   }
  ],
  "games": [
+  {
+   "player": "Jared McCain",
+   "date": "2026-12-30",
+   "league": "nba",
+   "league_name": "NBA",
+   "team": "Oklahoma City Thunder",
+   "team_logo": "https://cdn.nba.com/logos/nba/1610612760/global/L/logo.svg",
+   "opponent": "Milwaukee Bucks",
+   "where": "vs",
+   "result": "W",
+   "score": "116–104",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "31:55",
+   "pts": 16,
+   "reb": 1,
+   "ast": 2,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 5,
+   "fga": 13,
+   "tpm": 3,
+   "tpa": 8,
+   "ftm": 3,
+   "fta": 3,
+   "game": "nba-0022600467.json",
+   "box": "data/box/nba-0022600467.json",
+   "feed_name": "Jared McCain"
+  },
+  {
+   "player": "Dylan Harper",
+   "date": "2026-12-30",
+   "league": "nba",
+   "league_name": "NBA",
+   "team": "San Antonio Spurs",
+   "team_logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
+   "opponent": "Memphis Grizzlies",
+   "where": "@",
+   "result": "W",
+   "score": "123–104",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "33:20",
+   "pts": 20,
+   "reb": 6,
+   "ast": 6,
+   "stl": 0,
+   "blk": 2,
+   "fgm": 9,
+   "fga": 16,
+   "tpm": 2,
+   "tpa": 4,
+   "ftm": 0,
+   "fta": 0,
+   "game": "nba-0022600466.json",
+   "box": "data/box/nba-0022600466.json",
+   "feed_name": "Dylan Harper"
+  },
   {
    "player": "Ron Harper Jr.",
    "date": "2026-12-29",
@@ -1894,6 +1954,10 @@
    "nba-0022600450.json": {
     "date": "2026-12-28",
     "listed": []
+   },
+   "nba-0022600463.json": {
+    "date": "2026-12-30",
+    "listed": []
    }
   },
   "nba|Atlanta Hawks": {
@@ -1931,6 +1995,10 @@
    },
    "nba-0022600453.json": {
     "date": "2026-12-28",
+    "listed": []
+   },
+   "nba-0022600462.json": {
+    "date": "2026-12-30",
     "listed": []
    }
   },
@@ -2230,6 +2298,10 @@
    "nba-0022600457.json": {
     "date": "2026-12-28",
     "listed": []
+   },
+   "nba-0022600470.json": {
+    "date": "2026-12-30",
+    "listed": []
    }
   },
   "nba|San Antonio Spurs": {
@@ -2298,6 +2370,12 @@
     "listed": [
      "Dylan Harper"
     ]
+   },
+   "nba-0022600466.json": {
+    "date": "2026-12-30",
+    "listed": [
+     "Dylan Harper"
+    ]
    }
   },
   "nba|Memphis Grizzlies": {
@@ -2340,6 +2418,10 @@
    "nba-0022600457.json": {
     "date": "2026-12-28",
     "listed": []
+   },
+   "nba-0022600466.json": {
+    "date": "2026-12-30",
+    "listed": []
    }
   },
   "nba|Houston Rockets": {
@@ -2377,6 +2459,10 @@
    },
    "nba-0022600446.json": {
     "date": "2026-12-28",
+    "listed": []
+   },
+   "nba-0022600470.json": {
+    "date": "2026-12-30",
     "listed": []
    }
   },
@@ -2424,6 +2510,10 @@
    "nba-0022600449.json": {
     "date": "2026-12-28",
     "listed": []
+   },
+   "nba-0022600468.json": {
+    "date": "2026-12-30",
+    "listed": []
    }
   },
   "nba|Miami Heat": {
@@ -2469,6 +2559,10 @@
    },
    "nba-0022600448.json": {
     "date": "2026-12-28",
+    "listed": []
+   },
+   "nba-0022600465.json": {
+    "date": "2026-12-30",
     "listed": []
    }
   },
@@ -2554,6 +2648,10 @@
    "nba-0022600456.json": {
     "date": "2026-12-28",
     "listed": []
+   },
+   "nba-0022600464.json": {
+    "date": "2026-12-30",
+    "listed": []
    }
   },
   "nba|Charlotte Hornets": {
@@ -2599,6 +2697,10 @@
    },
    "nba-0022600448.json": {
     "date": "2026-12-28",
+    "listed": []
+   },
+   "nba-0022600463.json": {
+    "date": "2026-12-30",
     "listed": []
    }
   },
@@ -2659,6 +2761,12 @@
    },
    "nba-0022600446.json": {
     "date": "2026-12-28",
+    "listed": [
+     "Jared McCain"
+    ]
+   },
+   "nba-0022600467.json": {
+    "date": "2026-12-30",
     "listed": [
      "Jared McCain"
     ]
@@ -2784,6 +2892,10 @@
    "nba-0022600456.json": {
     "date": "2026-12-28",
     "listed": []
+   },
+   "nba-0022600469.json": {
+    "date": "2026-12-30",
+    "listed": []
    }
   },
   "nba|Milwaukee Bucks": {
@@ -2826,6 +2938,10 @@
    "nba-0022600450.json": {
     "date": "2026-12-28",
     "listed": []
+   },
+   "nba-0022600467.json": {
+    "date": "2026-12-30",
+    "listed": []
    }
   },
   "nba|Dallas Mavericks": {
@@ -2859,6 +2975,10 @@
    },
    "nba-0022600444.json": {
     "date": "2026-12-27",
+    "listed": []
+   },
+   "nba-0022600465.json": {
+    "date": "2026-12-30",
     "listed": []
    }
   },
@@ -2948,6 +3068,10 @@
    "nba-0022600454.json": {
     "date": "2026-12-28",
     "listed": []
+   },
+   "nba-0022600464.json": {
+    "date": "2026-12-30",
+    "listed": []
    }
   },
   "nba|Sacramento Kings": {
@@ -2985,6 +3109,10 @@
    },
    "nba-0022600451.json": {
     "date": "2026-12-28",
+    "listed": []
+   },
+   "nba-0022600469.json": {
+    "date": "2026-12-30",
     "listed": []
    }
   },
@@ -3089,6 +3217,10 @@
    },
    "nba-0022600443.json": {
     "date": "2026-12-27",
+    "listed": []
+   },
+   "nba-0022600462.json": {
+    "date": "2026-12-30",
     "listed": []
    }
   },
@@ -3235,6 +3367,10 @@
    },
    "nba-0022600452.json": {
     "date": "2026-12-28",
+    "listed": []
+   },
+   "nba-0022600468.json": {
+    "date": "2026-12-30",
     "listed": []
    }
   }
