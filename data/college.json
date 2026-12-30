@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:49+08:00",
+ "updated": "2026-12-31T02:55+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -2211,7 +2211,7 @@
    "ftm": 6,
    "fta": 8,
    "game": "ncaa-6655213.json",
-   "box": "data/box/ncaa-6655213.json",
+   "box": null,
    "feed_name": "Uriah Tenette"
   },
   {
@@ -2241,7 +2241,7 @@
    "ftm": 6,
    "fta": 8,
    "game": "ncaa-6653020.json",
-   "box": "data/box/ncaa-6653020.json",
+   "box": null,
    "feed_name": "Bryce Quinet"
   },
   {
