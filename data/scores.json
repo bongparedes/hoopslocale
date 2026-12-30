@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:55+08:00",
+ "updated": "2026-12-31T05:04+08:00",
  "days": [
   "2026-12-28",
   "2026-12-29",
@@ -877,20 +877,20 @@
      "date": "2026-12-31",
      "time": "1:30 AM",
      "tip": "2026-12-31T01:30+08:00",
-     "status": "live",
-     "status_text": "In progress",
+     "status": "final",
+     "status_text": "Final",
      "round": "Round 20",
      "home": {
       "name": "Anadolu Efes",
       "code": "EFS",
       "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png",
-      "score": 0
+      "score": 101
      },
      "away": {
       "name": "FC Barcelona",
       "code": "BAR",
       "logo": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png",
-      "score": 0
+      "score": 75
      },
      "box": "data/box/euroleague-E2026_197.json"
     },
@@ -900,21 +900,22 @@
      "date": "2026-12-31",
      "time": "3:00 AM",
      "tip": "2026-12-31T03:00+08:00",
-     "status": "upcoming",
-     "status_text": "3:00 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 20",
      "home": {
       "name": "Bayern Munich",
       "code": "BAY",
       "logo": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Besiktas",
       "code": "BJK",
       "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_198.json"
     },
     {
      "id": "E2026_196",
@@ -922,21 +923,22 @@
      "date": "2026-12-31",
      "time": "3:00 AM",
      "tip": "2026-12-31T03:00+08:00",
-     "status": "upcoming",
-     "status_text": "3:00 AM PHT",
+     "status": "final",
+     "status_text": "Final",
      "round": "Round 20",
      "home": {
       "name": "LDLC ASVEL",
       "code": "ASV",
       "logo": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png",
-      "score": null
+      "score": 83
      },
      "away": {
       "name": "Olympiacos",
       "code": "OLY",
       "logo": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png",
-      "score": null
-     }
+      "score": 109
+     },
+     "box": "data/box/euroleague-E2026_196.json"
     },
     {
      "id": "E2026_199",
@@ -944,21 +946,22 @@
      "date": "2026-12-31",
      "time": "3:30 AM",
      "tip": "2026-12-31T03:30+08:00",
-     "status": "upcoming",
-     "status_text": "3:30 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 20",
      "home": {
       "name": "Virtus Bologna",
       "code": "VIR",
       "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Milan",
       "code": "MIL",
       "logo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_199.json"
     },
     {
      "id": "E2026_200",
@@ -966,21 +969,22 @@
      "date": "2026-12-31",
      "time": "3:45 AM",
      "tip": "2026-12-31T03:45+08:00",
-     "status": "upcoming",
-     "status_text": "3:45 AM PHT",
+     "status": "live",
+     "status_text": "In progress",
      "round": "Round 20",
      "home": {
       "name": "Paris",
       "code": "PBB",
       "logo": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png",
-      "score": null
+      "score": 0
      },
      "away": {
       "name": "Crvena Zvezda",
       "code": "CZV",
       "logo": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png",
-      "score": null
-     }
+      "score": 0
+     },
+     "box": "data/box/euroleague-E2026_200.json"
     }
    ]
   },
