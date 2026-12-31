@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:18+08:00",
+ "updated": "2027-01-01T05:13+08:00",
  "players": [
   {
    "name": "Jordan Clarkson",
@@ -130,23 +130,23 @@
     "team_logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
     "opponent": "Charlotte Hornets",
     "where": "@",
-    "result": "",
-    "score": "55–58",
-    "final": false,
-    "status_text": "Half",
+    "result": "W",
+    "score": "115–93",
+    "final": true,
+    "status_text": "Final",
     "dnp": false,
-    "min": "14:36",
-    "pts": 0,
-    "reb": 2,
-    "ast": 5,
-    "stl": 1,
+    "min": "31:10",
+    "pts": 6,
+    "reb": 6,
+    "ast": 7,
+    "stl": 0,
     "blk": 0,
-    "fgm": 0,
-    "fga": 6,
+    "fgm": 2,
+    "fga": 11,
     "tpm": 0,
-    "tpa": 3,
-    "ftm": 0,
-    "fta": 0,
+    "tpa": 4,
+    "ftm": 2,
+    "fta": 2,
     "game": "nba-0022600477.json",
     "box": "data/box/nba-0022600477.json",
     "feed_name": "Dylan Harper"
@@ -156,13 +156,13 @@
     "gp": 29,
     "tracked_gp": 6,
     "since": "2026-12-22",
-    "min": 30.2,
-    "pts": 18.4,
-    "reb": 4.9,
-    "ast": 4.8,
+    "min": 30.7,
+    "pts": 18.6,
+    "reb": 5.0,
+    "ast": 4.9,
     "fg_pct": 50.2,
-    "tp_pct": 29.0,
-    "ft_pct": 81.5,
+    "tp_pct": 28.8,
+    "ft_pct": 82.2,
     "base": {
      "as_of": "2026-12-21",
      "source": "NBA.com",
@@ -297,23 +297,23 @@
    "team_logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
    "opponent": "Charlotte Hornets",
    "where": "@",
-   "result": "",
-   "score": "55–58",
-   "final": false,
-   "status_text": "Half",
+   "result": "W",
+   "score": "115–93",
+   "final": true,
+   "status_text": "Final",
    "dnp": false,
-   "min": "14:36",
-   "pts": 0,
-   "reb": 2,
-   "ast": 5,
-   "stl": 1,
+   "min": "31:10",
+   "pts": 6,
+   "reb": 6,
+   "ast": 7,
+   "stl": 0,
    "blk": 0,
-   "fgm": 0,
-   "fga": 6,
+   "fgm": 2,
+   "fga": 11,
    "tpm": 0,
-   "tpa": 3,
-   "ftm": 0,
-   "fta": 0,
+   "tpa": 4,
+   "ftm": 2,
+   "fta": 2,
    "game": "nba-0022600477.json",
    "box": "data/box/nba-0022600477.json",
    "feed_name": "Dylan Harper"
@@ -2510,6 +2510,12 @@
     "listed": [
      "Dylan Harper"
     ]
+   },
+   "nba-0022600477.json": {
+    "date": "2027-01-01",
+    "listed": [
+     "Dylan Harper"
+    ]
    }
   },
   "nba|Memphis Grizzlies": {
@@ -2843,6 +2849,10 @@
    },
    "nba-0022600463.json": {
     "date": "2026-12-30",
+    "listed": []
+   },
+   "nba-0022600477.json": {
+    "date": "2027-01-01",
     "listed": []
    }
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:17+08:00",
+ "updated": "2027-01-01T05:13+08:00",
  "days": [
   "2026-12-29",
   "2026-12-30",
@@ -474,69 +474,23 @@
      "date": "2027-01-01",
      "time": "2:00 AM",
      "tip": "2027-01-01T02:00+08:00",
-     "status": "live",
-     "status_text": "Half",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Charlotte Hornets",
       "code": "CHA",
       "logo": "https://cdn.nba.com/logos/nba/1610612766/global/L/logo.svg",
-      "score": 58
+      "score": 93
      },
      "away": {
       "name": "San Antonio Spurs",
       "code": "SAS",
       "logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
-      "score": 55
+      "score": 115
      },
      "us_date": "2026-12-31",
      "box": "data/box/nba-0022600477.json"
-    },
-    {
-     "id": "0022600478",
-     "league": "nba",
-     "date": "2027-01-01",
-     "time": "4:00 AM",
-     "tip": "2027-01-01T04:00+08:00",
-     "status": "upcoming",
-     "status_text": "4:00 AM PHT",
-     "round": "",
-     "home": {
-      "name": "Atlanta Hawks",
-      "code": "ATL",
-      "logo": "https://cdn.nba.com/logos/nba/1610612737/global/L/logo.svg",
-      "score": null
-     },
-     "away": {
-      "name": "Milwaukee Bucks",
-      "code": "MIL",
-      "logo": "https://cdn.nba.com/logos/nba/1610612749/global/L/logo.svg",
-      "score": null
-     },
-     "us_date": "2026-12-31"
-    },
-    {
-     "id": "0022600479",
-     "league": "nba",
-     "date": "2027-01-01",
-     "time": "4:00 AM",
-     "tip": "2027-01-01T04:00+08:00",
-     "status": "upcoming",
-     "status_text": "4:00 AM PHT",
-     "round": "",
-     "home": {
-      "name": "Cleveland Cavaliers",
-      "code": "CLE",
-      "logo": "https://cdn.nba.com/logos/nba/1610612739/global/L/logo.svg",
-      "score": null
-     },
-     "away": {
-      "name": "LA Clippers",
-      "code": "LAC",
-      "logo": "https://cdn.nba.com/logos/nba/1610612746/global/L/logo.svg",
-      "score": null
-     },
-     "us_date": "2026-12-31"
     },
     {
      "id": "0022600480",
@@ -544,22 +498,71 @@
      "date": "2027-01-01",
      "time": "4:00 AM",
      "tip": "2027-01-01T04:00+08:00",
-     "status": "upcoming",
-     "status_text": "4:00 AM PHT",
+     "status": "live",
+     "status_text": "Half",
      "round": "",
      "home": {
       "name": "Indiana Pacers",
       "code": "IND",
       "logo": "https://cdn.nba.com/logos/nba/1610612754/global/L/logo.svg",
-      "score": null
+      "score": 46
      },
      "away": {
       "name": "Orlando Magic",
       "code": "ORL",
       "logo": "https://cdn.nba.com/logos/nba/1610612753/global/L/logo.svg",
-      "score": null
+      "score": 61
      },
-     "us_date": "2026-12-31"
+     "us_date": "2026-12-31",
+     "box": "data/box/nba-0022600480.json"
+    },
+    {
+     "id": "0022600478",
+     "league": "nba",
+     "date": "2027-01-01",
+     "time": "4:00 AM",
+     "tip": "2027-01-01T04:00+08:00",
+     "status": "live",
+     "status_text": "Half",
+     "round": "",
+     "home": {
+      "name": "Atlanta Hawks",
+      "code": "ATL",
+      "logo": "https://cdn.nba.com/logos/nba/1610612737/global/L/logo.svg",
+      "score": 56
+     },
+     "away": {
+      "name": "Milwaukee Bucks",
+      "code": "MIL",
+      "logo": "https://cdn.nba.com/logos/nba/1610612749/global/L/logo.svg",
+      "score": 46
+     },
+     "us_date": "2026-12-31",
+     "box": "data/box/nba-0022600478.json"
+    },
+    {
+     "id": "0022600479",
+     "league": "nba",
+     "date": "2027-01-01",
+     "time": "4:00 AM",
+     "tip": "2027-01-01T04:00+08:00",
+     "status": "live",
+     "status_text": "Q3 12:00",
+     "round": "",
+     "home": {
+      "name": "Cleveland Cavaliers",
+      "code": "CLE",
+      "logo": "https://cdn.nba.com/logos/nba/1610612739/global/L/logo.svg",
+      "score": 65
+     },
+     "away": {
+      "name": "LA Clippers",
+      "code": "LAC",
+      "logo": "https://cdn.nba.com/logos/nba/1610612746/global/L/logo.svg",
+      "score": 63
+     },
+     "us_date": "2026-12-31",
+     "box": "data/box/nba-0022600479.json"
     },
     {
      "id": "0022600481",
@@ -567,22 +570,23 @@
      "date": "2027-01-01",
      "time": "5:00 AM",
      "tip": "2027-01-01T05:00+08:00",
-     "status": "upcoming",
-     "status_text": "5:00 AM PHT",
+     "status": "live",
+     "status_text": "Q1 9:21",
      "round": "",
      "home": {
       "name": "Minnesota Timberwolves",
       "code": "MIN",
       "logo": "https://cdn.nba.com/logos/nba/1610612750/global/L/logo.svg",
-      "score": null
+      "score": 8
      },
      "away": {
       "name": "Denver Nuggets",
       "code": "DEN",
       "logo": "https://cdn.nba.com/logos/nba/1610612743/global/L/logo.svg",
-      "score": null
+      "score": 8
      },
-     "us_date": "2026-12-31"
+     "us_date": "2026-12-31",
+     "box": "data/box/nba-0022600481.json"
     },
     {
      "id": "0022600482",
@@ -1397,18 +1401,18 @@
      "date": "2027-01-01",
      "time": "3:00 AM",
      "tip": "2027-01-01T03:00+08:00",
-     "status": "live",
-     "status_text": "1st 11:03",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Belmont Abbey",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/belmont-abbey.svg",
-      "score": 19
+      "score": 79
      },
      "away": {
       "name": "Mars Hill",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/mars-hill.svg",
-      "score": 9
+      "score": 65
      },
      "box": "data/box/ncaa-6676157.json"
     },
@@ -1418,19 +1422,20 @@
      "date": "2027-01-01",
      "time": "4:00 AM",
      "tip": "2027-01-01T04:00+08:00",
-     "status": "scheduled",
-     "status_text": "4:00 AM PHT",
+     "status": "live",
+     "status_text": "2nd 18:25",
      "round": "",
      "home": {
       "name": "Coastal Carolina",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/coastal-caro.svg",
-      "score": null
+      "score": 26
      },
      "away": {
       "name": "Louisiana Tech",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/louisiana-tech.svg",
-      "score": null
-     }
+      "score": 47
+     },
+     "box": "data/box/ncaa-6654300.json"
     },
     {
      "id": "6655019",
@@ -1438,19 +1443,20 @@
      "date": "2027-01-01",
      "time": "5:00 AM",
      "tip": "2027-01-01T05:00+08:00",
-     "status": "scheduled",
-     "status_text": "5:00 AM PHT",
+     "status": "live",
+     "status_text": "1st 14:37",
      "round": "",
      "home": {
       "name": "Montana St.",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/montana-st.svg",
-      "score": null
+      "score": 8
      },
      "away": {
       "name": "Portland St.",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/portland-st.svg",
-      "score": null
-     }
+      "score": 13
+     },
+     "box": "data/box/ncaa-6655019.json"
     },
     {
      "id": "6652076",
