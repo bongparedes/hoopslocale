@@ -1,37 +1,37 @@
 {
- "date": "2026-12-29",
- "date_label": "December 29, 2026",
+ "date": "2026-12-30",
+ "date_label": "December 30, 2026",
  "complete": true,
  "cards": [
   {
    "rank": 1,
-   "player": "Cooper Flagg",
-   "team": "DAL",
-   "team_name": "Dallas Mavericks",
-   "line": "39 PTS · 11 REB · 10 AST",
-   "game": "W 115–99 vs MIA",
-   "game_score": 39.3,
-   "image": "assets/cards/2026-12-29/1_cooper-flagg.png"
+   "player": "Miles Bridges",
+   "team": "PHX",
+   "team_name": "Phoenix Suns",
+   "line": "33 PTS · 6 REB · 6 AST",
+   "game": "W 123–117 vs PHI",
+   "game_score": 32.2,
+   "image": "assets/cards/2026-12-30/1_miles-bridges.png"
   },
   {
    "rank": 2,
-   "player": "Shai Gilgeous-Alexander",
-   "team": "OKC",
-   "team_name": "Oklahoma City Thunder",
-   "line": "40 PTS · 2 REB · 9 AST",
-   "game": "W 116–104 vs MIL",
-   "game_score": 38.1,
-   "image": "assets/cards/2026-12-29/2_shai-gilgeous-alexander.png"
+   "player": "Jaylen Brown",
+   "team": "PHI",
+   "team_name": "Philadelphia 76ers",
+   "line": "36 PTS · 6 REB · 3 AST",
+   "game": "L 117–123 @ PHX",
+   "game_score": 29.1,
+   "image": "assets/cards/2026-12-30/2_jaylen-brown.png"
   },
   {
    "rank": 3,
-   "player": "Luka Dončić",
-   "team": "LAL",
-   "team_name": "Los Angeles Lakers",
-   "line": "40 PTS · 3 REB · 10 AST",
-   "game": "W 131–113 vs HOU",
-   "game_score": 34.7,
-   "image": "assets/cards/2026-12-29/3_luka-doncic.png"
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "team_name": "Philadelphia 76ers",
+   "line": "34 PTS · 5 REB · 8 AST",
+   "game": "L 117–123 @ PHX",
+   "game_score": 28.7,
+   "image": "assets/cards/2026-12-30/3_tyrese-maxey.png"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:05+08:00",
+ "updated": "2026-12-31T21:59+08:00",
  "players": [
   {
    "name": "Boogie Ellis",
@@ -16,15 +16,15 @@
     "team_logo": "https://media.api-sports.io/basketball/teams/2334.png",
     "opponent": "Murcia",
     "where": "@",
-    "result": "",
-    "score": "36–43",
-    "final": false,
-    "status_text": "Quarter 3",
+    "result": "L",
+    "score": "78–83",
+    "final": true,
+    "status_text": "Final",
     "dnp": false,
-    "min": "8:56",
+    "min": "12:44",
     "pts": 13,
     "reb": 2,
-    "ast": 0,
+    "ast": 1,
     "stl": null,
     "blk": null,
     "fgm": 3,
@@ -42,10 +42,10 @@
     "gp": 9,
     "tracked_gp": 1,
     "since": "2026-12-31",
-    "min": 14.0,
+    "min": 14.4,
     "pts": 8.8,
     "reb": 1.4,
-    "ast": 0.8,
+    "ast": 0.9,
     "fg_pct": 47.6,
     "tp_pct": 31.0,
     "ft_pct": 87.0,
@@ -56,12 +56,7 @@
      "official": false
     }
    },
-   "missed": {
-    "count": 2,
-    "team": "Joventut Badalona",
-    "from": "2026-12-20",
-    "to": "2026-12-27"
-   }
+   "missed": null
   },
   {
    "name": "Kamaka Hepa",
@@ -246,15 +241,15 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/2334.png",
    "opponent": "Murcia",
    "where": "@",
-   "result": "",
-   "score": "36–43",
-   "final": false,
-   "status_text": "Quarter 3",
+   "result": "L",
+   "score": "78–83",
+   "final": true,
+   "status_text": "Final",
    "dnp": false,
-   "min": "8:56",
+   "min": "12:44",
    "pts": 13,
    "reb": 2,
-   "ast": 0,
+   "ast": 1,
    "stl": null,
    "blk": null,
    "fgm": 3,
@@ -517,6 +512,12 @@
    "acb-513108.json": {
     "date": "2026-12-27",
     "listed": []
+   },
+   "acb-513119.json": {
+    "date": "2026-12-31",
+    "listed": [
+     "Boogie Ellis"
+    ]
    }
   },
   "acb|Unicaja": {
@@ -647,6 +648,12 @@
   },
   "bbl|Oldenburg": {
    "bbl-509401.json": {
+    "date": "2026-12-31",
+    "listed": []
+   }
+  },
+  "acb|Murcia": {
+   "acb-513119.json": {
     "date": "2026-12-31",
     "listed": []
    }
