@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:59+08:00",
+ "updated": "2027-01-01T00:01+08:00",
  "players": [
   {
    "name": "Jordan Clarkson",
@@ -1305,7 +1305,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "nba-0022600368.json",
-   "box": "data/box/nba-0022600368.json",
+   "box": null,
    "feed_name": "Ron Harper Jr."
   },
   {
@@ -1335,7 +1335,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "nba-0022600377.json",
-   "box": "data/box/nba-0022600377.json",
+   "box": null,
    "feed_name": "Jordan Clarkson"
   },
   {
@@ -1365,7 +1365,7 @@
    "ftm": 2,
    "fta": 2,
    "game": "nba-0022600378.json",
-   "box": "data/box/nba-0022600378.json",
+   "box": null,
    "feed_name": "Jared McCain"
   },
   {
@@ -1395,7 +1395,7 @@
    "ftm": 3,
    "fta": 5,
    "game": "nba-0022600377.json",
-   "box": "data/box/nba-0022600377.json",
+   "box": null,
    "feed_name": "Jalen Green"
   },
   {
@@ -1425,7 +1425,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "nba-0022600374.json",
-   "box": "data/box/nba-0022600374.json",
+   "box": null,
    "feed_name": "Dylan Harper"
   },
   {

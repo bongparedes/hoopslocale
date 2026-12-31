@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:59+08:00",
+ "updated": "2027-01-01T00:01+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -942,7 +942,7 @@
     "ftm": 2,
     "fta": 4,
     "game": "ncaa-6676037.json",
-    "box": "data/box/ncaa-6676037.json",
+    "box": null,
     "feed_name": "Caelum Harris"
    },
    "games": 11,
@@ -2241,7 +2241,7 @@
    "ftm": 1,
    "fta": 2,
    "game": "ncaa-6653108.json",
-   "box": "data/box/ncaa-6653108.json",
+   "box": null,
    "feed_name": "Terrence Hill Jr."
   },
   {
@@ -2271,7 +2271,7 @@
    "ftm": 1,
    "fta": 2,
    "game": "ncaa-6654876.json",
-   "box": "data/box/ncaa-6654876.json",
+   "box": null,
    "feed_name": "Jaland Lowe"
   },
   {
@@ -2301,7 +2301,7 @@
    "ftm": 2,
    "fta": 4,
    "game": "ncaa-6676037.json",
-   "box": "data/box/ncaa-6676037.json",
+   "box": null,
    "feed_name": "Caelum Harris"
   },
   {

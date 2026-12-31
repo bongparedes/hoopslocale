@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:59+08:00",
+ "updated": "2027-01-01T00:01+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -9,46 +9,46 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/1109.png",
    "last": {
     "player": "Justin Gutang",
-    "date": "2026-12-27",
+    "date": "2026-12-31",
     "league": "kbl",
     "league_name": "KBL",
     "team": "Seoul Thunders",
     "team_logo": "https://media.api-sports.io/basketball/teams/1109.png",
-    "opponent": "KoGas",
+    "opponent": "Anyang JungKwanJang",
     "where": "@",
     "result": "L",
-    "score": "63–75",
+    "score": "64–100",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "19:40",
-    "pts": 2,
-    "reb": 3,
-    "ast": 0,
+    "min": "21:19",
+    "pts": 7,
+    "reb": 2,
+    "ast": 5,
     "stl": null,
     "blk": null,
-    "fgm": 1,
-    "fga": 3,
-    "tpm": 0,
-    "tpa": 0,
+    "fgm": 3,
+    "fga": 5,
+    "tpm": 1,
+    "tpa": 3,
     "ftm": 0,
     "fta": 0,
-    "game": "kbl-512157.json",
-    "box": "data/box/kbl-512157.json",
+    "game": "kbl-512164.json",
+    "box": "data/box/kbl-512164.json",
     "feed_name": "Gutang Justin"
    },
-   "games": 13,
+   "games": 14,
    "averages": {
-    "gp": 25,
-    "tracked_gp": 3,
+    "gp": 26,
+    "tracked_gp": 4,
     "since": "2026-12-22",
-    "min": 27.9,
+    "min": 27.7,
     "pts": 8.4,
-    "reb": 5.4,
+    "reb": 5.3,
     "ast": 4.3,
-    "fg_pct": 48.5,
-    "tp_pct": 37.6,
-    "ft_pct": 60.1,
+    "fg_pct": 49.0,
+    "tp_pct": 37.5,
+    "ft_pct": 59.7,
     "base": {
      "as_of": "2026-12-20",
      "source": "KBL",
@@ -180,46 +180,46 @@
    "team_logo": "https://media.api-sports.io/basketball/teams/1102.png",
    "last": {
     "player": "Rhenz Abando",
-    "date": "2026-12-29",
+    "date": "2026-12-31",
     "league": "kbl",
     "league_name": "KBL",
     "team": "Anyang JungKwanJang",
     "team_logo": "https://media.api-sports.io/basketball/teams/1102.png",
-    "opponent": "LG Sakers",
+    "opponent": "Seoul Thunders",
     "where": "vs",
     "result": "W",
-    "score": "76–74",
+    "score": "100–64",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "29:44",
+    "min": "17:06",
     "pts": 16,
-    "reb": 4,
-    "ast": 3,
+    "reb": 1,
+    "ast": 2,
     "stl": null,
     "blk": null,
     "fgm": 5,
-    "fga": 7,
-    "tpm": 2,
-    "tpa": 2,
-    "ftm": 4,
-    "fta": 4,
-    "game": "kbl-512161.json",
-    "box": "data/box/kbl-512161.json",
+    "fga": 8,
+    "tpm": 4,
+    "tpa": 5,
+    "ftm": 2,
+    "fta": 2,
+    "game": "kbl-512164.json",
+    "box": "data/box/kbl-512164.json",
     "feed_name": "Abando Rhenz"
    },
-   "games": 4,
+   "games": 5,
    "averages": {
-    "gp": 17,
-    "tracked_gp": 1,
+    "gp": 18,
+    "tracked_gp": 2,
     "since": "2026-12-29",
-    "min": 24.8,
-    "pts": 10.2,
-    "reb": 4.6,
-    "ast": 1.2,
-    "fg_pct": 41.0,
-    "tp_pct": 39.2,
-    "ft_pct": 78.6,
+    "min": 24.4,
+    "pts": 10.5,
+    "reb": 4.4,
+    "ast": 1.3,
+    "fg_pct": 42.2,
+    "tp_pct": 41.0,
+    "ft_pct": 79.8,
     "base": {
      "as_of": "2026-12-20",
      "source": "KBL",
@@ -568,7 +568,7 @@
     "tp_pct": 25.0,
     "ft_pct": 44.9,
     "base": {
-     "as_of": "2026-12-31",
+     "as_of": "2027-01-01",
      "source": "B.League",
      "gp": 26,
      "official": true
@@ -625,7 +625,7 @@
     "tp_pct": 0.0,
     "ft_pct": 57.4,
     "base": {
-     "as_of": "2026-12-31",
+     "as_of": "2027-01-01",
      "source": "B.League",
      "gp": 16,
      "official": true
@@ -687,7 +687,7 @@
     "tp_pct": 0.0,
     "ft_pct": 60.0,
     "base": {
-     "as_of": "2026-12-31",
+     "as_of": "2027-01-01",
      "source": "B.League",
      "gp": 25,
      "official": true
@@ -744,7 +744,7 @@
     "tp_pct": 0.0,
     "ft_pct": 27.8,
     "base": {
-     "as_of": "2026-12-31",
+     "as_of": "2027-01-01",
      "source": "B.League",
      "gp": 25,
      "official": true
@@ -801,7 +801,7 @@
     "tp_pct": 30.9,
     "ft_pct": 64.6,
     "base": {
-     "as_of": "2026-12-31",
+     "as_of": "2027-01-01",
      "source": "B.League",
      "gp": 28,
      "official": true
@@ -858,7 +858,7 @@
     "tp_pct": 34.3,
     "ft_pct": 92.3,
     "base": {
-     "as_of": "2026-12-31",
+     "as_of": "2027-01-01",
      "source": "B.League",
      "gp": 23,
      "official": true
@@ -915,7 +915,7 @@
     "tp_pct": 40.9,
     "ft_pct": 81.4,
     "base": {
-     "as_of": "2026-12-31",
+     "as_of": "2027-01-01",
      "source": "B.League",
      "gp": 27,
      "official": true
@@ -972,7 +972,7 @@
     "tp_pct": 33.7,
     "ft_pct": 75.0,
     "base": {
-     "as_of": "2026-12-31",
+     "as_of": "2027-01-01",
      "source": "B.League",
      "gp": 28,
      "official": true
@@ -982,6 +982,36 @@
   }
  ],
  "games": [
+  {
+   "player": "Rhenz Abando",
+   "date": "2026-12-31",
+   "league": "kbl",
+   "league_name": "KBL",
+   "team": "Anyang JungKwanJang",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1102.png",
+   "opponent": "Seoul Thunders",
+   "where": "vs",
+   "result": "W",
+   "score": "100–64",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "17:06",
+   "pts": 16,
+   "reb": 1,
+   "ast": 2,
+   "stl": null,
+   "blk": null,
+   "fgm": 5,
+   "fga": 8,
+   "tpm": 4,
+   "tpa": 5,
+   "ftm": 2,
+   "fta": 2,
+   "game": "kbl-512164.json",
+   "box": "data/box/kbl-512164.json",
+   "feed_name": "Abando Rhenz"
+  },
   {
    "player": "Migs Oczon",
    "date": "2026-12-31",
@@ -1041,6 +1071,36 @@
    "game": "kbl-512163.json",
    "box": "data/box/kbl-512163.json",
    "feed_name": "K. Quiambao"
+  },
+  {
+   "player": "Justin Gutang",
+   "date": "2026-12-31",
+   "league": "kbl",
+   "league_name": "KBL",
+   "team": "Seoul Thunders",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1109.png",
+   "opponent": "Anyang JungKwanJang",
+   "where": "@",
+   "result": "L",
+   "score": "64–100",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "21:19",
+   "pts": 7,
+   "reb": 2,
+   "ast": 5,
+   "stl": null,
+   "blk": null,
+   "fgm": 3,
+   "fga": 5,
+   "tpm": 1,
+   "tpa": 3,
+   "ftm": 0,
+   "fta": 0,
+   "game": "kbl-512164.json",
+   "box": "data/box/kbl-512164.json",
+   "feed_name": "Gutang Justin"
   },
   {
    "player": "Thirdy Ravena",
@@ -3139,7 +3199,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "kbl-512139.json",
-   "box": "data/box/kbl-512139.json",
+   "box": null,
    "feed_name": "G. Abadiano"
   },
   {
@@ -3169,7 +3229,7 @@
    "ftm": 3,
    "fta": 4,
    "game": "kbl-512139.json",
-   "box": "data/box/kbl-512139.json",
+   "box": null,
    "feed_name": "Albano Ethan"
   },
   {
@@ -6619,6 +6679,12 @@
     "listed": [
      "Justin Gutang"
     ]
+   },
+   "kbl-512164.json": {
+    "date": "2026-12-31",
+    "listed": [
+     "Justin Gutang"
+    ]
    }
   },
   "kbl|Goyang Sono": {
@@ -7172,6 +7238,12 @@
    },
    "kbl-512161.json": {
     "date": "2026-12-29",
+    "listed": [
+     "Rhenz Abando"
+    ]
+   },
+   "kbl-512164.json": {
+    "date": "2026-12-31",
     "listed": [
      "Rhenz Abando"
     ]

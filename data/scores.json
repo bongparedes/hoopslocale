@@ -1,305 +1,17 @@
 {
- "updated": "2026-12-31T21:59+08:00",
+ "updated": "2027-01-01T00:01+08:00",
  "days": [
-  "2026-12-28",
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ],
  "leagues": [
   {
    "key": "nba",
    "name": "NBA",
    "games": [
-    {
-     "id": "0022600446",
-     "league": "nba",
-     "date": "2026-12-28",
-     "time": "4:30 AM",
-     "tip": "2026-12-28T04:30+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Houston Rockets",
-      "code": "HOU",
-      "logo": "https://cdn.nba.com/logos/nba/1610612745/global/L/logo.svg",
-      "score": 102
-     },
-     "away": {
-      "name": "Oklahoma City Thunder",
-      "code": "OKC",
-      "logo": "https://cdn.nba.com/logos/nba/1610612760/global/L/logo.svg",
-      "score": 119
-     },
-     "us_date": "2026-12-27",
-     "box": "data/box/nba-0022600446.json"
-    },
-    {
-     "id": "0022600447",
-     "league": "nba",
-     "date": "2026-12-28",
-     "time": "7:00 AM",
-     "tip": "2026-12-28T07:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Cleveland Cavaliers",
-      "code": "CLE",
-      "logo": "https://cdn.nba.com/logos/nba/1610612739/global/L/logo.svg",
-      "score": 123
-     },
-     "away": {
-      "name": "Washington Wizards",
-      "code": "WAS",
-      "logo": "https://cdn.nba.com/logos/nba/1610612764/global/L/logo.svg",
-      "score": 104
-     },
-     "us_date": "2026-12-27",
-     "box": "data/box/nba-0022600447.json"
-    },
-    {
-     "id": "0022600448",
-     "league": "nba",
-     "date": "2026-12-28",
-     "time": "7:00 AM",
-     "tip": "2026-12-28T07:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Miami Heat",
-      "code": "MIA",
-      "logo": "https://cdn.nba.com/logos/nba/1610612748/global/L/logo.svg",
-      "score": 123
-     },
-     "away": {
-      "name": "Charlotte Hornets",
-      "code": "CHA",
-      "logo": "https://cdn.nba.com/logos/nba/1610612766/global/L/logo.svg",
-      "score": 129
-     },
-     "us_date": "2026-12-27",
-     "box": "data/box/nba-0022600448.json"
-    },
-    {
-     "id": "0022600449",
-     "league": "nba",
-     "date": "2026-12-28",
-     "time": "7:00 AM",
-     "tip": "2026-12-28T07:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "New York Knicks",
-      "code": "NYK",
-      "logo": "https://cdn.nba.com/logos/nba/1610612752/global/L/logo.svg",
-      "score": 115
-     },
-     "away": {
-      "name": "Brooklyn Nets",
-      "code": "BKN",
-      "logo": "https://cdn.nba.com/logos/nba/1610612751/global/L/logo.svg",
-      "score": 106
-     },
-     "us_date": "2026-12-27",
-     "box": "data/box/nba-0022600449.json"
-    },
-    {
-     "id": "0022600450",
-     "league": "nba",
-     "date": "2026-12-28",
-     "time": "7:00 AM",
-     "tip": "2026-12-28T07:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Orlando Magic",
-      "code": "ORL",
-      "logo": "https://cdn.nba.com/logos/nba/1610612753/global/L/logo.svg",
-      "score": 113
-     },
-     "away": {
-      "name": "Milwaukee Bucks",
-      "code": "MIL",
-      "logo": "https://cdn.nba.com/logos/nba/1610612749/global/L/logo.svg",
-      "score": 92
-     },
-     "us_date": "2026-12-27",
-     "box": "data/box/nba-0022600450.json"
-    },
-    {
-     "id": "0022600451",
-     "league": "nba",
-     "date": "2026-12-28",
-     "time": "7:00 AM",
-     "tip": "2026-12-28T07:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Sacramento Kings",
-      "code": "SAC",
-      "logo": "https://cdn.nba.com/logos/nba/1610612758/global/L/logo.svg",
-      "score": 117
-     },
-     "away": {
-      "name": "Utah Jazz",
-      "code": "UTA",
-      "logo": "https://cdn.nba.com/logos/nba/1610612762/global/L/logo.svg",
-      "score": 122
-     },
-     "us_date": "2026-12-27",
-     "box": "data/box/nba-0022600451.json"
-    },
-    {
-     "id": "0022600452",
-     "league": "nba",
-     "date": "2026-12-28",
-     "time": "8:00 AM",
-     "tip": "2026-12-28T08:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Detroit Pistons",
-      "code": "DET",
-      "logo": "https://cdn.nba.com/logos/nba/1610612765/global/L/logo.svg",
-      "score": 104
-     },
-     "away": {
-      "name": "Portland Trail Blazers",
-      "code": "POR",
-      "logo": "https://cdn.nba.com/logos/nba/1610612757/global/L/logo.svg",
-      "score": 97
-     },
-     "us_date": "2026-12-27",
-     "box": "data/box/nba-0022600452.json"
-    },
-    {
-     "id": "0022600453",
-     "league": "nba",
-     "date": "2026-12-28",
-     "time": "8:00 AM",
-     "tip": "2026-12-28T08:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "San Antonio Spurs",
-      "code": "SAS",
-      "logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
-      "score": 132
-     },
-     "away": {
-      "name": "Atlanta Hawks",
-      "code": "ATL",
-      "logo": "https://cdn.nba.com/logos/nba/1610612737/global/L/logo.svg",
-      "score": 96
-     },
-     "us_date": "2026-12-27",
-     "box": "data/box/nba-0022600453.json"
-    },
-    {
-     "id": "0022600454",
-     "league": "nba",
-     "date": "2026-12-28",
-     "time": "9:00 AM",
-     "tip": "2026-12-28T09:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Denver Nuggets",
-      "code": "DEN",
-      "logo": "https://cdn.nba.com/logos/nba/1610612743/global/L/logo.svg",
-      "score": 125
-     },
-     "away": {
-      "name": "Indiana Pacers",
-      "code": "IND",
-      "logo": "https://cdn.nba.com/logos/nba/1610612754/global/L/logo.svg",
-      "score": 102
-     },
-     "us_date": "2026-12-27",
-     "box": "data/box/nba-0022600454.json"
-    },
-    {
-     "id": "0022600455",
-     "league": "nba",
-     "date": "2026-12-28",
-     "time": "9:30 AM",
-     "tip": "2026-12-28T09:30+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Golden State Warriors",
-      "code": "GSW",
-      "logo": "https://cdn.nba.com/logos/nba/1610612744/global/L/logo.svg",
-      "score": 105
-     },
-     "away": {
-      "name": "Minnesota Timberwolves",
-      "code": "MIN",
-      "logo": "https://cdn.nba.com/logos/nba/1610612750/global/L/logo.svg",
-      "score": 104
-     },
-     "us_date": "2026-12-27",
-     "box": "data/box/nba-0022600455.json"
-    },
-    {
-     "id": "0022600456",
-     "league": "nba",
-     "date": "2026-12-28",
-     "time": "10:00 AM",
-     "tip": "2026-12-28T10:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "LA Clippers",
-      "code": "LAC",
-      "logo": "https://cdn.nba.com/logos/nba/1610612746/global/L/logo.svg",
-      "score": 117
-     },
-     "away": {
-      "name": "Philadelphia 76ers",
-      "code": "PHI",
-      "logo": "https://cdn.nba.com/logos/nba/1610612755/global/L/logo.svg",
-      "score": 119
-     },
-     "us_date": "2026-12-27",
-     "box": "data/box/nba-0022600456.json"
-    },
-    {
-     "id": "0022600457",
-     "league": "nba",
-     "date": "2026-12-28",
-     "time": "10:00 AM",
-     "tip": "2026-12-28T10:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Los Angeles Lakers",
-      "code": "LAL",
-      "logo": "https://cdn.nba.com/logos/nba/1610612747/global/L/logo.svg",
-      "score": 110
-     },
-     "away": {
-      "name": "Memphis Grizzlies",
-      "code": "MEM",
-      "logo": "https://cdn.nba.com/logos/nba/1610612763/global/L/logo.svg",
-      "score": 98
-     },
-     "us_date": "2026-12-27",
-     "box": "data/box/nba-0022600457.json"
-    },
     {
      "id": "0022600458",
      "league": "nba",
@@ -1004,153 +716,6 @@
    "name": "B.Premier",
    "games": [
     {
-     "id": "504918",
-     "league": "bleague",
-     "date": "2026-12-30",
-     "time": "1:05 PM",
-     "tip": "2026-12-30T13:05+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Diamond Dolphins",
-      "logo": "https://media.api-sports.io/basketball/teams/752.png",
-      "score": 84
-     },
-     "away": {
-      "name": "Shimane",
-      "logo": "https://media.api-sports.io/basketball/teams/761.png",
-      "score": 80
-     },
-     "box": "data/box/bleague-504918.json"
-    },
-    {
-     "id": "504919",
-     "league": "bleague",
-     "date": "2026-12-30",
-     "time": "1:05 PM",
-     "tip": "2026-12-30T13:05+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Osaka",
-      "logo": "https://media.api-sports.io/basketball/teams/757.png",
-      "score": 67
-     },
-     "away": {
-      "name": "Levanga Hokkaido",
-      "logo": "https://media.api-sports.io/basketball/teams/7905.png",
-      "score": 96
-     },
-     "box": "data/box/bleague-504919.json"
-    },
-    {
-     "id": "504920",
-     "league": "bleague",
-     "date": "2026-12-30",
-     "time": "1:05 PM",
-     "tip": "2026-12-30T13:05+08:00",
-     "status": "final",
-     "status_text": "Final (OT)",
-     "round": "",
-     "home": {
-      "name": "Ryukyu",
-      "logo": "https://media.api-sports.io/basketball/teams/758.png",
-      "score": 84
-     },
-     "away": {
-      "name": "SeaHorses Mikawa",
-      "logo": "https://media.api-sports.io/basketball/teams/759.png",
-      "score": 81
-     },
-     "box": "data/box/bleague-504920.json"
-    },
-    {
-     "id": "504921",
-     "league": "bleague",
-     "date": "2026-12-30",
-     "time": "1:05 PM",
-     "tip": "2026-12-30T13:05+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Shiga",
-      "logo": "https://media.api-sports.io/basketball/teams/760.png",
-      "score": 78
-     },
-     "away": {
-      "name": "Kyoto",
-      "logo": "https://media.api-sports.io/basketball/teams/754.png",
-      "score": 79
-     },
-     "box": "data/box/bleague-504921.json"
-    },
-    {
-     "id": "504922",
-     "league": "bleague",
-     "date": "2026-12-30",
-     "time": "1:05 PM",
-     "tip": "2026-12-30T13:05+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Shinshu",
-      "logo": "https://media.api-sports.io/basketball/teams/2259.png",
-      "score": 74
-     },
-     "away": {
-      "name": "Brave Thunders",
-      "logo": "https://media.api-sports.io/basketball/teams/750.png",
-      "score": 103
-     },
-     "box": "data/box/bleague-504922.json"
-    },
-    {
-     "id": "504923",
-     "league": "bleague",
-     "date": "2026-12-30",
-     "time": "1:05 PM",
-     "tip": "2026-12-30T13:05+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Toyama",
-      "logo": "https://media.api-sports.io/basketball/teams/763.png",
-      "score": 87
-     },
-     "away": {
-      "name": "NeoPhoenix",
-      "logo": "https://media.api-sports.io/basketball/teams/755.png",
-      "score": 76
-     },
-     "box": "data/box/bleague-504923.json"
-    },
-    {
-     "id": "504924",
-     "league": "bleague",
-     "date": "2026-12-30",
-     "time": "6:05 PM",
-     "tip": "2026-12-30T18:05+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Nagasaki",
-      "logo": "https://media.api-sports.io/basketball/teams/6034.png",
-      "score": 82
-     },
-     "away": {
-      "name": "Akita",
-      "logo": "https://media.api-sports.io/basketball/teams/748.png",
-      "score": 71
-     },
-     "box": "data/box/bleague-504924.json"
-    },
-    {
      "id": "504925",
      "league": "bleague",
      "date": "2027-01-01",
@@ -1217,27 +782,6 @@
    "name": "KBL",
    "games": [
     {
-     "id": "512162",
-     "league": "kbl",
-     "date": "2026-12-30",
-     "time": "6:00 PM",
-     "tip": "2026-12-30T18:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Mobis Phoebus",
-      "logo": "https://media.api-sports.io/basketball/teams/1107.png",
-      "score": 81
-     },
-     "away": {
-      "name": "KoGas",
-      "logo": "https://media.api-sports.io/basketball/teams/3081.png",
-      "score": 89
-     },
-     "box": "data/box/kbl-512162.json"
-    },
-    {
      "id": "512163",
      "league": "kbl",
      "date": "2026-12-31",
@@ -1264,19 +808,20 @@
      "date": "2026-12-31",
      "time": "8:30 PM",
      "tip": "2026-12-31T20:30+08:00",
-     "status": "live",
-     "status_text": "Quarter 3",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "Anyang JungKwanJang",
       "logo": "https://media.api-sports.io/basketball/teams/1102.png",
-      "score": 81
+      "score": 100
      },
      "away": {
       "name": "Seoul Thunders",
       "logo": "https://media.api-sports.io/basketball/teams/1109.png",
-      "score": 43
-     }
+      "score": 64
+     },
+     "box": "data/box/kbl-512164.json"
     },
     {
      "id": "512165",
@@ -1735,6 +1280,26 @@
      "away": {
       "name": "Cal St. San Marcos",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/cal-st-san-marcos.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6656122",
+     "league": "ncaa",
+     "date": "2027-01-02",
+     "time": "3:00 AM",
+     "tip": "2027-01-02T03:00+08:00",
+     "status": "scheduled",
+     "status_text": "3:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "USC Upstate",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/usc-upstate.svg",
+      "score": null
+     },
+     "away": {
+      "name": "UNC Asheville",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/unc-asheville.svg",
       "score": null
      }
     }
