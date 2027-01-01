@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:17+08:00",
+ "updated": "2027-01-02T05:36+08:00",
  "days": [
   "2026-12-30",
   "2026-12-31",
@@ -1714,18 +1714,18 @@
      "date": "2027-01-02",
      "time": "3:00 AM",
      "tip": "2027-01-02T03:00+08:00",
-     "status": "live",
-     "status_text": "1st 12:19",
+     "status": "final",
+     "status_text": "Final",
      "round": "",
      "home": {
       "name": "USC Upstate",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/usc-upstate.svg",
-      "score": 15
+      "score": 76
      },
      "away": {
       "name": "UNC Asheville",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/unc-asheville.svg",
-      "score": 12
+      "score": 68
      },
      "box": "data/box/ncaa-6656122.json"
     },

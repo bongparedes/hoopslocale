@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:17+08:00",
+ "updated": "2027-01-02T05:36+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -469,10 +469,10 @@
    "games": 0,
    "averages": null,
    "missed": {
-    "count": 16,
+    "count": 17,
     "team": "UNC Asheville",
     "from": "2026-11-03",
-    "to": "2026-12-30"
+    "to": "2027-01-02"
    }
   },
   {
@@ -7554,6 +7554,10 @@
    },
    "ncaa-6655142.json": {
     "date": "2026-12-30",
+    "listed": []
+   },
+   "ncaa-6656122.json": {
+    "date": "2027-01-02",
     "listed": []
    }
   },
