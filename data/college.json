@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:38+08:00",
+ "updated": "2027-01-02T00:25+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -2266,7 +2266,7 @@
    "ftm": 10,
    "fta": 10,
    "game": "ncaa-6652427.json",
-   "box": "data/box/ncaa-6652427.json",
+   "box": null,
    "feed_name": "Deuce Jones"
   },
   {
@@ -2296,7 +2296,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "ncaa-6650156.json",
-   "box": "data/box/ncaa-6650156.json",
+   "box": null,
    "feed_name": "Connor Sevilla"
   },
   {

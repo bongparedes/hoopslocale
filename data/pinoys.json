@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:38+08:00",
+ "updated": "2027-01-02T00:25+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -568,7 +568,7 @@
     "tp_pct": 20.0,
     "ft_pct": 45.1,
     "base": {
-     "as_of": "2027-01-01",
+     "as_of": "2027-01-02",
      "source": "B.League",
      "gp": 27,
      "official": true
@@ -625,7 +625,7 @@
     "tp_pct": 0.0,
     "ft_pct": 57.4,
     "base": {
-     "as_of": "2027-01-01",
+     "as_of": "2027-01-02",
      "source": "B.League",
      "gp": 16,
      "official": true
@@ -687,7 +687,7 @@
     "tp_pct": 0.0,
     "ft_pct": 60.0,
     "base": {
-     "as_of": "2027-01-01",
+     "as_of": "2027-01-02",
      "source": "B.League",
      "gp": 25,
      "official": true
@@ -744,7 +744,7 @@
     "tp_pct": 0.0,
     "ft_pct": 27.8,
     "base": {
-     "as_of": "2027-01-01",
+     "as_of": "2027-01-02",
      "source": "B.League",
      "gp": 25,
      "official": true
@@ -801,7 +801,7 @@
     "tp_pct": 30.9,
     "ft_pct": 64.6,
     "base": {
-     "as_of": "2027-01-01",
+     "as_of": "2027-01-02",
      "source": "B.League",
      "gp": 28,
      "official": true
@@ -858,7 +858,7 @@
     "tp_pct": 34.3,
     "ft_pct": 92.3,
     "base": {
-     "as_of": "2027-01-01",
+     "as_of": "2027-01-02",
      "source": "B.League",
      "gp": 23,
      "official": true
@@ -915,7 +915,7 @@
     "tp_pct": 40.9,
     "ft_pct": 81.4,
     "base": {
-     "as_of": "2027-01-01",
+     "as_of": "2027-01-02",
      "source": "B.League",
      "gp": 27,
      "official": true
@@ -972,7 +972,7 @@
     "tp_pct": 33.7,
     "ft_pct": 75.0,
     "base": {
-     "as_of": "2027-01-01",
+     "as_of": "2027-01-02",
      "source": "B.League",
      "gp": 28,
      "official": true
@@ -3229,7 +3229,7 @@
    "ftm": 1,
    "fta": 2,
    "game": "bleague-504869.json",
-   "box": "data/box/bleague-504869.json",
+   "box": null,
    "feed_name": "T. Ravena"
   },
   {
@@ -3259,7 +3259,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "bleague-504867.json",
-   "box": "data/box/bleague-504867.json",
+   "box": null,
    "feed_name": "Q. Millora-Brown"
   },
   {
@@ -3289,7 +3289,7 @@
    "ftm": 0,
    "fta": 0,
    "game": "kbl-512140.json",
-   "box": "data/box/kbl-512140.json",
+   "box": null,
    "feed_name": "K. Quiambao"
   },
   {
@@ -3319,7 +3319,7 @@
    "ftm": 1,
    "fta": 1,
    "game": "kbl-512140.json",
-   "box": "data/box/kbl-512140.json",
+   "box": null,
    "feed_name": "Gutang Justin"
   },
   {

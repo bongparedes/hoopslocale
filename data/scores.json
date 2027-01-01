@@ -1,113 +1,17 @@
 {
- "updated": "2027-01-01T22:38+08:00",
+ "updated": "2027-01-02T00:25+08:00",
  "days": [
-  "2026-12-29",
   "2026-12-30",
   "2026-12-31",
   "2027-01-01",
-  "2027-01-02"
+  "2027-01-02",
+  "2027-01-03"
  ],
  "leagues": [
   {
    "key": "nba",
    "name": "NBA",
    "games": [
-    {
-     "id": "0022600458",
-     "league": "nba",
-     "date": "2026-12-29",
-     "time": "8:30 AM",
-     "tip": "2026-12-29T08:30+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Toronto Raptors",
-      "code": "TOR",
-      "logo": "https://cdn.nba.com/logos/nba/1610612761/global/L/logo.svg",
-      "score": 108
-     },
-     "away": {
-      "name": "New Orleans Pelicans",
-      "code": "NOP",
-      "logo": "https://cdn.nba.com/logos/nba/1610612740/global/L/logo.svg",
-      "score": 95
-     },
-     "us_date": "2026-12-28",
-     "box": "data/box/nba-0022600458.json"
-    },
-    {
-     "id": "0022600459",
-     "league": "nba",
-     "date": "2026-12-29",
-     "time": "9:00 AM",
-     "tip": "2026-12-29T09:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Boston Celtics",
-      "code": "BOS",
-      "logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg",
-      "score": 134
-     },
-     "away": {
-      "name": "Cleveland Cavaliers",
-      "code": "CLE",
-      "logo": "https://cdn.nba.com/logos/nba/1610612739/global/L/logo.svg",
-      "score": 120
-     },
-     "us_date": "2026-12-28",
-     "box": "data/box/nba-0022600459.json"
-    },
-    {
-     "id": "0022600460",
-     "league": "nba",
-     "date": "2026-12-29",
-     "time": "10:00 AM",
-     "tip": "2026-12-29T10:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Phoenix Suns",
-      "code": "PHX",
-      "logo": "https://cdn.nba.com/logos/nba/1610612756/global/L/logo.svg",
-      "score": 110
-     },
-     "away": {
-      "name": "Golden State Warriors",
-      "code": "GSW",
-      "logo": "https://cdn.nba.com/logos/nba/1610612744/global/L/logo.svg",
-      "score": 107
-     },
-     "us_date": "2026-12-28",
-     "box": "data/box/nba-0022600460.json"
-    },
-    {
-     "id": "0022600461",
-     "league": "nba",
-     "date": "2026-12-29",
-     "time": "11:30 AM",
-     "tip": "2026-12-29T11:30+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Denver Nuggets",
-      "code": "DEN",
-      "logo": "https://cdn.nba.com/logos/nba/1610612743/global/L/logo.svg",
-      "score": 101
-     },
-     "away": {
-      "name": "Minnesota Timberwolves",
-      "code": "MIN",
-      "logo": "https://cdn.nba.com/logos/nba/1610612750/global/L/logo.svg",
-      "score": 113
-     },
-     "us_date": "2026-12-28",
-     "box": "data/box/nba-0022600461.json"
-    },
     {
      "id": "0022600462",
      "league": "nba",
@@ -1201,48 +1105,6 @@
    "name": "KBL",
    "games": [
     {
-     "id": "512163",
-     "league": "kbl",
-     "date": "2026-12-31",
-     "time": "6:00 PM",
-     "tip": "2026-12-31T18:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Suwon KT",
-      "logo": "https://media.api-sports.io/basketball/teams/3173.png",
-      "score": 92
-     },
-     "away": {
-      "name": "Goyang Sono",
-      "logo": "https://media.api-sports.io/basketball/teams/1103.png",
-      "score": 90
-     },
-     "box": "data/box/kbl-512163.json"
-    },
-    {
-     "id": "512164",
-     "league": "kbl",
-     "date": "2026-12-31",
-     "time": "8:30 PM",
-     "tip": "2026-12-31T20:30+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Anyang JungKwanJang",
-      "logo": "https://media.api-sports.io/basketball/teams/1102.png",
-      "score": 100
-     },
-     "away": {
-      "name": "Seoul Thunders",
-      "logo": "https://media.api-sports.io/basketball/teams/1109.png",
-      "score": 64
-     },
-     "box": "data/box/kbl-512164.json"
-    },
-    {
      "id": "512165",
      "league": "kbl",
      "date": "2027-01-01",
@@ -1330,48 +1192,6 @@
    "key": "ncaa",
    "name": "US NCAA",
    "games": [
-    {
-     "id": "6651520",
-     "league": "ncaa",
-     "date": "2026-12-29",
-     "time": "10:00 AM",
-     "tip": "2026-12-29T10:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "Arizona",
-      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/arizona.svg",
-      "score": 91
-     },
-     "away": {
-      "name": "UIW",
-      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uiw.svg",
-      "score": 61
-     },
-     "box": "data/box/ncaa-6651520.json"
-    },
-    {
-     "id": "6666064",
-     "league": "ncaa",
-     "date": "2026-12-29",
-     "time": "10:00 AM",
-     "tip": "2026-12-29T10:00+08:00",
-     "status": "final",
-     "status_text": "Final",
-     "round": "",
-     "home": {
-      "name": "UC Davis",
-      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uc-davis.svg",
-      "score": 103
-     },
-     "away": {
-      "name": "Pacific Union",
-      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/pacific-union.svg",
-      "score": 49
-     },
-     "box": "data/box/ncaa-6666064.json"
-    },
     {
      "id": "6655142",
      "league": "ncaa",
@@ -1767,6 +1587,306 @@
      "away": {
       "name": "UNC Asheville",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/unc-asheville.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6651678",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "1:00 AM",
+     "tip": "2027-01-03T01:00+08:00",
+     "status": "scheduled",
+     "status_text": "1:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Purdue",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/purdue.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Rutgers",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/rutgers.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6653006",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "1:00 AM",
+     "tip": "2027-01-03T01:00+08:00",
+     "status": "scheduled",
+     "status_text": "1:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Iowa St.",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/iowa-st.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Arizona",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/arizona.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6652307",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "3:00 AM",
+     "tip": "2027-01-03T03:00+08:00",
+     "status": "scheduled",
+     "status_text": "3:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "UNI",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uni.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Evansville",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/evansville.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6653346",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "3:00 AM",
+     "tip": "2027-01-03T03:00+08:00",
+     "status": "scheduled",
+     "status_text": "3:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Penn St.",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/penn-st.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Oregon",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/oregon.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6654199",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "3:00 AM",
+     "tip": "2027-01-03T03:00+08:00",
+     "status": "scheduled",
+     "status_text": "3:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Navy",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/navy.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Bucknell",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/bucknell.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6654975",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "3:00 AM",
+     "tip": "2027-01-03T03:00+08:00",
+     "status": "scheduled",
+     "status_text": "3:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Old Dominion",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/old-dominion.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Louisiana Tech",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/louisiana-tech.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6655347",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "3:00 AM",
+     "tip": "2027-01-03T03:00+08:00",
+     "status": "scheduled",
+     "status_text": "3:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "UAB",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uab.svg",
+      "score": null
+     },
+     "away": {
+      "name": "East Carolina",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/east-carolina.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6677102",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "4:00 AM",
+     "tip": "2027-01-03T04:00+08:00",
+     "status": "scheduled",
+     "status_text": "4:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Jefferson",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/philadelphia-u.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Post",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/post.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6655644",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "7:00 AM",
+     "tip": "2027-01-03T07:00+08:00",
+     "status": "scheduled",
+     "status_text": "7:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Richmond",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/richmond.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Loyola Chicago",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/loyola-chicago.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6677424",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "7:00 AM",
+     "tip": "2027-01-03T07:00+08:00",
+     "status": "scheduled",
+     "status_text": "7:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Menlo",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/menlo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Cal St. San Marcos",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/cal-st-san-marcos.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6655276",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "8:00 AM",
+     "tip": "2027-01-03T08:00+08:00",
+     "status": "scheduled",
+     "status_text": "8:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Pacific",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/pacific.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Santa Clara",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/santa-clara.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6653112",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "9:00 AM",
+     "tip": "2027-01-03T09:00+08:00",
+     "status": "scheduled",
+     "status_text": "9:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Tennessee",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/tennessee.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Vanderbilt",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/vanderbilt.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6654073",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "9:00 AM",
+     "tip": "2027-01-03T09:00+08:00",
+     "status": "scheduled",
+     "status_text": "9:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "UC Davis",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/uc-davis.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Grand Canyon",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/grand-canyon.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6654689",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "9:00 AM",
+     "tip": "2027-01-03T09:00+08:00",
+     "status": "scheduled",
+     "status_text": "9:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Montana St.",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/montana-st.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Northern Colo.",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/northern-colo.svg",
+      "score": null
+     }
+    },
+    {
+     "id": "6655216",
+     "league": "ncaa",
+     "date": "2027-01-03",
+     "time": "9:00 AM",
+     "tip": "2027-01-03T09:00+08:00",
+     "status": "scheduled",
+     "status_text": "9:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "UTEP",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/utep.svg",
+      "score": null
+     },
+     "away": {
+      "name": "New Mexico",
+      "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/new-mexico.svg",
       "score": null
      }
     }
