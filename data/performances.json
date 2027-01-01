@@ -1,37 +1,37 @@
 {
  "date": "2026-12-31",
  "date_label": "December 31, 2026",
- "complete": false,
+ "complete": true,
  "cards": [
   {
    "rank": 1,
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "team_name": "Cleveland Cavaliers",
+   "line": "42 PTS · 3 REB · 9 AST",
+   "game": "W 135–123 vs LAC",
+   "game_score": 35.6,
+   "image": "assets/cards/2026-12-31/1_donovan-mitchell.png"
+  },
+  {
+   "rank": 2,
    "player": "Stephon Castle",
    "team": "SAS",
    "team_name": "San Antonio Spurs",
    "line": "28 PTS · 2 REB · 14 AST",
    "game": "W 115–93 @ CHA",
    "game_score": 30.8,
-   "image": "assets/cards/2026-12-31/1_stephon-castle.png"
-  },
-  {
-   "rank": 2,
-   "player": "Victor Wembanyama",
-   "team": "SAS",
-   "team_name": "San Antonio Spurs",
-   "line": "31 PTS · 13 REB · 3 AST",
-   "game": "W 115–93 @ CHA",
-   "game_score": 25.0,
-   "image": "assets/cards/2026-12-31/2_victor-wembanyama.png"
+   "image": "assets/cards/2026-12-31/2_stephon-castle.png"
   },
   {
    "rank": 3,
-   "player": "Devin Vassell",
-   "team": "SAS",
-   "team_name": "San Antonio Spurs",
-   "line": "16 PTS · 6 REB · 2 AST",
-   "game": "W 115–93 @ CHA",
-   "game_score": 15.5,
-   "image": "assets/cards/2026-12-31/3_devin-vassell.png"
+   "player": "Devin Booker",
+   "team": "PHX",
+   "team_name": "Phoenix Suns",
+   "line": "37 PTS · 6 REB · 9 AST",
+   "game": "W 121–102 vs NYK",
+   "game_score": 30.3,
+   "image": "assets/cards/2026-12-31/3_devin-booker.png"
   }
  ]
 }

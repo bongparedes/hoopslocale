@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:13+08:00",
+ "updated": "2027-01-01T22:38+08:00",
  "players": [
   {
    "name": "Aleksander Pachucki",
@@ -541,12 +541,12 @@
     "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/louisiana-tech.svg",
     "opponent": "Coastal Carolina",
     "where": "@",
-    "result": "",
-    "score": "47–26",
-    "final": false,
-    "status_text": "2nd 18:25",
-    "dnp": true,
-    "min": "",
+    "result": "W",
+    "score": "86–68",
+    "final": true,
+    "status_text": "Final",
+    "dnp": false,
+    "min": "2:12",
     "pts": 0,
     "reb": 0,
     "ast": 1,
@@ -562,15 +562,15 @@
     "box": "data/box/ncaa-6654300.json",
     "feed_name": "James Sanderson"
    },
-   "games": 8,
+   "games": 9,
    "averages": {
-    "gp": 8,
-    "tracked_gp": 8,
+    "gp": 9,
+    "tracked_gp": 9,
     "since": "2026-11-06",
-    "min": 6.1,
-    "pts": 1.6,
+    "min": 5.7,
+    "pts": 1.4,
     "reb": 0.1,
-    "ast": 0.5,
+    "ast": 0.6,
     "fg_pct": 27.3,
     "tp_pct": 0.0,
     "ft_pct": 87.5
@@ -638,10 +638,10 @@
    "games": 0,
    "averages": null,
    "missed": {
-    "count": 13,
+    "count": 14,
     "team": "Montana St.",
     "from": "2026-11-03",
-    "to": "2026-12-23"
+    "to": "2027-01-01"
    }
   },
   {
@@ -754,53 +754,48 @@
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/san-diego-st.svg",
    "last": {
     "player": "Raymar Gonzales",
-    "date": "2026-12-23",
+    "date": "2027-01-01",
     "league": "ncaa",
     "league_name": "NCAA",
     "team": "San Diego St.",
     "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/san-diego-st.svg",
-    "opponent": "LIU",
+    "opponent": "LIFE Pacific",
     "where": "vs",
     "result": "W",
-    "score": "86–49",
+    "score": "99–67",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "2:00",
-    "pts": 3,
-    "reb": 1,
-    "ast": 1,
+    "min": "8:00",
+    "pts": 5,
+    "reb": 0,
+    "ast": 0,
     "stl": 0,
     "blk": 0,
-    "fgm": 1,
-    "fga": 1,
+    "fgm": 2,
+    "fga": 4,
     "tpm": 1,
-    "tpa": 1,
+    "tpa": 2,
     "ftm": 0,
     "fta": 0,
-    "game": "ncaa-6652072.json",
-    "box": "data/box/ncaa-6652072.json",
+    "game": "ncaa-6652076.json",
+    "box": "data/box/ncaa-6652076.json",
     "feed_name": "Raymar Gonzales"
    },
-   "games": 4,
+   "games": 5,
    "averages": {
-    "gp": 4,
-    "tracked_gp": 4,
+    "gp": 5,
+    "tracked_gp": 5,
     "since": "2026-11-04",
-    "min": 1.9,
-    "pts": 0.8,
+    "min": 3.2,
+    "pts": 1.6,
     "reb": 0.2,
     "ast": 0.2,
-    "fg_pct": 33.3,
-    "tp_pct": 33.3,
+    "fg_pct": 42.9,
+    "tp_pct": 40.0,
     "ft_pct": null
    },
-   "missed": {
-    "count": 1,
-    "team": "San Diego St.",
-    "from": "2026-12-30",
-    "to": "2026-12-30"
-   }
+   "missed": null
   },
   {
    "name": "Brayde Kuykendall",
@@ -903,10 +898,10 @@
     "ft_pct": null
    },
    "missed": {
-    "count": 10,
+    "count": 11,
     "team": "Jefferson",
     "from": "2026-11-15",
-    "to": "2026-12-19"
+    "to": "2026-12-31"
    }
   },
   {
@@ -1010,10 +1005,10 @@
     "ft_pct": null
    },
    "missed": {
-    "count": 1,
+    "count": 2,
     "team": "Cal St. San Marcos",
     "from": "2026-12-21",
-    "to": "2026-12-21"
+    "to": "2027-01-01"
    }
   },
   {
@@ -1075,6 +1070,36 @@
  ],
  "games": [
   {
+   "player": "Raymar Gonzales",
+   "date": "2027-01-01",
+   "league": "ncaa",
+   "league_name": "NCAA",
+   "team": "San Diego St.",
+   "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/san-diego-st.svg",
+   "opponent": "LIFE Pacific",
+   "where": "vs",
+   "result": "W",
+   "score": "99–67",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "8:00",
+   "pts": 5,
+   "reb": 0,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 2,
+   "fga": 4,
+   "tpm": 1,
+   "tpa": 2,
+   "ftm": 0,
+   "fta": 0,
+   "game": "ncaa-6652076.json",
+   "box": "data/box/ncaa-6652076.json",
+   "feed_name": "Raymar Gonzales"
+  },
+  {
    "player": "James Sanderson",
    "date": "2027-01-01",
    "league": "ncaa",
@@ -1083,12 +1108,12 @@
    "team_logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/louisiana-tech.svg",
    "opponent": "Coastal Carolina",
    "where": "@",
-   "result": "",
-   "score": "47–26",
-   "final": false,
-   "status_text": "2nd 18:25",
-   "dnp": true,
-   "min": "",
+   "result": "W",
+   "score": "86–68",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "2:12",
    "pts": 0,
    "reb": 0,
    "ast": 1,
@@ -7770,6 +7795,12 @@
     "listed": [
      "James Sanderson"
     ]
+   },
+   "ncaa-6654300.json": {
+    "date": "2027-01-01",
+    "listed": [
+     "James Sanderson"
+    ]
    }
   },
   "ncaa|Evansville": {
@@ -8164,6 +8195,10 @@
    "ncaa-6655818.json": {
     "date": "2026-12-23",
     "listed": []
+   },
+   "ncaa-6655019.json": {
+    "date": "2027-01-01",
+    "listed": []
    }
   },
   "ncaa|Tennessee": {
@@ -8375,6 +8410,10 @@
    },
    "ncaa-6676912.json": {
     "date": "2026-12-09",
+    "listed": []
+   },
+   "ncaa-6662759.json": {
+    "date": "2026-12-31",
     "listed": []
    }
   },
@@ -8632,6 +8671,10 @@
    "ncaa-6673103.json": {
     "date": "2026-12-21",
     "listed": []
+   },
+   "ncaa-6677423.json": {
+    "date": "2027-01-01",
+    "listed": []
    }
   },
   "ncaa|San Diego St.": {
@@ -8694,6 +8737,12 @@
    "ncaa-6652074.json": {
     "date": "2026-12-30",
     "listed": []
+   },
+   "ncaa-6652076.json": {
+    "date": "2027-01-01",
+    "listed": [
+     "Raymar Gonzales"
+    ]
    }
   }
  },
@@ -8803,7 +8852,9 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31"
  ],
  "seen_games": [
   "ncaa-6648943.json",
@@ -8860,6 +8911,7 @@
   "ncaa-6652071.json",
   "ncaa-6652072.json",
   "ncaa-6652074.json",
+  "ncaa-6652076.json",
   "ncaa-6652118.json",
   "ncaa-6652120.json",
   "ncaa-6652128.json",
@@ -8941,6 +8993,7 @@
   "ncaa-6654173.json",
   "ncaa-6654183.json",
   "ncaa-6654288.json",
+  "ncaa-6654300.json",
   "ncaa-6654344.json",
   "ncaa-6654366.json",
   "ncaa-6654380.json",
@@ -8960,6 +9013,7 @@
   "ncaa-6654944.json",
   "ncaa-6654968.json",
   "ncaa-6654970.json",
+  "ncaa-6655019.json",
   "ncaa-6655038.json",
   "ncaa-6655039.json",
   "ncaa-6655040.json",
@@ -9034,6 +9088,7 @@
   "ncaa-6660592.json",
   "ncaa-6660644.json",
   "ncaa-6661824.json",
+  "ncaa-6662759.json",
   "ncaa-6662821.json",
   "ncaa-6662825.json",
   "ncaa-6663037.json",
@@ -9073,6 +9128,7 @@
   "ncaa-6676154.json",
   "ncaa-6676155.json",
   "ncaa-6676156.json",
+  "ncaa-6676157.json",
   "ncaa-6676299.json",
   "ncaa-6676662.json",
   "ncaa-6676675.json",
@@ -9087,6 +9143,7 @@
   "ncaa-6677420.json",
   "ncaa-6677421.json",
   "ncaa-6677422.json",
+  "ncaa-6677423.json",
   "ncaa-6678204.json",
   "ncaa-6679558.json"
  ]
