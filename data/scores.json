@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:25+08:00",
+ "updated": "2027-01-02T03:17+08:00",
  "days": [
   "2026-12-30",
   "2026-12-31",
@@ -587,6 +587,144 @@
      },
      "us_date": "2026-12-31",
      "box": "data/box/nba-0022600485.json"
+    },
+    {
+     "id": "0022600486",
+     "league": "nba",
+     "date": "2027-01-02",
+     "time": "6:00 AM",
+     "tip": "2027-01-02T06:00+08:00",
+     "status": "upcoming",
+     "status_text": "6:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Washington Wizards",
+      "code": "WAS",
+      "logo": "https://cdn.nba.com/logos/nba/1610612764/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "San Antonio Spurs",
+      "code": "SAS",
+      "logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2027-01-01"
+    },
+    {
+     "id": "0022600487",
+     "league": "nba",
+     "date": "2027-01-02",
+     "time": "8:30 AM",
+     "tip": "2027-01-02T08:30+08:00",
+     "status": "upcoming",
+     "status_text": "8:30 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Detroit Pistons",
+      "code": "DET",
+      "logo": "https://cdn.nba.com/logos/nba/1610612765/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Orlando Magic",
+      "code": "ORL",
+      "logo": "https://cdn.nba.com/logos/nba/1610612753/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2027-01-01"
+    },
+    {
+     "id": "0022600488",
+     "league": "nba",
+     "date": "2027-01-02",
+     "time": "8:30 AM",
+     "tip": "2027-01-02T08:30+08:00",
+     "status": "upcoming",
+     "status_text": "8:30 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Toronto Raptors",
+      "code": "TOR",
+      "logo": "https://cdn.nba.com/logos/nba/1610612761/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "LA Clippers",
+      "code": "LAC",
+      "logo": "https://cdn.nba.com/logos/nba/1610612746/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2027-01-01"
+    },
+    {
+     "id": "0022600489",
+     "league": "nba",
+     "date": "2027-01-02",
+     "time": "9:00 AM",
+     "tip": "2027-01-02T09:00+08:00",
+     "status": "upcoming",
+     "status_text": "9:00 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Milwaukee Bucks",
+      "code": "MIL",
+      "logo": "https://cdn.nba.com/logos/nba/1610612749/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Philadelphia 76ers",
+      "code": "PHI",
+      "logo": "https://cdn.nba.com/logos/nba/1610612755/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2027-01-01"
+    },
+    {
+     "id": "0022600490",
+     "league": "nba",
+     "date": "2027-01-02",
+     "time": "9:30 AM",
+     "tip": "2027-01-02T09:30+08:00",
+     "status": "upcoming",
+     "status_text": "9:30 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Houston Rockets",
+      "code": "HOU",
+      "logo": "https://cdn.nba.com/logos/nba/1610612745/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Dallas Mavericks",
+      "code": "DAL",
+      "logo": "https://cdn.nba.com/logos/nba/1610612742/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2027-01-01"
+    },
+    {
+     "id": "0022600491",
+     "league": "nba",
+     "date": "2027-01-02",
+     "time": "10:30 AM",
+     "tip": "2027-01-02T10:30+08:00",
+     "status": "upcoming",
+     "status_text": "10:30 AM PHT",
+     "round": "",
+     "home": {
+      "name": "Utah Jazz",
+      "code": "UTA",
+      "logo": "https://cdn.nba.com/logos/nba/1610612762/global/L/logo.svg",
+      "score": null
+     },
+     "away": {
+      "name": "Boston Celtics",
+      "code": "BOS",
+      "logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg",
+      "score": null
+     },
+     "us_date": "2027-01-01"
     }
    ]
   },
@@ -1576,19 +1714,20 @@
      "date": "2027-01-02",
      "time": "3:00 AM",
      "tip": "2027-01-02T03:00+08:00",
-     "status": "scheduled",
-     "status_text": "3:00 AM PHT",
+     "status": "live",
+     "status_text": "1st 12:19",
      "round": "",
      "home": {
       "name": "USC Upstate",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/usc-upstate.svg",
-      "score": null
+      "score": 15
      },
      "away": {
       "name": "UNC Asheville",
       "logo": "https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/unc-asheville.svg",
-      "score": null
-     }
+      "score": 12
+     },
+     "box": "data/box/ncaa-6656122.json"
     },
     {
      "id": "6651678",
