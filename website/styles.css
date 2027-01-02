@@ -327,6 +327,7 @@ a { color: inherit; }
 .pinoy-head img, .pinoy-head .team-dot { width: 44px; height: 44px; object-fit: contain; flex: none; }
 .pinoy-head h3 { font-weight: 900; font-size: 1.15rem; text-transform: uppercase; line-height: 1.1; }
 .pinoy-head span { font-size: .78rem; font-weight: 700; color: var(--muted); }
+.pinoy-head .pinoy-bio { display: block; color: var(--ink); }
 .pinoy-none .pinoy-head span { color: var(--soft-white); }
 .pinoy-wait { margin-top: 12px; font-family: var(--slab); color: inherit; opacity: .85; }
 .pinoy-game {
@@ -346,6 +347,10 @@ p.pinoy-game { cursor: default; }
   font: 600 .78rem var(--sans); color: var(--muted); text-align: left; cursor: pointer; border-top: 1px solid #F6E3D8;
 }
 .pinoy-recent b { color: var(--ink); white-space: nowrap; }
+/* With plus/minus there is one more number: labels go under the numbers so the row fits on phones */
+.has-pm { text-align: center; }
+.has-pm b { display: block; }
+.pinoy-recent small { display: block; text-align: right; font-size: .72rem; color: var(--muted); }
 .pinoy-recent button:hover b { color: var(--orange); }
 
 .pinoy-avg { margin-top: 14px; background: var(--orange); color: var(--white); border-radius: 16px; padding: 12px 12px 10px; }

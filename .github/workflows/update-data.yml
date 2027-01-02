@@ -9,6 +9,7 @@
 # midnight are fine too). To run it now: GitHub -> Actions ->
 # "Update scores and cards" -> Run workflow.
 # Player lists (pinoy_*.json) are read on every run, so a newly added player shows up on the next one.
+# bleague.jp (bleague.py) is read on every run too: plus/minus for Japan and the B.One box scores.
 # B.Premier and B.One season averages come from bleague.jp (free, no key).
 # Needs the API-Sports key saved as a repository secret called APISPORTS_KEY.
 

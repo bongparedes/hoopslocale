@@ -144,7 +144,7 @@ def apisports_box(player_rows, game, final, status_text):
             minutes = r.get("minutes") or ""
             players.append({
                 "name": r["player"]["name"], "num": "", "pos": "",
-                "starter": r.get("type") == "starters", "dnp": minutes in ("", "0:00", "00:00"),
+                "starter": r.get("type") == "starters", "dnp": minutes in ("", "0:00", "00:00") or not any(ch.isdigit() for ch in minutes),
                 "min": minutes,
                 "pts": r.get("points"), "reb": (r.get("rebounds") or {}).get("total"), "ast": r.get("assists"),
                 # API-Sports' "field goals" are 2-pointers only, so add the threes back in.

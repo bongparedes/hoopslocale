@@ -146,9 +146,10 @@ averages, latest game and last few games, and opens the full box score on a tap.
     (B.League's own stats page, free, no key), using the `bleague_id` in `pinoy_imports.json`
     (the PlayerID in their bleague.jp/roster_detail/?PlayerID=... page). The card says
     "Official B.League stats". If bleague.jp doesn't answer, that run uses the tracked games.
-  - **B.One** (Japan's second division, `"league": "bone"`): season averages only, read every run
-    from each player's own bleague.jp page. The scores feed has no B.One box scores. If a page
-    doesn't answer, the card keeps the last numbers.
+  - **B.One** (Japan's second division, `"league": "bone"`): read every run from each player's own
+    bleague.jp page. If a page doesn't answer, the card keeps the last numbers. The scores feed has
+    no B.One box scores, so `bleague.py` reads the games our players were in from bleague.jp and
+    saves them as `website\data\box\bone-<game number>.json`, like every other box score.
   - **KBL:** kbl.or.kr's stats can't be read automatically (its data service needs the site's
     own sign-in), so each KBL player has `season_so_far` in `pinoy_imports.json`: official
     numbers typed in from kbl.or.kr (Records → Player records, filter player type = Asian
@@ -160,6 +161,14 @@ averages, latest game and last few games, and opens the full box score on a tap.
     the player played, and the card says how many games and since when.
 - **`season_so_far` fields:** `as_of` (the date the numbers go up to), `gp` (games played),
   per-game `min`, `pts`, `reb`, `ast`, and `fg_pct`, `tp_pct`, `ft_pct`. `gp: null` switches it off.
+- **Plus/minus (+/-):** season average, latest game and recent games.
+  - **B.Premier and B.One:** automatic, from bleague.jp (`bleague.py`).
+  - **KBL:** `plus_minus` in `pinoy_imports.json` lists every game's number by date, typed in from
+    the by-game tab of the player's page on kbl.or.kr (up to Jan 2, 2027). New KBL games show no
+    +/- until it is refreshed, and the card then says which date the average goes up to. Ask Claude
+    to "refresh the KBL season numbers".
+- **Position and height:** `position` and `height` (`6'5"` or `196 cm`; the card shows both) in all
+  four player files, typed in from the league, school or club rosters. Add them with each new player.
 - **Team:** `team` in `pinoy_imports.json` (as the feed writes it, e.g. "LG Sakers", "Seoul Knights",
   "Mobis Phoebus") shows the team on the card before the player has a tracked game. The scores feed
   only lists players who got on the court, so when a player isn't in his team's latest box scores,

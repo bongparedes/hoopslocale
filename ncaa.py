@@ -345,6 +345,7 @@ def update(quiet=False):
         team_key = f"{LEAGUE_KEY}|{team}"
         roster.append({
             "name": p["name"], "league": LEAGUE_KEY, "league_name": f"NCAA {division(p).upper()}",
+            **pinoys.profile(p),
             "team": team, "team_logo": team_logos.get(team_key) or (mine[0]["team_logo"] if mine else None),
             "last": mine[0] if mine else None, "games": len([g for g in mine if not g["dnp"]]),
             "averages": pinoys.averages(mine),

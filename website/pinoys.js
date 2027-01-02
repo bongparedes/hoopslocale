@@ -28,6 +28,8 @@ async function playerSection(sectionId, file, options = {}) {
   // Games outside the player's main league (e.g. Champions League) say which competition they were in
   const comp = (g, p) => g.league && g.league !== p.league && g.league_name ? ` · ${esc(g.league_name)}` : '';
 
+  // Plus/minus, only for players whose league has it: +5, -3, 0
+  const signed = (v, digits = 0) => `${v > 0 ? '+' : ''}${Number(v).toFixed(digits)}`;
   const num = v => v == null ? '-' : Number(v).toFixed(1);
 
   function avgBlock(a) {
@@ -42,6 +44,9 @@ async function playerSection(sectionId, file, options = {}) {
       : a.base
       ? `<p class="pinoy-avg-note">Includes ${a.base.gp} game${a.base.gp === 1 ? '' : 's'} to ${day(a.base.as_of)}${a.base.source ? ` (${esc(a.base.source)} stats)` : ''}${a.tracked_gp ? ` + ${a.tracked_gp} tracked since` : ''}</p>`
       : '';
+    // KBL plus/minus is typed in from kbl.or.kr: say so when newer games aren't in it yet
+    const pmNote = a.pm != null && a.pm_to && a.last_date > a.pm_to
+      ? `<p class="pinoy-avg-note">+/- through ${day(a.pm_to)}</p>` : '';
     return `
       <div class="pinoy-avg">
         <p class="pinoy-avg-title">${title}</p>
@@ -51,12 +56,13 @@ async function playerSection(sectionId, file, options = {}) {
           <div><b>${num(a.ast)}</b><span>APG</span></div>
           <div><b>${num(a.min)}</b><span>MPG</span></div>
         </div>
-        <div class="pinoy-avg-pct">
+        <div class="pinoy-avg-pct${a.pm == null ? '' : ' has-pm'}">
           <span><b>${num(a.fg_pct)}</b> FG%</span>
           <span><b>${num(a.tp_pct)}</b> 3P%</span>
           <span><b>${num(a.ft_pct)}</b> FT%</span>
+          ${a.pm == null ? '' : `<span><b>${signed(a.pm, 1)}</b> +/-</span>`}
         </div>
-        ${note}
+        ${note}${pmNote}
       </div>`;
   }
 
@@ -69,6 +75,11 @@ async function playerSection(sectionId, file, options = {}) {
     return `<p class="pinoy-missed">Not in the box score of ${esc(owner)} ${games} we tracked (${when}). Likely sat out or injured.</p>`;
   }
 
+  const head = (p, logo, teamLine) => {
+    const bio = [p.position, p.height].filter(Boolean).join(' · ');
+    return `<header class="pinoy-head">${logo}<div><h3>${esc(p.name)}</h3>${bio ? `<span class="pinoy-bio">${esc(bio)}</span>` : ''}<span>${teamLine}</span></div></header>`;
+  };
+
   function playerCard(p) {
     const logo = p.team_logo ? `<img src="${esc(p.team_logo)}" alt="" loading="lazy" onerror="this.remove()">` : '<span class="team-dot"></span>';
     const teamLine = p.team ? `${esc(p.team)} · ${esc(p.league_name)}` : esc(p.league_name);
@@ -78,7 +89,7 @@ async function playerSection(sectionId, file, options = {}) {
       const wait = p.averages_only ? (p.averages ? '' : '<p class="pinoy-wait">No season stats yet.</p>')
         : p.missed ? '' : `<p class="pinoy-wait">${p.averages ? 'No games tracked yet since then.' : 'No games tracked yet. Their next game shows up here.'}</p>`;
       return `<article class="pinoy${p.averages ? '' : ' pinoy-none'}">
-        <header class="pinoy-head">${logo}<div><h3>${esc(p.name)}</h3><span>${teamLine}</span></div></header>
+        ${head(p, logo, teamLine)}
         ${avgBlock(p.averages)}
         ${missedNote(p.missed)}
         ${wait}
@@ -93,17 +104,18 @@ async function playerSection(sectionId, file, options = {}) {
           <div><strong>${g.reb ?? '-'}</strong><span>REB</span></div>
           <div><strong>${g.ast ?? '-'}</strong><span>AST</span></div>
         </div>
-        <div class="pinoy-small">
+        <div class="pinoy-small${g.pm == null ? '' : ' has-pm'}">
           <span><b>${esc(g.min) || '-'}</b> MIN</span>
           <span><b>${shot(g.fgm, g.fga) || '-'}</b> FG</span>
           <span><b>${shot(g.tpm, g.tpa) || '-'}</b> 3PT</span>
           <span><b>${shot(g.ftm, g.fta) || '-'}</b> FT</span>
+          ${g.pm == null ? '' : `<span><b>${signed(g.pm)}</b> +/-</span>`}
         </div>`;
     const gameLine = g.box
       ? `<button class="pinoy-game" data-box="${esc(g.box)}">${day(g.date)} · ${gameText(g)}${comp(g, p)} <span>Box score &rarr;</span></button>`
       : `<p class="pinoy-game">${day(g.date)} · ${gameText(g)}${comp(g, p)}</p>`;
     return `<article class="pinoy">
-      <header class="pinoy-head">${logo}<div><h3>${esc(p.name)}</h3><span>${teamLine}</span></div></header>
+      ${head(p, logo, teamLine)}
       ${avgBlock(p.averages)}
       ${missedNote(p.missed)}
       <p class="pinoy-label">${p.missed ? 'Last game played' : 'Latest game'}</p>
@@ -112,7 +124,7 @@ async function playerSection(sectionId, file, options = {}) {
       ${recent.length ? `<ul class="pinoy-recent">${recent.map(r => `
         <li>${r.box ? `<button data-box="${esc(r.box)}">` : '<span>'}
           <span>${day(r.date)} ${r.where} ${esc(r.opponent)}${comp(r, p)}</span>
-          <b>${r.dnp ? 'DNP' : `${r.pts ?? 0} PTS · ${r.reb ?? 0} REB · ${r.ast ?? 0} AST`}</b>
+          <b>${r.dnp ? 'DNP' : `${r.pts ?? 0} PTS · ${r.reb ?? 0} REB · ${r.ast ?? 0} AST${r.pm == null ? '' : `<small>${signed(r.pm)} +/-</small>`}`}</b>
         ${r.box ? '</button>' : '</span>'}</li>`).join('')}</ul>` : ''}
     </article>`;
   }

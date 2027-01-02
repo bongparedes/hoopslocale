@@ -21,6 +21,8 @@ from pathlib import Path
 
 import requests
 
+import bleague
+
 PROJECT = Path(__file__).parent
 BOX_FOLDER = PROJECT / "website" / "data" / "box"
 SCORES_FILE = PROJECT / "website" / "data" / "scores.json"
@@ -38,7 +40,7 @@ LEAGUES = {"kbl": "KBL", "bleague": "B.Premier", "bone": "B.One", "nba": "NBA", 
            "fec": "FIBA Europe Cup", "lnbp": "LNBP", "ncaa": "NCAA"}
 # Month a season starts in (default September). Mexico's LNBP runs about July to November.
 SEASON_START_MONTH = {"lnbp": 7}
-# Leagues without box scores in our feeds: their players get official season averages only.
+# Leagues whose card shows the official season averages and nothing else until a game is tracked.
 AVERAGES_ONLY = {"bone"}
 
 
@@ -96,6 +98,41 @@ def _date_from_save_time(path):
     was from the night before; one saved at 4 PM or later is from the same day."""
     saved = datetime.fromtimestamp(path.stat().st_mtime, MANILA)
     return (saved.date() - timedelta(days=1 if saved.hour < 16 else 0)).isoformat()
+
+
+def profile(player):
+    """Position and height for the card. 'height' is typed in the player files the way the source
+    writes it, 6'5" or 196 cm; the card shows both."""
+    height = str(player.get("height") or "")
+    feet, cm = re.fullmatch(r"(\d)'(\d+)\"", height), re.fullmatch(r"(\d{3}) cm", height)
+    if feet:
+        height = f"{height} ({round((int(feet[1]) * 12 + int(feet[2])) * 2.54)} cm)"
+    elif cm:
+        inches = round(int(cm[1]) / 2.54)
+        height = f"{inches // 12}'{inches % 12}\" ({cm[1]} cm)"
+    return {"position": player.get("position") or "", "height": height}
+
+
+def add_plus_minus(games, players, pages):
+    """Put plus/minus ('pm') on the game lines of the Asian imports. API-Sports doesn't have it, so:
+    B.Premier and B.One come from the player's bleague.jp page (last five games; the box score for
+    B.One), the KBL from the 'plus_minus' list typed in pinoy_imports.json."""
+    typed = {p["name"]: p.get("plus_minus") or {} for p in players}
+    logs = {name: {g["date"]: g for g in bleague.game_log(page)} for name, page in pages.items()}
+    for g in games:
+        if g["dnp"]:
+            continue
+        official = logs.get(g["player"], {}).get(g["date"])
+        if g["league"] in ("bleague", "bone") and official and official["pts"] == g["pts"]:
+            g["pm"] = official["pm"]
+        elif g["league"] == "kbl" and g["date"] in typed.get(g["player"], {}):
+            g["pm"] = typed[g["player"]][g["date"]]
+
+
+def season_plus_minus(player, start):
+    """KBL season plus/minus per game from the typed-in list, and the date it goes up to."""
+    values = {d: v for d, v in (player.get("plus_minus") or {}).items() if d >= start}
+    return {"pm": round(sum(values.values()) / len(values), 1), "pm_to": max(values)} if values else {}
 
 
 def _line(league, box_path, box, side, player, game_date):
@@ -164,7 +201,8 @@ def averages(lines, season_so_far=None):
         "reb": total("reb"), "ast": total("ast"),
     }
 
-    result = {"gp": gp, "tracked_gp": tgp, "since": min((g["date"] for g in played), default=None)}
+    result = {"gp": gp, "tracked_gp": tgp, "since": min((g["date"] for g in played), default=None),
+              "last_date": max((g["date"] for g in lines if not g["dnp"]), default=None)}
     for key in ("min", "pts", "reb", "ast"):
         b = base.get(key) if base else None
         if b is not None:
@@ -224,7 +262,7 @@ def official_bleague(players):
             found[wanted[pid.group(1)]] = {
                 "as_of": today.isoformat(), "source": "B.League", "official": True,
                 "gp": int(_number(c[1]) or 0), "min": _minutes(c[4]), "pts": _number(c[5]),
-                "reb": _number(c[20]), "ast": _number(c[21]),
+                "reb": _number(c[20]), "ast": _number(c[21]), "pm": _number(c[-1]),
                 "fg_pct": _number(c[8]), "tp_pct": _number(c[14]), "ft_pct": _number(c[17]),
             }
         if len(rows) < 50 or len(found) == len(wanted):
@@ -233,10 +271,7 @@ def official_bleague(players):
     return found
 
 
-BLEAGUE_PLAYER = "https://www.bleague.jp/en/roster_detail/"
-
-
-def official_bone(players):
+def official_bone(players, pages):
     """Official B.One season averages, read from each player's own bleague.jp page.
     Returns the same shape as official_bleague. A player whose page can't be read is left out."""
     today = datetime.now(MANILA).date()
@@ -244,30 +279,28 @@ def official_bone(players):
     label = f"{season}-{(season + 1) % 100:02d}"
     found = {}
     for p in players:
-        if p.get("league") != "bone" or not p.get("bleague_id"):
+        if p.get("league") != "bone" or p["name"] not in pages:
             continue
         try:
-            page = requests.get(BLEAGUE_PLAYER, params={"PlayerID": p["bleague_id"]}, timeout=30)
-            page.raise_for_status()
-            text = re.sub(r"(?s)<(script|style).*?</\1>", "", page.text)
+            text = re.sub(r"(?s)<(script|style).*?</\1>", "", pages[p["name"]])
             text = re.sub(r"[\s|]*\|[\s|]*", "|", re.sub(r"<[^>]+>", "|", text))
             # The first "2026-27|BO|" row is the per-game table: season, division, club, position
             # (sometimes blank), G, GS, MIN, MIN/G, PTS, FGM, FGA, FG%, 2PM, 2PA, 2P%, 3PM, 3PA,
-            # 3P%, FTM, FTA, FT%, OREB, DREB, REB, AST, ... Total minutes ("406:26") is the anchor.
+            # 3P%, FTM, FTA, FT%, OREB, DREB, REB, AST, TO, ST, BS, BSR, F, FD, EFF, +/-.
+            # Total minutes ("406:26") is the anchor.
             row = text.split(f"|{label}|BO|", 1)
             if len(row) < 2:
                 continue   # no B.One games this season yet
-            c = row[1].split("|")[:30]
+            c = row[1].split("|")[:32]
             i = next(n for n, cell in enumerate(c) if re.fullmatch(r"\d+:\d\d", cell))
             found[p["name"]] = {
                 "as_of": today.isoformat(), "source": "B.League", "official": True,
                 "gp": int(c[i - 2]), "min": _minutes(c[i + 1]), "pts": _number(c[i + 2]),
-                "reb": _number(c[i + 17]), "ast": _number(c[i + 18]),
+                "reb": _number(c[i + 17]), "ast": _number(c[i + 18]), "pm": _number(c[i + 26]),
                 "fg_pct": _number(c[i + 5]), "tp_pct": _number(c[i + 11]), "ft_pct": _number(c[i + 14]),
             }
         except Exception as problem:
             print(f"  B.One: couldn't read {p['name']}'s season stats ({problem})")
-        time.sleep(1)
     return found
 
 
@@ -314,6 +347,10 @@ def update(group="imports", quiet=False):
     team_games = previous.get("team_games", {})   # "kbl|LG Sakers" -> {game id: {"date", "listed"}}
     team_logos = previous.get("team_logos", {})   # "kbl|LG Sakers" -> logo URL
 
+    # bleague.jp: the players' own pages, and box scores of B.One games we don't have yet
+    pages = bleague.player_pages(players)
+    bleague.save_bone_boxes(players, pages, BOX_FOLDER, {game_id for _, game_id in found})
+
     new_matches = []
     for league in leagues:
         for path in BOX_FOLDER.glob(f"{league}-*.json"):
@@ -331,7 +368,10 @@ def update(group="imports", quiet=False):
                     key = (who["name"], path.name)
                     if key not in found:
                         new_matches.append(f'{who["name"]} = "{p["name"]}" ({team["name"]})')
-                    found[key] = {"player": who["name"], **_line(league, path, box, side, p, game_date)}
+                    line = {"player": who["name"], **_line(league, path, box, side, p, game_date)}
+                    if (found.get(key) or {}).get("pm") is not None:
+                        line["pm"] = found[key]["pm"]  # read on an earlier run
+                    found[key] = line
                 if box.get("final"):
                     team_games.setdefault(team_key, {})[path.name] = {"date": game_date, "listed": listed}
                 if team.get("logo"):
@@ -344,6 +384,9 @@ def update(group="imports", quiet=False):
     for g in games:
         if g.get("box") and not (PROJECT / "website" / g["box"]).exists():
             g["box"] = None  # box score file was cleaned up; keep the stat line
+        if g.get("min") and not re.search(r"\d", str(g["min"])):
+            g["dnp"], g["min"] = True, ""  # the KBL feed writes "michuljeon" (did not play) as the minutes
+    add_plus_minus(games, players, pages)
 
     # Drop team games from earlier seasons
     for key in list(team_games):
@@ -356,7 +399,7 @@ def update(group="imports", quiet=False):
     except Exception as problem:  # bleague.jp not answering: keep the tracked numbers this run
         official = {}
         print(f"  {label}: couldn't get B.League season stats ({problem})")
-    official.update(official_bone(players))
+    official.update(official_bone(players, pages))
     last_averages = {p["name"]: p.get("averages") for p in previous.get("players", [])}
 
     roster = []
@@ -372,14 +415,18 @@ def update(group="imports", quiet=False):
         if base and base.get("as_of") and base["as_of"] < starts.get(p["league"], season_start_date(league=p["league"])):
             base = None
         shown = averages(main, base)
-        if p["league"] in AVERAGES_ONLY and not shown:
+        if shown and base and base.get("pm") is not None:
+            shown["pm"] = base["pm"]
+        elif shown:
+            shown.update(season_plus_minus(p, starts[p["league"]]))
+        if p["league"] in AVERAGES_ONLY and not base:
             # Their page didn't answer this run: keep the last numbers if they're from this season
             old = last_averages.get(p["name"])
             if old and old.get("base") and old["base"]["as_of"] >= season_start_date(league=p["league"]):
                 shown = old
         roster.append({
             "name": p["name"], "league": p["league"], "league_name": LEAGUES.get(p["league"], p["league"]),
-            "team": team, "team_logo": team_logos.get(team_key) or (mine[0]["team_logo"] if mine else None),
+            **profile(p), "team": team, "team_logo": team_logos.get(team_key) or (mine[0]["team_logo"] if mine else None),
             "last": mine[0] if mine else None, "games": len([g for g in mine if not g["dnp"]]),
             "averages": shown,
             "averages_only": p["league"] in AVERAGES_ONLY,

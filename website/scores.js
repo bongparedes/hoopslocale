@@ -89,6 +89,7 @@
     'EuroLeague': 'https://www.euroleaguebasketball.net',
     'API-Sports': 'https://api-sports.io',
     'NCAA.com': 'https://www.ncaa.com',
+    'B.League': 'https://www.bleague.jp',
   };
 
   function teamTable(t, box) {
@@ -129,7 +130,7 @@
     const src = SOURCES[box.source];
     body.innerHTML = `
       <header class="bx-head">
-        <span class="pill">${esc(leagueName[box.league] || '')} · ${esc(box.status_text)}</span>
+        <span class="pill">${esc(leagueName[box.league] || box.league_name || '')} · ${esc(box.status_text)}</span>
         <h2 id="bx-title" class="bx-score">
           <span class="bx-side${aw ? ' won' : ''}">${logo(away, 'bx-biglogo')}<span class="bx-team-name">${esc(away.name)}</span><span class="bx-num">${away.score ?? ''}</span></span>
           <span class="bx-at">@</span>
