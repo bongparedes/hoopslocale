@@ -134,7 +134,7 @@ Two more player sections work the same way as Pinoy Asian Imports below (same co
   the LNBP, whose season runs July to November).
 - On the page the four Pinoy sections sit under one **Pinoys** drop-down in the top menu.
 
-## Pinoy Asian Imports (Filipino imports in the KBL and B.Premier)
+## Pinoy Asian Imports (Filipino imports in the KBL, B.Premier and B.One)
 
 Every score run also checks the KBL and B.Premier box scores for the players listed in
 **`pinoy_imports.json`** and saves their game-by-game lines to `website\data\pinoys.json`
@@ -146,6 +146,9 @@ averages, latest game and last few games, and opens the full box score on a tap.
     (B.League's own stats page, free, no key), using the `bleague_id` in `pinoy_imports.json`
     (the PlayerID in their bleague.jp/roster_detail/?PlayerID=... page). The card says
     "Official B.League stats". If bleague.jp doesn't answer, that run uses the tracked games.
+  - **B.One** (Japan's second division, `"league": "bone"`): season averages only, read every run
+    from each player's own bleague.jp page. The scores feed has no B.One box scores. If a page
+    doesn't answer, the card keeps the last numbers.
   - **KBL:** kbl.or.kr's stats can't be read automatically (its data service needs the site's
     own sign-in), so each KBL player has `season_so_far` in `pinoy_imports.json`: official
     numbers typed in from kbl.or.kr (Records → Player records, filter player type = Asian

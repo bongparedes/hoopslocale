@@ -1,7 +1,7 @@
 // Player sections, all updated after every score run by fetch_scores.py:
 //   NBA Pinoys: Filipino-heritage NBA players (data/nba_pinoys.json, from pinoys.py)
 //   Pinoys in Europe & Mexico: ACB, BBL, ABA League, LNBP... (data/abroad.json, from pinoys.py)
-//   Pinoy Asian Imports: Filipino Asian-quota imports in the KBL and B.Premier (data/pinoys.json, from pinoys.py)
+//   Pinoy Asian Imports: Filipino Asian-quota imports in the KBL, B.Premier and B.One (data/pinoys.json, from pinoys.py)
 //   Pinoy's in US NCAA: Filipino-heritage players in US college basketball (data/college.json, from ncaa.py)
 // options.tabs = false: one grid for everyone instead of a tab per league
 // options.group = p => [key, tab label]: tabs by something other than league (US NCAA: by division)
@@ -74,7 +74,9 @@ async function playerSection(sectionId, file, options = {}) {
     const teamLine = p.team ? `${esc(p.team)} · ${esc(p.league_name)}` : esc(p.league_name);
     if (!p.last) {
       // No tracked games: show typed-in season averages if there are any
-      const wait = p.missed ? '' : `<p class="pinoy-wait">${p.averages ? 'No games tracked yet since then.' : 'No games tracked yet. Their next game shows up here.'}</p>`;
+      // averages_only: leagues without box scores in our feeds (B.One)
+      const wait = p.averages_only ? (p.averages ? '' : '<p class="pinoy-wait">No season stats yet.</p>')
+        : p.missed ? '' : `<p class="pinoy-wait">${p.averages ? 'No games tracked yet since then.' : 'No games tracked yet. Their next game shows up here.'}</p>`;
       return `<article class="pinoy${p.averages ? '' : ' pinoy-none'}">
         <header class="pinoy-head">${logo}<div><h3>${esc(p.name)}</h3><span>${teamLine}</span></div></header>
         ${avgBlock(p.averages)}

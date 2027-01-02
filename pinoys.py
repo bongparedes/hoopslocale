@@ -2,7 +2,7 @@
 Pinoy player sections: finds the Filipino players listed in a player file in the saved box
 scores, and keeps their game-by-game stat lines for the website. Three groups use it:
 
-    imports  pinoy_imports.json -> website/data/pinoys.json   (KBL, B.Premier: Pinoy Asian Imports)
+    imports  pinoy_imports.json -> website/data/pinoys.json   (KBL, B.Premier, B.One: Pinoy Asian Imports)
     nba      pinoy_nba.json     -> website/data/nba_pinoys.json (NBA Pinoys)
     abroad   pinoy_abroad.json  -> website/data/abroad.json   (Pinoys in Europe & Mexico)
 
@@ -33,11 +33,13 @@ GROUPS = {
     "abroad": {"players": PROJECT / "pinoy_abroad.json", "output": DATA / "abroad.json", "label": "Pinoys in Europe & Mexico"},
 }
 # Shown names of the league keys used in leagues.json and in the player files
-LEAGUES = {"kbl": "KBL", "bleague": "B.Premier", "nba": "NBA", "acb": "ACB", "bbl": "BBL",
+LEAGUES = {"kbl": "KBL", "bleague": "B.Premier", "bone": "B.One", "nba": "NBA", "acb": "ACB", "bbl": "BBL",
            "aba": "ABA League", "hrv": "Croatian League", "bcl": "Champions League",
            "fec": "FIBA Europe Cup", "lnbp": "LNBP", "ncaa": "NCAA"}
 # Month a season starts in (default September). Mexico's LNBP runs about July to November.
 SEASON_START_MONTH = {"lnbp": 7}
+# Leagues without box scores in our feeds: their players get official season averages only.
+AVERAGES_ONLY = {"bone"}
 
 
 def _norm(text):
@@ -231,6 +233,44 @@ def official_bleague(players):
     return found
 
 
+BLEAGUE_PLAYER = "https://www.bleague.jp/en/roster_detail/"
+
+
+def official_bone(players):
+    """Official B.One season averages, read from each player's own bleague.jp page.
+    Returns the same shape as official_bleague. A player whose page can't be read is left out."""
+    today = datetime.now(MANILA).date()
+    season = today.year if today.month >= 8 else today.year - 1
+    label = f"{season}-{(season + 1) % 100:02d}"
+    found = {}
+    for p in players:
+        if p.get("league") != "bone" or not p.get("bleague_id"):
+            continue
+        try:
+            page = requests.get(BLEAGUE_PLAYER, params={"PlayerID": p["bleague_id"]}, timeout=30)
+            page.raise_for_status()
+            text = re.sub(r"(?s)<(script|style).*?</\1>", "", page.text)
+            text = re.sub(r"[\s|]*\|[\s|]*", "|", re.sub(r"<[^>]+>", "|", text))
+            # The first "2026-27|BO|" row is the per-game table: season, division, club, position
+            # (sometimes blank), G, GS, MIN, MIN/G, PTS, FGM, FGA, FG%, 2PM, 2PA, 2P%, 3PM, 3PA,
+            # 3P%, FTM, FTA, FT%, OREB, DREB, REB, AST, ... Total minutes ("406:26") is the anchor.
+            row = text.split(f"|{label}|BO|", 1)
+            if len(row) < 2:
+                continue   # no B.One games this season yet
+            c = row[1].split("|")[:30]
+            i = next(n for n, cell in enumerate(c) if re.fullmatch(r"\d+:\d\d", cell))
+            found[p["name"]] = {
+                "as_of": today.isoformat(), "source": "B.League", "official": True,
+                "gp": int(c[i - 2]), "min": _minutes(c[i + 1]), "pts": _number(c[i + 2]),
+                "reb": _number(c[i + 17]), "ast": _number(c[i + 18]),
+                "fg_pct": _number(c[i + 5]), "tp_pct": _number(c[i + 11]), "ft_pct": _number(c[i + 14]),
+            }
+        except Exception as problem:
+            print(f"  B.One: couldn't read {p['name']}'s season stats ({problem})")
+        time.sleep(1)
+    return found
+
+
 def missed_games(player_name, team, games_of_team):
     """How many of the team's most recent tracked games this player wasn't listed in, in a row.
     The scores feed only lists players who got on the court, so this usually means they sat out."""
@@ -316,6 +356,8 @@ def update(group="imports", quiet=False):
     except Exception as problem:  # bleague.jp not answering: keep the tracked numbers this run
         official = {}
         print(f"  {label}: couldn't get B.League season stats ({problem})")
+    official.update(official_bone(players))
+    last_averages = {p["name"]: p.get("averages") for p in previous.get("players", [])}
 
     roster = []
     for p in players:
@@ -329,11 +371,18 @@ def update(group="imports", quiet=False):
         base = official.get(p["name"]) or p.get("season_so_far")
         if base and base.get("as_of") and base["as_of"] < starts.get(p["league"], season_start_date(league=p["league"])):
             base = None
+        shown = averages(main, base)
+        if p["league"] in AVERAGES_ONLY and not shown:
+            # Their page didn't answer this run: keep the last numbers if they're from this season
+            old = last_averages.get(p["name"])
+            if old and old.get("base") and old["base"]["as_of"] >= season_start_date(league=p["league"]):
+                shown = old
         roster.append({
             "name": p["name"], "league": p["league"], "league_name": LEAGUES.get(p["league"], p["league"]),
             "team": team, "team_logo": team_logos.get(team_key) or (mine[0]["team_logo"] if mine else None),
             "last": mine[0] if mine else None, "games": len([g for g in mine if not g["dnp"]]),
-            "averages": averages(main, base),
+            "averages": shown,
+            "averages_only": p["league"] in AVERAGES_ONLY,
             # Only for players who have played this season: a new signing who hasn't debuted
             # isn't "sat out or injured"; the card says no games tracked yet instead.
             "missed": missed_games(p["name"], team, team_games.get(team_key, {})) if mine or base else None,
