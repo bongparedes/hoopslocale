@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T23:09+08:00",
+ "updated": "2027-01-02T23:27+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -512,6 +512,17 @@
      "official": false
     }
    },
+   "missed": null
+  },
+  {
+   "name": "PJ Palacielo",
+   "league": "kbl",
+   "league_name": "KBL",
+   "team": "KCC Egis",
+   "team_logo": "https://media.api-sports.io/basketball/teams/1105.png",
+   "last": null,
+   "games": 0,
+   "averages": null,
    "missed": null
   },
   {
