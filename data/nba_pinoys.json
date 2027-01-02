@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:36+08:00",
+ "updated": "2027-01-02T21:11+08:00",
  "players": [
   {
    "name": "Jordan Clarkson",
@@ -123,46 +123,46 @@
    "team_logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
    "last": {
     "player": "Dylan Harper",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "league": "nba",
     "league_name": "NBA",
     "team": "San Antonio Spurs",
     "team_logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
-    "opponent": "Charlotte Hornets",
+    "opponent": "Washington Wizards",
     "where": "@",
     "result": "W",
-    "score": "115–93",
+    "score": "120–101",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "31:10",
-    "pts": 6,
-    "reb": 6,
-    "ast": 7,
-    "stl": 0,
+    "min": "32:09",
+    "pts": 21,
+    "reb": 9,
+    "ast": 12,
+    "stl": 1,
     "blk": 0,
-    "fgm": 2,
-    "fga": 11,
-    "tpm": 0,
+    "fgm": 7,
+    "fga": 12,
+    "tpm": 2,
     "tpa": 4,
-    "ftm": 2,
-    "fta": 2,
-    "game": "nba-0022600477.json",
-    "box": "data/box/nba-0022600477.json",
+    "ftm": 5,
+    "fta": 8,
+    "game": "nba-0022600486.json",
+    "box": "data/box/nba-0022600486.json",
     "feed_name": "Dylan Harper"
    },
-   "games": 11,
+   "games": 12,
    "averages": {
-    "gp": 29,
-    "tracked_gp": 6,
+    "gp": 30,
+    "tracked_gp": 7,
     "since": "2026-12-22",
-    "min": 30.7,
-    "pts": 18.6,
-    "reb": 5.0,
-    "ast": 4.9,
-    "fg_pct": 50.2,
-    "tp_pct": 28.8,
-    "ft_pct": 82.2,
+    "min": 30.8,
+    "pts": 18.7,
+    "reb": 5.1,
+    "ast": 5.2,
+    "fg_pct": 50.4,
+    "tp_pct": 29.4,
+    "ft_pct": 81.5,
     "base": {
      "as_of": "2026-12-21",
      "source": "NBA.com",
@@ -180,45 +180,45 @@
    "team_logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg",
    "last": {
     "player": "Ron Harper Jr.",
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "league": "nba",
     "league_name": "NBA",
     "team": "Boston Celtics",
     "team_logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg",
-    "opponent": "Chicago Bulls",
+    "opponent": "Utah Jazz",
     "where": "@",
     "result": "W",
-    "score": "115–100",
+    "score": "121–107",
     "final": true,
     "status_text": "Final",
     "dnp": false,
-    "min": "0:43",
-    "pts": 0,
-    "reb": 1,
+    "min": "5:29",
+    "pts": 5,
+    "reb": 0,
     "ast": 0,
     "stl": 0,
     "blk": 0,
-    "fgm": 0,
-    "fga": 0,
-    "tpm": 0,
-    "tpa": 0,
+    "fgm": 2,
+    "fga": 2,
+    "tpm": 1,
+    "tpa": 1,
     "ftm": 0,
     "fta": 0,
-    "game": "nba-0022600473.json",
-    "box": "data/box/nba-0022600473.json",
+    "game": "nba-0022600491.json",
+    "box": "data/box/nba-0022600491.json",
     "feed_name": "Ron Harper Jr."
    },
-   "games": 6,
+   "games": 7,
    "averages": {
-    "gp": 20,
-    "tracked_gp": 2,
+    "gp": 21,
+    "tracked_gp": 3,
     "since": "2026-12-26",
-    "min": 8.6,
-    "pts": 2.9,
+    "min": 8.5,
+    "pts": 3.0,
     "reb": 0.7,
     "ast": 0.4,
-    "fg_pct": 41.2,
-    "tp_pct": 32.5,
+    "fg_pct": 46.4,
+    "tp_pct": 38.1,
     "ft_pct": 33.3,
     "base": {
      "as_of": "2026-12-21",
@@ -288,6 +288,66 @@
   }
  ],
  "games": [
+  {
+   "player": "Ron Harper Jr.",
+   "date": "2027-01-02",
+   "league": "nba",
+   "league_name": "NBA",
+   "team": "Boston Celtics",
+   "team_logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg",
+   "opponent": "Utah Jazz",
+   "where": "@",
+   "result": "W",
+   "score": "121–107",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "5:29",
+   "pts": 5,
+   "reb": 0,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fgm": 2,
+   "fga": 2,
+   "tpm": 1,
+   "tpa": 1,
+   "ftm": 0,
+   "fta": 0,
+   "game": "nba-0022600491.json",
+   "box": "data/box/nba-0022600491.json",
+   "feed_name": "Ron Harper Jr."
+  },
+  {
+   "player": "Dylan Harper",
+   "date": "2027-01-02",
+   "league": "nba",
+   "league_name": "NBA",
+   "team": "San Antonio Spurs",
+   "team_logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
+   "opponent": "Washington Wizards",
+   "where": "@",
+   "result": "W",
+   "score": "120–101",
+   "final": true,
+   "status_text": "Final",
+   "dnp": false,
+   "min": "32:09",
+   "pts": 21,
+   "reb": 9,
+   "ast": 12,
+   "stl": 1,
+   "blk": 0,
+   "fgm": 7,
+   "fga": 12,
+   "tpm": 2,
+   "tpa": 4,
+   "ftm": 5,
+   "fta": 8,
+   "game": "nba-0022600486.json",
+   "box": "data/box/nba-0022600486.json",
+   "feed_name": "Dylan Harper"
+  },
   {
    "player": "Jordan Clarkson",
    "date": "2027-01-01",
@@ -2172,6 +2232,10 @@
    "nba-0022600480.json": {
     "date": "2027-01-01",
     "listed": []
+   },
+   "nba-0022600487.json": {
+    "date": "2027-01-02",
+    "listed": []
    }
   },
   "nba|Atlanta Hawks": {
@@ -2636,6 +2700,12 @@
     "listed": [
      "Dylan Harper"
     ]
+   },
+   "nba-0022600486.json": {
+    "date": "2027-01-02",
+    "listed": [
+     "Dylan Harper"
+    ]
    }
   },
   "nba|Memphis Grizzlies": {
@@ -2727,6 +2797,10 @@
    },
    "nba-0022600476.json": {
     "date": "2026-12-31",
+    "listed": []
+   },
+   "nba-0022600490.json": {
+    "date": "2027-01-02",
     "listed": []
    }
   },
@@ -2882,6 +2956,10 @@
    "nba-0022600475.json": {
     "date": "2026-12-31",
     "listed": []
+   },
+   "nba-0022600491.json": {
+    "date": "2027-01-02",
+    "listed": []
    }
   },
   "nba|LA Clippers": {
@@ -2931,6 +3009,10 @@
    },
    "nba-0022600479.json": {
     "date": "2027-01-01",
+    "listed": []
+   },
+   "nba-0022600488.json": {
+    "date": "2027-01-02",
     "listed": []
    }
   },
@@ -3110,6 +3192,10 @@
    "nba-0022600472.json": {
     "date": "2026-12-31",
     "listed": []
+   },
+   "nba-0022600488.json": {
+    "date": "2027-01-02",
+    "listed": []
    }
   },
   "nba|Detroit Pistons": {
@@ -3156,6 +3242,10 @@
    "nba-0022600471.json": {
     "date": "2026-12-31",
     "listed": []
+   },
+   "nba-0022600487.json": {
+    "date": "2027-01-02",
+    "listed": []
    }
   },
   "nba|Philadelphia 76ers": {
@@ -3197,6 +3287,10 @@
    },
    "nba-0022600474.json": {
     "date": "2026-12-31",
+    "listed": []
+   },
+   "nba-0022600489.json": {
+    "date": "2027-01-02",
     "listed": []
    }
   },
@@ -3248,6 +3342,10 @@
    "nba-0022600478.json": {
     "date": "2027-01-01",
     "listed": []
+   },
+   "nba-0022600489.json": {
+    "date": "2027-01-02",
+    "listed": []
    }
   },
   "nba|Dallas Mavericks": {
@@ -3285,6 +3383,10 @@
    },
    "nba-0022600465.json": {
     "date": "2026-12-30",
+    "listed": []
+   },
+   "nba-0022600490.json": {
+    "date": "2027-01-02",
     "listed": []
    }
   },
@@ -3606,6 +3708,10 @@
    "nba-0022600472.json": {
     "date": "2026-12-31",
     "listed": []
+   },
+   "nba-0022600486.json": {
+    "date": "2027-01-02",
+    "listed": []
    }
   },
   "nba|Boston Celtics": {
@@ -3671,6 +3777,12 @@
    },
    "nba-0022600473.json": {
     "date": "2026-12-31",
+    "listed": [
+     "Ron Harper Jr."
+    ]
+   },
+   "nba-0022600491.json": {
+    "date": "2027-01-02",
     "listed": [
      "Ron Harper Jr."
     ]
