@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T23:27+08:00",
+ "updated": "2027-01-02T23:31+08:00",
  "players": [
   {
    "name": "Boogie Ellis",
@@ -56,6 +56,7 @@
      "official": false
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -113,6 +114,7 @@
      "official": false
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -170,6 +172,7 @@
      "official": false
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -198,6 +201,7 @@
      "official": false
     }
    },
+   "averages_only": false,
    "missed": null
   }
  ],

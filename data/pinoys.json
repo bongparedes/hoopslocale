@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T23:27+08:00",
+ "updated": "2027-01-02T23:31+08:00",
  "players": [
   {
    "name": "Justin Gutang",
@@ -56,6 +56,7 @@
      "official": false
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -113,6 +114,7 @@
      "official": false
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -170,6 +172,7 @@
      "official": false
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -227,6 +230,7 @@
      "official": false
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -284,6 +288,7 @@
      "official": false
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -341,6 +346,7 @@
      "official": false
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -398,6 +404,7 @@
      "official": false
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -455,6 +462,7 @@
      "official": false
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -512,6 +520,7 @@
      "official": false
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -523,6 +532,7 @@
    "last": null,
    "games": 0,
    "averages": null,
+   "averages_only": false,
    "missed": null
   },
   {
@@ -580,6 +590,7 @@
      "official": true
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -637,6 +648,7 @@
      "official": true
     }
    },
+   "averages_only": false,
    "missed": {
     "count": 3,
     "team": "Altiri Chiba",
@@ -699,6 +711,7 @@
      "official": true
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -756,6 +769,7 @@
      "official": true
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -813,6 +827,7 @@
      "official": true
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -870,6 +885,7 @@
      "official": true
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -927,6 +943,7 @@
      "official": true
     }
    },
+   "averages_only": false,
    "missed": null
   },
   {
@@ -984,6 +1001,123 @@
      "official": true
     }
    },
+   "averages_only": false,
+   "missed": null
+  },
+  {
+   "name": "Matthew Wright",
+   "league": "bone",
+   "league_name": "B.One",
+   "team": "Saitama Broncos",
+   "team_logo": null,
+   "last": null,
+   "games": 0,
+   "averages": {
+    "gp": 21,
+    "tracked_gp": 0,
+    "since": null,
+    "min": 19.4,
+    "pts": 12.7,
+    "reb": 2.1,
+    "ast": 1.8,
+    "fg_pct": 40.2,
+    "tp_pct": 37.5,
+    "ft_pct": 89.9,
+    "base": {
+     "as_of": "2027-01-02",
+     "source": "B.League",
+     "gp": 21,
+     "official": true
+    }
+   },
+   "averages_only": true,
+   "missed": null
+  },
+  {
+   "name": "Jamie Malonzo",
+   "league": "bone",
+   "league_name": "B.One",
+   "team": "Earthfriends Tokyo Z",
+   "team_logo": null,
+   "last": null,
+   "games": 0,
+   "averages": {
+    "gp": 31,
+    "tracked_gp": 0,
+    "since": null,
+    "min": 24.9,
+    "pts": 8.6,
+    "reb": 4.7,
+    "ast": 1.5,
+    "fg_pct": 40.4,
+    "tp_pct": 23.5,
+    "ft_pct": 68.8,
+    "base": {
+     "as_of": "2027-01-02",
+     "source": "B.League",
+     "gp": 31,
+     "official": true
+    }
+   },
+   "averages_only": true,
+   "missed": null
+  },
+  {
+   "name": "Francis Lopez",
+   "league": "bone",
+   "league_name": "B.One",
+   "team": "Fighting Eagles Nagoya",
+   "team_logo": null,
+   "last": null,
+   "games": 0,
+   "averages": {
+    "gp": 25,
+    "tracked_gp": 0,
+    "since": null,
+    "min": 22.7,
+    "pts": 12.0,
+    "reb": 5.1,
+    "ast": 1.9,
+    "fg_pct": 56.3,
+    "tp_pct": 29.5,
+    "ft_pct": 70.5,
+    "base": {
+     "as_of": "2027-01-02",
+     "source": "B.League",
+     "gp": 25,
+     "official": true
+    }
+   },
+   "averages_only": true,
+   "missed": null
+  },
+  {
+   "name": "Roosevelt Adams",
+   "league": "bone",
+   "league_name": "B.One",
+   "team": "Rizing Zephyr Fukuoka",
+   "team_logo": null,
+   "last": null,
+   "games": 0,
+   "averages": {
+    "gp": 18,
+    "tracked_gp": 0,
+    "since": null,
+    "min": 20.9,
+    "pts": 8.8,
+    "reb": 3.7,
+    "ast": 1.2,
+    "fg_pct": 50.0,
+    "tp_pct": 43.1,
+    "ft_pct": 72.2,
+    "base": {
+     "as_of": "2027-01-02",
+     "source": "B.League",
+     "gp": 18,
+     "official": true
+    }
+   },
+   "averages_only": true,
    "missed": null
   }
  ],
