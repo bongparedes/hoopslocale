@@ -334,7 +334,9 @@ def update(group="imports", quiet=False):
             "team": team, "team_logo": team_logos.get(team_key) or (mine[0]["team_logo"] if mine else None),
             "last": mine[0] if mine else None, "games": len([g for g in mine if not g["dnp"]]),
             "averages": averages(main, base),
-            "missed": missed_games(p["name"], team, team_games.get(team_key, {})),
+            # Only for players who have played this season: a new signing who hasn't debuted
+            # isn't "sat out or injured"; the card says no games tracked yet instead.
+            "missed": missed_games(p["name"], team, team_games.get(team_key, {})) if mine or base else None,
         })
 
     OUTPUT_FILE.write_text(json.dumps({

@@ -8,6 +8,7 @@
 # Runs at 2 PM, 4 PM, 8 PM and 11 PM Manila time (GitHub sometimes starts it hours late; runs after
 # midnight are fine too). To run it now: GitHub -> Actions ->
 # "Update scores and cards" -> Run workflow.
+# Player lists (pinoy_*.json) are read on every run, so a newly added player shows up on the next one.
 # Needs the API-Sports key saved as a repository secret called APISPORTS_KEY.
 
 name: Update scores and cards
