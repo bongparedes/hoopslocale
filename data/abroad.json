@@ -1,10 +1,12 @@
 {
- "updated": "2027-01-02T23:31+08:00",
+ "updated": "2027-01-02T23:52+08:00",
  "players": [
   {
    "name": "Boogie Ellis",
    "league": "acb",
    "league_name": "ACB",
+   "position": "G",
+   "height": "6'2\" (188 cm)",
    "team": "Joventut Badalona",
    "team_logo": "https://media.api-sports.io/basketball/teams/2334.png",
    "last": {
@@ -42,6 +44,7 @@
     "gp": 9,
     "tracked_gp": 1,
     "since": "2026-12-31",
+    "last_date": "2026-12-31",
     "min": 14.4,
     "pts": 8.8,
     "reb": 1.4,
@@ -63,6 +66,8 @@
    "name": "Kamaka Hepa",
    "league": "aba",
    "league_name": "ABA League",
+   "position": "F",
+   "height": "6'9\" (205 cm)",
    "team": "Cibona",
    "team_logo": "https://media.api-sports.io/basketball/teams/410.png",
    "last": {
@@ -100,6 +105,7 @@
     "gp": 12,
     "tracked_gp": 1,
     "since": "2026-12-27",
+    "last_date": "2026-12-27",
     "min": 20.1,
     "pts": 6.0,
     "reb": 3.7,
@@ -121,6 +127,8 @@
    "name": "Kihei Clark",
    "league": "bbl",
    "league_name": "BBL",
+   "position": "G",
+   "height": "5'9\" (175 cm)",
    "team": "Vechta",
    "team_logo": "https://media.api-sports.io/basketball/teams/534.png",
    "last": {
@@ -158,6 +166,7 @@
     "gp": 8,
     "tracked_gp": 2,
     "since": "2026-12-27",
+    "last_date": "2026-12-31",
     "min": 13.9,
     "pts": 3.0,
     "reb": 0.8,
@@ -179,6 +188,8 @@
    "name": "Mikh McKinney",
    "league": "lnbp",
    "league_name": "LNBP",
+   "position": "G",
+   "height": "6'1\" (185 cm)",
    "team": "Dorados de Chihuahua",
    "team_logo": null,
    "last": null,
@@ -187,6 +198,7 @@
     "gp": 30,
     "tracked_gp": 0,
     "since": null,
+    "last_date": null,
     "min": 24.4,
     "pts": 11.6,
     "reb": 2.1,

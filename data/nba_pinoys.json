@@ -1,10 +1,12 @@
 {
- "updated": "2027-01-02T23:31+08:00",
+ "updated": "2027-01-02T23:52+08:00",
  "players": [
   {
    "name": "Jordan Clarkson",
    "league": "nba",
    "league_name": "NBA",
+   "position": "G",
+   "height": "6'5\" (196 cm)",
    "team": "New York Knicks",
    "team_logo": "https://cdn.nba.com/logos/nba/1610612752/global/L/logo.svg",
    "last": {
@@ -42,6 +44,7 @@
     "gp": 17,
     "tracked_gp": 4,
     "since": "2026-12-26",
+    "last_date": "2027-01-01",
     "min": 10.3,
     "pts": 4.6,
     "reb": 1.6,
@@ -63,6 +66,8 @@
    "name": "Jalen Green",
    "league": "nba",
    "league_name": "NBA",
+   "position": "G",
+   "height": "6'4\" (193 cm)",
    "team": "New Orleans Pelicans",
    "team_logo": "https://cdn.nba.com/logos/nba/1610612740/global/L/logo.svg",
    "last": {
@@ -100,6 +105,7 @@
     "gp": 33,
     "tracked_gp": 6,
     "since": "2026-12-22",
+    "last_date": "2027-01-01",
     "min": 28.6,
     "pts": 14.4,
     "reb": 3.3,
@@ -121,6 +127,8 @@
    "name": "Dylan Harper",
    "league": "nba",
    "league_name": "NBA",
+   "position": "G",
+   "height": "6'5\" (196 cm)",
    "team": "San Antonio Spurs",
    "team_logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg",
    "last": {
@@ -158,6 +166,7 @@
     "gp": 30,
     "tracked_gp": 7,
     "since": "2026-12-22",
+    "last_date": "2027-01-02",
     "min": 30.8,
     "pts": 18.7,
     "reb": 5.1,
@@ -179,6 +188,8 @@
    "name": "Ron Harper Jr.",
    "league": "nba",
    "league_name": "NBA",
+   "position": "G",
+   "height": "6'5\" (196 cm)",
    "team": "Boston Celtics",
    "team_logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg",
    "last": {
@@ -216,6 +227,7 @@
     "gp": 21,
     "tracked_gp": 3,
     "since": "2026-12-26",
+    "last_date": "2027-01-02",
     "min": 8.5,
     "pts": 3.0,
     "reb": 0.7,
@@ -237,6 +249,8 @@
    "name": "Jared McCain",
    "league": "nba",
    "league_name": "NBA",
+   "position": "G",
+   "height": "6'3\" (190 cm)",
    "team": "Oklahoma City Thunder",
    "team_logo": "https://cdn.nba.com/logos/nba/1610612760/global/L/logo.svg",
    "last": {
@@ -274,6 +288,7 @@
     "gp": 34,
     "tracked_gp": 6,
     "since": "2026-12-23",
+    "last_date": "2027-01-01",
     "min": 29.3,
     "pts": 16.6,
     "reb": 3.2,
